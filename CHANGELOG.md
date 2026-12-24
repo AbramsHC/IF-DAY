@@ -4,6 +4,7 @@
 
 - 版本号升至 2.1.8，重新同步打包 Windows 与 Android；包含 2.1.4 的全部界面与自动更新功能。
 - Android 自动更新流程收尾：补全系统安装权限与 FileProvider，安装前清理解包标记，安装后首次冷启动重新加载新版代码；系统出现“打开方式”时选择“软件包安装程序”。
+- Android 更新 APK 的本地文件名包含目标版本号，避免 OPPO 等系统安装器按同一内容 URI 复用旧 APK 缓存。
 - Windows 自动更新仍使用稳定资产 `IFDAY.exe`，Android 使用稳定资产 `IFDAY-android-arm64.apk` 和 Release 中的 `update.json`。
 
 ## v2.1.4 — 2026-12-24

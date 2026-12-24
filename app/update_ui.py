@@ -138,7 +138,9 @@ class UpdateUIMixin:
             return
         version = str(manifest.get("version") or "")
         if IS_ANDROID:
-            dest = USER_ROOT / "updates" / asset
+            # 文件名带上目标版本，避免 OPPO 等系统安装器按内容 URI 缓存旧 APK。
+            safe_version = version.replace("/", "_").replace("\\", "_")
+            dest = USER_ROOT / "updates" / f"{safe_version}-{asset}"
         else:
             dest = pathlib.Path(tempfile.gettempdir()) / "IFDAY-update" / asset
         url = asset_download_url(manifest, asset)
