@@ -11,4 +11,4 @@
 
 应用内更新还会在安装前删除 `files/app/private.version` 与 `files/app/libpybundle.version`。当前 Android 启动器只按标记判断是否解包 `assets/private.tar`；不删标记会导致安装新 APK 后仍运行旧 Python 代码。删除标记不会清空 `saves/`、`cache/` 或 `online.json`，下次冷启动会自动重新解包。
 
-`versionCode` 每次发布必须递增；2.1.4 为 `102810405`。
+`versionCode` 每次发布必须递增；2.1.4 为 `102810405`，2.1.8 为 `102810406`。
