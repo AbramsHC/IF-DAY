@@ -1,0 +1,4 @@
+        <provider android:name="androidx.core.content.FileProvider"
+            android:authorities="org.ifday.ifday.qtprovider"
+            android:exported="false"
+            android:grantUriPermissions="true"/>

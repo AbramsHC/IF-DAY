@@ -225,6 +225,23 @@ class UpdateUIMixin:
 
     def _launch_android_installer(self, path, manifest):
         self._log(f"更新 APK 已下载：{path}")
+        # Qt/p4a 的启动器通常只在首次启动时把 private.tar 解包到 files/app；
+        # 仅安装新 APK 会继续运行旧代码。清掉版本标记，让新 APK 首次启动时重新解包。
+        try:
+            for marker in ("private.version", "libpybundle.version"):
+                marker_path = USER_ROOT / marker
+                if marker_path.exists():
+                    marker_path.unlink()
+            self._log("已清除旧版解包标记；安装完成后首次启动将加载新版本代码。")
+        except OSError as exc:
+            self._log(f"清理解包标记失败：{exc}")
+        QMessageBox.information(
+            self,
+            "更新已下载",
+            "更新 APK 已下载并通过 SHA-256 校验。\n\n"
+            "点击“确定”后打开系统安装流程；如出现“打开方式”，"
+            "请选择“软件包安装程序”。",
+        )
         if QDesktopServices.openUrl(QUrl.fromLocalFile(str(path))):
             return
         box = QMessageBox(self)
