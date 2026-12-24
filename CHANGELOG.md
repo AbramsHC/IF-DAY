@@ -8,6 +8,7 @@
 - 所有列表/树/滚动区改为单指滑动；Android 上恢复树形分组双击展开、基地驻扎单位双击选择和接触态势双击打击。
 - 地图瓦片在东西方向按世界副本循环，修复手机短屏 180° 以东黑边；短屏隐藏顶部状态条。
 - 新增 GitHub 版本查询与自动更新：启动时查询最新 Release；Windows 下载校验后自动替换并重启，Android 下载 APK 校验后调起系统安装器；帮助菜单可手动检查更新。
+- Android APK 增加 `REQUEST_INSTALL_PACKAGES` 权限，versionCode 升到 102810405，支持在应用内安装下载的更新。
 - 开源发布：项目仓库 https://github.com/AbramsHC/IF-DAY ，Windows/Android 发布包通过 GitHub Releases 分发。
 
 ## v2.1.3 — 2026-12-23
