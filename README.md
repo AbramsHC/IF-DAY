@@ -2,13 +2,31 @@
 
 **如果有一天。**
 
-现代联合作战 2D 兵棋推演，Python + PySide6。
+现代联合作战 2D 兵棋推演，Python + PySide6。制作：M1A1 SA；AI 协助：M1A1 AIM；Bilibili：澳布兰。
 
-- GitHub：<https://github.com/AbramsHC/IF-DAY>
-- 制作：M1A1 SA
-- AI 协助：M1A1 AIM
-- Bilibili：澳布兰
-- 下载：<https://github.com/AbramsHC/IF-DAY/releases>
+## 下载
+
+**最新版 v2.1.8**：[Windows 单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY.exe) · [Windows 完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY-2.1.8-win64.zip) · [Android APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY-android-arm64.apk) · [更新日志](CHANGELOG.md)
+
+### 全部版本（1.1.0–2.1.8）
+
+| 版本 | 日期 | Windows | Android |
+| --- | --- | --- | --- |
+| **[v2.1.8（最新）](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.8)** | 2026-12-24 | [单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY.exe) · [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY-2.1.8-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY-android-arm64.apk) |
+| [v2.1.4](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.4) | 2026-12-24 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.4/IFDAY-2.1.4-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.4/IFDAY-android-arm64.apk) |
+| [v2.1.3](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.3) | 2026-12-23 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.3/IFDAY-2.1.3-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.3/IFDAY-2.1.3-android-arm64.apk) |
+| [v2.1.2](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.2) | 2026-12-22 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.2/IFDAY-2.1.2-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.2/IFDAY-2.1.2-android-arm64.apk) |
+| [v2.0.0](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.0.0) | 2026-12-22 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.0.0/IFDAY-2.0.0-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.0.0/IFDAY-2.0.0-android-arm64.apk) |
+| [v1.4.4](https://github.com/AbramsHC/IF-DAY/releases/tag/v1.4.4) | 2026-12-21 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v1.4.4/IFDAY-1.4.4-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v1.4.4/IFDAY-1.4.4-android-arm64.apk) |
+| [v1.4.2](https://github.com/AbramsHC/IF-DAY/releases/tag/v1.4.2) | 2026-12-21 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v1.4.2/IFDAY-1.4.2-win64.zip) | — |
+| [v1.4.0](https://github.com/AbramsHC/IF-DAY/releases/tag/v1.4.0) | 2026-12-16 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v1.4.0/IFDAY-1.4.0-win64.zip) | — |
+| [v1.3.0](https://github.com/AbramsHC/IF-DAY/releases/tag/v1.3.0) | 2026-12-16 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v1.3.0/IFDAY-1.3.0-win64.zip) | — |
+| [v1.2.0](https://github.com/AbramsHC/IF-DAY/releases/tag/v1.2.0) | 2026-12-16 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v1.2.0/IFDAY-1.2.0-win64.zip) | — |
+| [v1.1.2](https://github.com/AbramsHC/IF-DAY/releases/tag/v1.1.2) | 2026-12-16 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v1.1.2/IFDAY-1.1.2-win64.zip) | — |
+| [v1.1.1](https://github.com/AbramsHC/IF-DAY/releases/tag/v1.1.1) | 2026-12-16 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v1.1.1/IFDAY-1.1.1-win64.zip) | — |
+| [v1.1.0](https://github.com/AbramsHC/IF-DAY/releases/tag/v1.1.0) | 2026-12-16 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v1.1.0/IFDAY-1.1.0-win64.zip) | — |
+
+> Android APK 直接链接适用于手动下载；应用内自动更新只读取最新版本的 `update.json`。历史版本 Release 仅归档安装包，源码以 main 分支为准。
 
 ![手机界面](docs/images/phone.png)
 
