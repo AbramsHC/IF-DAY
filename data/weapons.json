@@ -1,0 +1,242 @@
+[
+  {
+    "id": "sm_2mr",
+    "name": "RIM-66M SM-2MR Block IIIB",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 167000.0,
+    "speed_mps": 1020.0,
+    "warhead_kg": 62.0,
+    "warhead": "blast_frag",
+    "pk": 0.75,
+    "confidence": "reported",
+    "source": "公开资料：SM-2MR 最大射程约 167 km，速度约 Mach 3，战斗部 62 kg",
+    "notes": "Block IIIB 增加红外末端导引头；实际射程随目标高度/速度变化",
+    "target_alt_max_m": 24000.0
+  },
+  {
+    "id": "rgm_84_harpoon",
+    "name": "RGM-84D Harpoon",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 10000.0,
+    "range_max_m": 124000.0,
+    "speed_mps": 290.0,
+    "warhead_kg": 221.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.7,
+    "confidence": "reported",
+    "source": "公开资料：鱼叉反舰导弹射程约 124 km，巡航 Mach 0.85，战斗部 221 kg",
+    "notes": "掠海飞行（末段高度约 2-4 m），主动雷达末制导"
+  },
+  {
+    "id": "hhq_9a",
+    "name": "HHQ-9A",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 200000.0,
+    "speed_mps": 1400.0,
+    "warhead_kg": 180.0,
+    "warhead": "blast_frag",
+    "pk": 0.7,
+    "confidence": "estimate",
+    "source": "公开资料估计：射程 200 km 量级，速度 Mach 4+",
+    "notes": "制导方式公开信息有限，这里按指令修正+主动末制导近似",
+    "target_alt_max_m": 30000.0
+  },
+  {
+    "id": "yj_18",
+    "name": "YJ-18",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 20000.0,
+    "range_max_m": 540000.0,
+    "speed_mps": 1000.0,
+    "cruise_speed_mps": 270.0,
+    "warhead_kg": 300.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.75,
+    "confidence": "estimate",
+    "source": "公开资料估计：射程 540 km 量级，亚音速巡航 + 超音速末端（Mach 3 量级）",
+    "notes": "两级飞行：巡航 Mach 0.8，末端加速到 Mach 3；speed_mps 取末端速度"
+  },
+  {
+    "id": "hhq_9b",
+    "name": "HHQ-9B",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 10000.0,
+    "range_max_m": 200000.0,
+    "speed_mps": 1400.0,
+    "warhead_kg": 180.0,
+    "warhead": "blast_frag",
+    "pk": 0.75,
+    "confidence": "estimate",
+    "source": "公开资料估计：红旗-9 改进型，射程 200 km 量级",
+    "notes": "与 HHQ-9A 差异在制导/抗干扰，具体参数未公开",
+    "target_alt_max_m": 30000.0
+  },
+  {
+    "id": "hhq_16",
+    "name": "HHQ-16",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 3000.0,
+    "range_max_m": 50000.0,
+    "speed_mps": 1000.0,
+    "warhead_kg": 70.0,
+    "warhead": "blast_frag",
+    "pk": 0.72,
+    "confidence": "estimate",
+    "source": "公开资料估计：054A 的中程防空弹，射程约 50 km",
+    "notes": "半主动雷达末制导",
+    "target_alt_max_m": 12000.0
+  },
+  {
+    "id": "hhq_10",
+    "name": "HHQ-10",
+    "kind": "sam",
+    "guidance": [
+      "ir_terminal",
+      "active_rf_terminal"
+    ],
+    "range_min_m": 500.0,
+    "range_max_m": 10000.0,
+    "speed_mps": 800.0,
+    "warhead_kg": 20.0,
+    "warhead": "blast_frag",
+    "pk": 0.6,
+    "confidence": "estimate",
+    "source": "公开资料估计：近程点防空导弹，射程 10 km 量级",
+    "notes": "红外/雷达复合末制导",
+    "target_alt_max_m": 6000.0
+  },
+  {
+    "id": "yj_83",
+    "name": "YJ-83",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 20000.0,
+    "range_max_m": 180000.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 165.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.7,
+    "confidence": "estimate",
+    "source": "公开资料估计：鹰击-83 射程约 180 km，亚音速掠海",
+    "notes": "舰载/空射/岸基多平台通用"
+  },
+  {
+    "id": "yj_12b",
+    "name": "YJ-12B",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 50000.0,
+    "range_max_m": 400000.0,
+    "speed_mps": 1000.0,
+    "warhead_kg": 300.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.78,
+    "confidence": "estimate",
+    "source": "公开资料估计：鹰击-12 岸基型，射程 400 km 量级，超音速",
+    "notes": "岸防部队使用"
+  },
+  {
+    "id": "yu_8",
+    "name": "Yu-8 反潜导弹",
+    "kind": "asroc",
+    "guidance": [
+      "ins",
+      "torpedo_autonomous"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 30000.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 40.0,
+    "warhead": "torpedo",
+    "pk": 0.6,
+    "confidence": "estimate",
+    "source": "公开资料估计：鱼-8 火箭助飞鱼雷，射程 30 km 量级",
+    "notes": "垂发发射，入水后按鱼雷方式搜索"
+  },
+  {
+    "id": "yu_10",
+    "name": "Yu-10 重型鱼雷",
+    "kind": "torpedo",
+    "guidance": [
+      "sonar_homing",
+      "wake_homing"
+    ],
+    "range_min_m": 1000.0,
+    "range_max_m": 50000.0,
+    "speed_mps": 25.7,
+    "warhead_kg": 300.0,
+    "warhead": "torpedo",
+    "pk": 0.7,
+    "confidence": "estimate",
+    "source": "公开资料估计：533mm 重型鱼雷，射程 50 km 量级",
+    "notes": "速度按 50 节计"
+  },
+  {
+    "id": "h_pj_45",
+    "name": "H/PJ-45 130mm 舰炮",
+    "kind": "gun",
+    "guidance": [
+      "ins"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 30000.0,
+    "speed_mps": 900.0,
+    "warhead_kg": 32.0,
+    "warhead": "he",
+    "pk": 0.25,
+    "rate_rpm": 40.0,
+    "confidence": "estimate",
+    "source": "公开资料估计：052D/055 主炮，130mm，射程 30 km 量级",
+    "notes": "对海/对岸为主；防空能力有限"
+  },
+  {
+    "id": "h_pj_11",
+    "name": "H/PJ-11 1130 近防炮",
+    "kind": "ciws",
+    "guidance": [
+      "radar"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 3000.0,
+    "speed_mps": 1000.0,
+    "warhead_kg": 0.3,
+    "warhead": "ap",
+    "pk": 0.5,
+    "rate_rpm": 10000.0,
+    "confidence": "estimate",
+    "source": "公开资料估计：11 管 30mm 近防炮，有效射程约 3 km",
+    "notes": "拦截反舰导弹的末端防御"
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {"id":"coastal_yj_62","name":"鹰击-62 岸舰导弹","roster_path":"CN/PLA Navy/主战装备/岸防/鹰击-62","category":"coastal_battery","weapons":[{"weapon":"yj_62","count":4,"launcher":"truck"}],"sensors":[],"confidence":"estimate","source":"公开资料估计：岸基机动反舰导弹阵地","notes":"发射车数量为估计","datalink":"cn_ground_dl","silent":false,"state":"idle","script":null,"nation":"CN"},
+  {"id":"coastal_yj_12b","name":"鹰击-12B 岸舰导弹","roster_path":"CN/PLA Navy/主战装备/岸防/鹰击-12B","category":"coastal_battery","weapons":[{"weapon":"yj_12b","count":4,"launcher":"truck"}],"sensors":[],"confidence":"estimate","source":"公开资料估计","notes":"超音速岸基反舰","datalink":"cn_ground_dl","silent":false,"state":"idle","script":null,"nation":"CN"},
+  {"id":"coastal_yj_8","name":"鹰击-8 岸舰导弹","roster_path":"CN/PLA Navy/主战装备/岸防/鹰击-8","category":"coastal_battery","weapons":[{"weapon":"yj_8","count":4,"launcher":"truck"}],"sensors":[],"confidence":"estimate","source":"公开资料估计","notes":"","datalink":"cn_ground_dl","silent":false,"state":"idle","script":null,"nation":"CN"},
+  {"id":"coastal_hy_2","name":"海鹰-2 岸舰导弹","roster_path":"CN/PLA Navy/主战装备/岸防/海鹰-2","category":"coastal_battery","weapons":[{"weapon":"hy_2","count":4,"launcher":"truck"}],"sensors":[],"confidence":"estimate","source":"公开资料估计：早期岸防导弹","notes":"","datalink":"cn_ground_dl","silent":false,"state":"idle","script":null,"nation":"CN"}
+]

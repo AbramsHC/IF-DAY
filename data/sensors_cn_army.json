@@ -1,0 +1,156 @@
+[
+ {
+  "id": "hq16_radar",
+  "name": "红旗-16 制导雷达",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "fire_control"
+  ],
+  "band": "S",
+  "reference_rcs_m2": 3.0,
+  "reference_range_m": 150000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 50,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ },
+ {
+  "id": "hq17_radar",
+  "name": "红旗-17 搜索/制导雷达",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 3.0,
+  "reference_range_m": 35000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 20,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ },
+ {
+  "id": "hq7b_radar",
+  "name": "红旗-7B 制导雷达",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 3.0,
+  "reference_range_m": 25000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 20,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ },
+ {
+  "id": "pgz09_radar",
+  "name": "PGZ-09 火控雷达",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 3.0,
+  "reference_range_m": 20000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 20,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ },
+ {
+  "id": "pgz95_radar",
+  "name": "PGZ-95 火控雷达",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 3.0,
+  "reference_range_m": 15000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 20,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ },
+ {
+  "id": "hq2_radar",
+  "name": "红旗-2 制导雷达",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 3.0,
+  "reference_range_m": 80000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 20,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ },
+ {
+  "id": "hq61_radar",
+  "name": "红旗-61 制导雷达",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 3.0,
+  "reference_range_m": 20000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 20,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ },
+ {
+  "id": "cn_uav_eo",
+  "name": "机载光电/红外转塔",
+  "kind": "ir",
+  "roles": [
+   "fire_control"
+  ],
+  "reference_range_m": 15000.0,
+  "scan_period_s": 1.0,
+  "track_capacity": 1,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ },
+ {
+  "id": "cn_ir_seeker",
+  "name": "反坦克导弹红外/光学瞄准",
+  "kind": "ir",
+  "roles": [
+   "fire_control"
+  ],
+  "reference_range_m": 4000.0,
+  "scan_period_s": 1.0,
+  "track_capacity": 1,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ }
+]

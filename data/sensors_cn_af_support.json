@@ -1,0 +1,47 @@
+[
+ {
+  "id": "weather_radar",
+  "name": "气象雷达",
+  "kind": "radar",
+  "roles": [
+   "air_search"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 250000.0,
+  "scan_period_s": 5.0,
+  "track_capacity": 100,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": "气象探测用；战术探测意义有限"
+ },
+ {
+  "id": "ground_ew_esm",
+  "name": "地面电子侦察/测向",
+  "kind": "esm",
+  "roles": [
+   "esm"
+  ],
+  "reference_range_m": 300000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 100,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": "对辐射源被动侦收，测向精度受基线影响"
+ },
+ {
+  "id": "ground_ew_ecm",
+  "name": "地面电子干扰",
+  "kind": "ecm",
+  "roles": [
+   "ecm"
+  ],
+  "reference_range_m": 80000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 1,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ }
+]

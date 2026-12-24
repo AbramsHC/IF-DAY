@@ -1,0 +1,4195 @@
+[
+ {
+  "id": "a_99a",
+  "name": "99A 主战坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/99A式/99A",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.6,
+   "width": 3.5,
+   "height": 2.4
+  },
+  "mass_kg": 58000.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_99a2",
+  "name": "99A2 主战坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/99A式/99A2",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.6,
+   "width": 3.5,
+   "height": 2.4
+  },
+  "mass_kg": 60000.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_99",
+  "name": "99式 主战坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/99式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.6,
+   "width": 3.4,
+   "height": 2.4
+  },
+  "mass_kg": 54000.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_96b",
+  "name": "96B 主战坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/96B式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.5,
+   "width": 3.4,
+   "height": 2.3
+  },
+  "mass_kg": 43500.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_96a",
+  "name": "96A 主战坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/96A式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.5,
+   "width": 3.4,
+   "height": 2.3
+  },
+  "mass_kg": 42500.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_96",
+  "name": "96式 主战坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/96式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.5,
+   "width": 3.4,
+   "height": 2.3
+  },
+  "mass_kg": 41000.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_15",
+  "name": "15式 轻型坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/15式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.5,
+   "width": 3.2,
+   "height": 2.3
+  },
+  "mass_kg": 36000.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_105mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_88",
+  "name": "88A/88B 主战坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/88A/88B式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.3,
+   "width": 3.3,
+   "height": 2.3
+  },
+  "mass_kg": 39000.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_105mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_99b",
+  "name": "99B 主战坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/99B",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.6,
+   "width": 3.4,
+   "height": 2.4
+  },
+  "mass_kg": 55000.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_100",
+  "name": "100式 坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/100式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.2,
+   "height": 2.4
+  },
+  "mass_kg": 50000.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "placeholder",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "新装备，参数为公开信息量级占位",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_59",
+  "name": "59式/59D",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/59式及 59D",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.0,
+   "width": 3.3,
+   "height": 2.6
+  },
+  "mass_kg": 36000.0,
+  "performance": {
+   "max_speed_kmh": 50.0,
+   "range_km": 400.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_100mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_79",
+  "name": "79式 主战坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/79式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.0,
+   "width": 3.3,
+   "height": 2.4
+  },
+  "mass_kg": 36000.0,
+  "performance": {
+   "max_speed_kmh": 50.0,
+   "range_km": 400.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_105mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_69",
+  "name": "69式 主战坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/69式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.0,
+   "width": 3.3,
+   "height": 2.4
+  },
+  "mass_kg": 37000.0,
+  "performance": {
+   "max_speed_kmh": 50.0,
+   "range_km": 400.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_100mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_62",
+  "name": "62式 轻型坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/62式轻型坦克",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 5.5,
+   "width": 2.8,
+   "height": 2.2
+  },
+  "mass_kg": 21000.0,
+  "performance": {
+   "max_speed_kmh": 50.0,
+   "range_km": 450.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_85mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_63",
+  "name": "63式 水陆坦克",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/63式水陆坦克",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.3,
+   "width": 3.2,
+   "height": 2.3
+  },
+  "mass_kg": 18000.0,
+  "performance": {
+   "max_speed_kmh": 45.0,
+   "range_km": 400.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_85mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_04a",
+  "name": "04A 步兵战车",
+  "roster_path": "CN/PLA Army/主战装备/步兵战车/04A式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.2,
+   "width": 3.2,
+   "height": 2.5
+  },
+  "mass_kg": 26000.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_100mm_gun",
+    "count": 1
+   },
+   {
+    "weapon": "cn_30mm_autocannon",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_04",
+  "name": "04式 步兵战车",
+  "roster_path": "CN/PLA Army/主战装备/步兵战车/04式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.2,
+   "width": 3.2,
+   "height": 2.5
+  },
+  "mass_kg": 24000.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_100mm_gun",
+    "count": 1
+   },
+   {
+    "weapon": "cn_30mm_autocannon",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_08",
+  "name": "08式 轮式步兵战车",
+  "roster_path": "CN/PLA Army/主战装备/步兵战车/08式轮式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 2.4
+  },
+  "mass_kg": 21000.0,
+  "performance": {
+   "max_speed_kmh": 100.0,
+   "range_km": 800.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_30mm_autocannon",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_89ifv",
+  "name": "89式 步兵战车",
+  "roster_path": "CN/PLA Army/主战装备/步兵战车/89式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.3,
+   "width": 3.1,
+   "height": 2.4
+  },
+  "mass_kg": 17000.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_30mm_autocannon",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_86",
+  "name": "86式 步兵战车",
+  "roster_path": "CN/PLA Army/主战装备/步兵战车/86式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.3,
+   "width": 3.0,
+   "height": 2.2
+  },
+  "mass_kg": 14000.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 450.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_73mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_89apc",
+  "name": "89式 装甲输送车",
+  "roster_path": "CN/PLA Army/主战装备/装甲输送车/89式装甲输送车",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.3,
+   "width": 3.1,
+   "height": 2.4
+  },
+  "mass_kg": 15000.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_12_7mm_hmg",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_92",
+  "name": "92式 轮式装甲车",
+  "roster_path": "CN/PLA Army/主战装备/装甲输送车/92式轮式装甲车",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.6,
+   "width": 2.8,
+   "height": 2.5
+  },
+  "mass_kg": 15000.0,
+  "performance": {
+   "max_speed_kmh": 100.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_12_7mm_hmg",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_63apc",
+  "name": "63式 装甲输送车",
+  "roster_path": "CN/PLA Army/主战装备/装甲输送车/63式装甲输送车",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 5.5,
+   "width": 3.0,
+   "height": 2.1
+  },
+  "mass_kg": 12000.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 450.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_12_7mm_hmg",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_plz05",
+  "name": "PLZ-05 155mm 自行炮",
+  "roster_path": "CN/PLA Army/主战装备/自行火炮/PLZ-05/PLZ-05 基本型",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 11.0,
+   "width": 3.4,
+   "height": 2.8
+  },
+  "mass_kg": 43000.0,
+  "performance": {
+   "max_speed_kmh": 56.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_155mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_plz05a",
+  "name": "PLZ-05A 155mm 自行炮",
+  "roster_path": "CN/PLA Army/主战装备/自行火炮/PLZ-05/PLZ-05A",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 11.0,
+   "width": 3.4,
+   "height": 2.8
+  },
+  "mass_kg": 44000.0,
+  "performance": {
+   "max_speed_kmh": 56.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_155mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_plz07",
+  "name": "PLZ-07 122mm 自行炮",
+  "roster_path": "CN/PLA Army/主战装备/自行火炮/PLZ-07",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.6,
+   "width": 2.8,
+   "height": 2.5
+  },
+  "mass_kg": 24300.0,
+  "performance": {
+   "max_speed_kmh": 55.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_122mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_plz89",
+  "name": "PLZ-89 122mm 自行炮",
+  "roster_path": "CN/PLA Army/主战装备/自行火炮/PLZ-89",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.6,
+   "width": 2.8,
+   "height": 2.5
+  },
+  "mass_kg": 20000.0,
+  "performance": {
+   "max_speed_kmh": 55.0,
+   "range_km": 450.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_122mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_plz83",
+  "name": "PLZ-83 152mm 自行炮",
+  "roster_path": "CN/PLA Army/主战装备/自行火炮/PLZ-83",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.5,
+   "width": 3.0,
+   "height": 2.5
+  },
+  "mass_kg": 17000.0,
+  "performance": {
+   "max_speed_kmh": 55.0,
+   "range_km": 450.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_152mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_pcl181",
+  "name": "PCL-181 155mm 车载炮",
+  "roster_path": "CN/PLA Army/主战装备/车载火炮/PCL-181",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 25000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_155mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_pll09",
+  "name": "PLL-09 122mm 车载炮",
+  "roster_path": "CN/PLA Army/主战装备/车载火炮/PLL-09",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 2.6
+  },
+  "mass_kg": 22000.0,
+  "performance": {
+   "max_speed_kmh": 90.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_122mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_pll05",
+  "name": "PLL-05 120mm 迫榴炮",
+  "roster_path": "CN/PLA Army/主战装备/车载火炮/PLL-05",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 2.6
+  },
+  "mass_kg": 18000.0,
+  "performance": {
+   "max_speed_kmh": 90.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_120mm_mortar",
+    "count": 1
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_66_152",
+  "name": "66式 152mm 加榴炮",
+  "roster_path": "CN/PLA Army/主战装备/牵引火炮/66式152mm 加榴炮",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 8.0,
+   "width": 2.5,
+   "height": 2.0
+  },
+  "mass_kg": 5500.0,
+  "performance": {
+   "max_speed_kmh": 30.0,
+   "range_km": 300.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_152mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 8,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_59_130",
+  "name": "59式 130mm 加农炮",
+  "roster_path": "CN/PLA Army/主战装备/牵引火炮/59式130mm 加农炮",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 10.0,
+   "width": 2.5,
+   "height": 2.2
+  },
+  "mass_kg": 7700.0,
+  "performance": {
+   "max_speed_kmh": 30.0,
+   "range_km": 300.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_130mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 8,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_83_122",
+  "name": "83式 122mm 榴弹炮",
+  "roster_path": "CN/PLA Army/主战装备/牵引火炮/83式122mm 榴弹炮",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.5,
+   "width": 2.0,
+   "height": 1.8
+  },
+  "mass_kg": 2500.0,
+  "performance": {
+   "max_speed_kmh": 30.0,
+   "range_km": 300.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_122mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 7,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_54_122",
+  "name": "54式 122mm 榴弹炮",
+  "roster_path": "CN/PLA Army/主战装备/牵引火炮/54式122mm 榴弹炮",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.0,
+   "width": 2.0,
+   "height": 1.8
+  },
+  "mass_kg": 2750.0,
+  "performance": {
+   "max_speed_kmh": 30.0,
+   "range_km": 300.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_122mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 7,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_phl191_370",
+  "name": "PHL-191 370mm 模块",
+  "roster_path": "CN/PLA Army/主战装备/远程火箭炮/PHL-191/370mm 模块",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "phl191_370mm",
+    "count": 8
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_phl191_750",
+  "name": "PHL-191 750mm 模块",
+  "roster_path": "CN/PLA Army/主战装备/远程火箭炮/PHL-191/750mm 模块",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "phl191_750mm",
+    "count": 2
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_phl03",
+  "name": "PHL-03 300mm 火箭炮",
+  "roster_path": "CN/PLA Army/主战装备/远程火箭炮/PHL-03",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 12.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 43000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "phl03_300mm",
+    "count": 12
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_phl11",
+  "name": "PHL-11 122mm 火箭炮",
+  "roster_path": "CN/PLA Army/主战装备/远程火箭炮/PHL-11",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 2.8
+  },
+  "mass_kg": 20000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "phl11_122mm",
+    "count": 40
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_89_122_rocket",
+  "name": "89式 122mm 火箭炮",
+  "roster_path": "CN/PLA Army/主战装备/远程火箭炮/89式122mm",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 2.5,
+   "height": 2.5
+  },
+  "mass_kg": 12000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 450.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_122mm_rocket",
+    "count": 40
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_81_122_rocket",
+  "name": "81式 122mm 火箭炮",
+  "roster_path": "CN/PLA Army/主战装备/远程火箭炮/81式122mm",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.0,
+   "width": 2.5,
+   "height": 2.5
+  },
+  "mass_kg": 10000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 450.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_122mm_rocket",
+    "count": 40
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_63_107_rocket",
+  "name": "63式 107mm 火箭炮",
+  "roster_path": "CN/PLA Army/主战装备/远程火箭炮/63式107mm",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 3.5,
+   "width": 1.5,
+   "height": 1.2
+  },
+  "mass_kg": 600.0,
+  "performance": {
+   "max_speed_kmh": 40.0,
+   "range_km": 300.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_107mm_rocket",
+    "count": 12
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_df11a",
+  "name": "东风-11A (陆军)",
+  "roster_path": "CN/PLA Army/主战装备/战术导弹/东风-11A(近程)",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 11.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 42000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "df_11a",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_df15b",
+  "name": "东风-15B (陆军)",
+  "roster_path": "CN/PLA Army/主战装备/战术导弹/东风-15B(近程)",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 12.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 45000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "df_15b",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_df16",
+  "name": "东风-16 (陆军)",
+  "roster_path": "CN/PLA Army/主战装备/战术导弹/东风-16(中程)",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 13.0,
+   "width": 3.2,
+   "height": 3.2
+  },
+  "mass_kg": 50000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "df_16",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_df16a",
+  "name": "东风-16A (陆军)",
+  "roster_path": "CN/PLA Army/主战装备/战术导弹/东风-16A(改进型)",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 13.0,
+   "width": 3.2,
+   "height": 3.2
+  },
+  "mass_kg": 50000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "df_16a",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_df11",
+  "name": "东风-11 (陆军)",
+  "roster_path": "CN/PLA Army/主战装备/战术导弹/东风-11",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 11.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 40000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "df_11",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hj10",
+  "name": "红箭-10 反坦克导弹组",
+  "roster_path": "CN/PLA Army/主战装备/反坦克导弹/红箭-10(光纤制导,车载)",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 1.5,
+   "width": 0.5,
+   "height": 0.8
+  },
+  "mass_kg": 200.0,
+  "performance": {
+   "max_speed_kmh": 10.0,
+   "range_km": 50.0
+  },
+  "sensors": [
+   {
+    "sensor": "cn_ir_seeker",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hj_10",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hj12",
+  "name": "红箭-12 (单兵)",
+  "roster_path": "CN/PLA Army/主战装备/反坦克导弹/红箭-12(单兵)",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 1.2,
+   "width": 0.3,
+   "height": 0.3
+  },
+  "mass_kg": 22.0,
+  "performance": {
+   "max_speed_kmh": 5.0,
+   "range_km": 5.0
+  },
+  "sensors": [
+   {
+    "sensor": "cn_ir_seeker",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hj_12",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hj9",
+  "name": "红箭-9 (车载)",
+  "roster_path": "CN/PLA Army/主战装备/反坦克导弹/红箭-9(车载)",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 5.0,
+   "width": 2.4,
+   "height": 2.2
+  },
+  "mass_kg": 12000.0,
+  "performance": {
+   "max_speed_kmh": 80.0,
+   "range_km": 500.0
+  },
+  "sensors": [
+   {
+    "sensor": "cn_ir_seeker",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hj_9",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hj8",
+  "name": "红箭-8",
+  "roster_path": "CN/PLA Army/主战装备/反坦克导弹/红箭-8(车载/便携)",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 1.5,
+   "width": 0.5,
+   "height": 0.8
+  },
+  "mass_kg": 100.0,
+  "performance": {
+   "max_speed_kmh": 5.0,
+   "range_km": 5.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "hj_8",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hj73",
+  "name": "红箭-73",
+  "roster_path": "CN/PLA Army/主战装备/反坦克导弹/红箭-73",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 1.5,
+   "width": 0.5,
+   "height": 0.8
+  },
+  "mass_kg": 50.0,
+  "performance": {
+   "max_speed_kmh": 5.0,
+   "range_km": 5.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "hj_73",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hq17",
+  "name": "红旗-17",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/红旗-17",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.2,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 600.0,
+   "deploy_time_s": 60.0
+  },
+  "sensors": [
+   {
+    "sensor": "hq17_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_17",
+    "count": 8
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hq17a",
+  "name": "红旗-17A",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/红旗-17A(轮式底盘)",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.2,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 80.0,
+   "range_km": 700.0,
+   "deploy_time_s": 60.0
+  },
+  "sensors": [
+   {
+    "sensor": "hq17_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_17",
+    "count": 8
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hq16a",
+  "name": "红旗-16A",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/红旗-16A",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 25000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 600.0,
+   "deploy_time_s": 120.0
+  },
+  "sensors": [
+   {
+    "sensor": "hq16_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_16",
+    "count": 8
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hq16b",
+  "name": "红旗-16B",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/红旗-16B(增程)",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 25000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 600.0,
+   "deploy_time_s": 120.0
+  },
+  "sensors": [
+   {
+    "sensor": "hq16_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_16b",
+    "count": 8
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hq7b",
+  "name": "红旗-7B",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/红旗-7B",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 6.0,
+   "width": 2.8,
+   "height": 2.5
+  },
+  "mass_kg": 15000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 400.0,
+   "deploy_time_s": 60.0
+  },
+  "sensors": [
+   {
+    "sensor": "hq7b_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_7b",
+    "count": 8
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_pgz09",
+  "name": "PGZ-09 弹炮结合",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/PGZ-09",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.2,
+   "height": 2.6
+  },
+  "mass_kg": 35000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 500.0,
+   "deploy_time_s": 30.0
+  },
+  "sensors": [
+   {
+    "sensor": "pgz09_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pgz_09_35mm",
+    "count": 2
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_pgz95",
+  "name": "PGZ-95 弹炮结合",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/PGZ-95",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 6.0,
+   "width": 3.0,
+   "height": 2.6
+  },
+  "mass_kg": 22000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 450.0,
+   "deploy_time_s": 30.0
+  },
+  "sensors": [
+   {
+    "sensor": "pgz95_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pgz_95_25mm",
+    "count": 2
+   },
+   {
+    "weapon": "hhq_7",
+    "count": 4
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hq2",
+  "name": "红旗-2",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/红旗-2",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 9.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 50.0,
+   "range_km": 300.0,
+   "deploy_time_s": 300.0
+  },
+  "sensors": [
+   {
+    "sensor": "hq2_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hq_2",
+    "count": 4
+   }
+  ],
+  "crew": 6,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hq61",
+  "name": "红旗-61",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/红旗-61",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 6.0,
+   "width": 2.5,
+   "height": 2.5
+  },
+  "mass_kg": 20000.0,
+  "performance": {
+   "max_speed_kmh": 50.0,
+   "range_km": 300.0,
+   "deploy_time_s": 120.0
+  },
+  "sensors": [
+   {
+    "sensor": "hq61_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_61",
+    "count": 4
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z10",
+  "name": "直-10 基本型",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-10/直-10 基本型",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 14.15,
+   "wingspan": 12.0
+  },
+  "mass_kg": {
+   "empty": 5100.0,
+   "max_takeoff": 7000.0
+  },
+  "performance": {
+   "max_speed_mps": 81.0,
+   "ceiling_m": 6400.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 800000.0
+  },
+  "signatures": {
+   "rcs_m2": 3.0
+  },
+  "sensors": [
+   {
+    "sensor": "helo_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "akd_10",
+    "count": 8
+   },
+   {
+    "weapon": "ty_90",
+    "count": 2
+   },
+   {
+    "weapon": "cn_23mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z10a",
+  "name": "直-10 改进型(增推)",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-10/直-10 改进型(增推)",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 14.15,
+   "wingspan": 12.0
+  },
+  "mass_kg": {
+   "empty": 5300.0,
+   "max_takeoff": 7500.0
+  },
+  "performance": {
+   "max_speed_mps": 83.0,
+   "ceiling_m": 6400.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 800000.0
+  },
+  "signatures": {
+   "rcs_m2": 3.0
+  },
+  "sensors": [
+   {
+    "sensor": "helo_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "akd_10",
+    "count": 8
+   },
+   {
+    "weapon": "ty_90",
+    "count": 2
+   },
+   {
+    "weapon": "cn_23mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z19",
+  "name": "直-19",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-19",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 12.0,
+   "wingspan": 11.9
+  },
+  "mass_kg": {
+   "empty": 2350.0,
+   "max_takeoff": 4000.0
+  },
+  "performance": {
+   "max_speed_mps": 77.0,
+   "ceiling_m": 6000.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 800000.0
+  },
+  "signatures": {
+   "rcs_m2": 2.0
+  },
+  "sensors": [
+   {
+    "sensor": "helo_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "akd_9",
+    "count": 4
+   },
+   {
+    "weapon": "ty_90",
+    "count": 4
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z20",
+  "name": "直-20",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-20",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 15.6,
+   "wingspan": 16.4
+  },
+  "mass_kg": {
+   "empty": 5000.0,
+   "max_takeoff": 10000.0
+  },
+  "performance": {
+   "max_speed_mps": 83.0,
+   "ceiling_m": 6000.0,
+   "combat_radius_m": 500000.0,
+   "ferry_range_m": 1200000.0
+  },
+  "signatures": {
+   "rcs_m2": 5.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z8g",
+  "name": "直-8G",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-8G",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 15.6,
+   "wingspan": 18.9
+  },
+  "mass_kg": {
+   "empty": 7500.0,
+   "max_takeoff": 13000.0
+  },
+  "performance": {
+   "max_speed_mps": 65.0,
+   "ceiling_m": 6000.0,
+   "combat_radius_m": 500000.0,
+   "ferry_range_m": 1000000.0
+  },
+  "signatures": {
+   "rcs_m2": 8.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z8l",
+  "name": "直-8L",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-8L",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 15.6,
+   "wingspan": 18.9
+  },
+  "mass_kg": {
+   "empty": 7500.0,
+   "max_takeoff": 13500.0
+  },
+  "performance": {
+   "max_speed_mps": 65.0,
+   "ceiling_m": 6000.0,
+   "combat_radius_m": 500000.0,
+   "ferry_range_m": 1000000.0
+  },
+  "signatures": {
+   "rcs_m2": 8.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z9wz",
+  "name": "直-9WZ",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-9WZ",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 13.7,
+   "wingspan": 11.9
+  },
+  "mass_kg": {
+   "empty": 2000.0,
+   "max_takeoff": 4000.0
+  },
+  "performance": {
+   "max_speed_mps": 74.0,
+   "ceiling_m": 4500.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 800000.0
+  },
+  "signatures": {
+   "rcs_m2": 3.0
+  },
+  "sensors": [
+   {
+    "sensor": "helo_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "akd_9",
+    "count": 4
+   },
+   {
+    "weapon": "ty_90",
+    "count": 2
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_mi171",
+  "name": "米-171",
+  "roster_path": "CN/PLA Army/主战装备/直升机/米-171",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 18.5,
+   "wingspan": 21.3
+  },
+  "mass_kg": {
+   "empty": 7200.0,
+   "max_takeoff": 13000.0
+  },
+  "performance": {
+   "max_speed_mps": 65.0,
+   "ceiling_m": 5500.0,
+   "combat_radius_m": 500000.0,
+   "ferry_range_m": 1000000.0
+  },
+  "signatures": {
+   "rcs_m2": 8.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_mi8",
+  "name": "米-8",
+  "roster_path": "CN/PLA Army/主战装备/直升机/米-8",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 18.5,
+   "wingspan": 21.3
+  },
+  "mass_kg": {
+   "empty": 7000.0,
+   "max_takeoff": 12000.0
+  },
+  "performance": {
+   "max_speed_mps": 65.0,
+   "ceiling_m": 5500.0,
+   "combat_radius_m": 500000.0,
+   "ferry_range_m": 1000000.0
+  },
+  "signatures": {
+   "rcs_m2": 8.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z5",
+  "name": "直-5",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-5",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 14.0,
+   "wingspan": 21.0
+  },
+  "mass_kg": {
+   "empty": 3200.0,
+   "max_takeoff": 5000.0
+  },
+  "performance": {
+   "max_speed_mps": 50.0,
+   "ceiling_m": 3000.0,
+   "combat_radius_m": 300000.0,
+   "ferry_range_m": 600000.0
+  },
+  "signatures": {
+   "rcs_m2": 8.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "老式直升机",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_gj2",
+  "name": "攻击-2 察打一体无人机",
+  "roster_path": "CN/PLA Army/主战装备/无人机/攻击-2(察打一体)",
+  "category": "uav",
+  "dimensions_m": {
+   "length": 8.0,
+   "wingspan": 14.0
+  },
+  "mass_kg": {
+   "empty": 800.0,
+   "max_takeoff": 1300.0
+  },
+  "performance": {
+   "max_speed_mps": 50.0,
+   "ceiling_m": 8000.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 3000000.0
+  },
+  "signatures": {
+   "rcs_m2": 1.0
+  },
+  "sensors": [
+   {
+    "sensor": "cn_uav_eo",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "akd_10",
+    "count": 4
+   }
+  ],
+  "crew": 0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_ch4",
+  "name": "彩虹-4 察打一体无人机",
+  "roster_path": "CN/PLA Army/主战装备/无人机/彩虹-4(察打一体)",
+  "category": "uav",
+  "dimensions_m": {
+   "length": 8.5,
+   "wingspan": 14.0
+  },
+  "mass_kg": {
+   "empty": 1150.0,
+   "max_takeoff": 1330.0
+  },
+  "performance": {
+   "max_speed_mps": 42.0,
+   "ceiling_m": 8000.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 3000000.0
+  },
+  "signatures": {
+   "rcs_m2": 1.0
+  },
+  "sensors": [
+   {
+    "sensor": "cn_uav_eo",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "ar_1",
+    "count": 4
+   }
+  ],
+  "crew": 0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_ch5",
+  "name": "彩虹-5 察打一体无人机",
+  "roster_path": "CN/PLA Army/主战装备/无人机/彩虹-5(察打一体)",
+  "category": "uav",
+  "dimensions_m": {
+   "length": 11.0,
+   "wingspan": 21.0
+  },
+  "mass_kg": {
+   "empty": 2100.0,
+   "max_takeoff": 3300.0
+  },
+  "performance": {
+   "max_speed_mps": 48.0,
+   "ceiling_m": 9000.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 4000000.0
+  },
+  "signatures": {
+   "rcs_m2": 1.0
+  },
+  "sensors": [
+   {
+    "sensor": "cn_uav_eo",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "ar_1",
+    "count": 8
+   }
+  ],
+  "crew": 0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_bzk005",
+  "name": "BZK-005 侦察无人机",
+  "roster_path": "CN/PLA Army/主战装备/无人机/BZK-005(侦察校射)",
+  "category": "uav",
+  "dimensions_m": {
+   "length": 8.0,
+   "wingspan": 18.0
+  },
+  "mass_kg": {
+   "empty": 800.0,
+   "max_takeoff": 1200.0
+  },
+  "performance": {
+   "max_speed_mps": 40.0,
+   "ceiling_m": 8000.0,
+   "combat_radius_m": 500000.0,
+   "ferry_range_m": 3000000.0
+  },
+  "signatures": {
+   "rcs_m2": 1.0
+  },
+  "sensors": [
+   {
+    "sensor": "cn_uav_eo",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "crew": 0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_99a_71",
+  "name": "99A 主战坦克（第71集团军）",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/99A式/99A",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.6,
+   "width": 3.5,
+   "height": 2.4
+  },
+  "mass_kg": 58000.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第71集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hq17_71",
+  "name": "红旗-17（第71集团军）",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/红旗-17",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.2,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 600.0,
+   "deploy_time_s": 60.0
+  },
+  "sensors": [
+   {
+    "sensor": "hq17_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_17",
+    "count": 8
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第71集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_phl191_750_71",
+  "name": "PHL-191 750mm（第71集团军）",
+  "roster_path": "CN/PLA Army/主战装备/远程火箭炮/PHL-191/750mm 模块",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "phl191_750mm",
+    "count": 2
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第71集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_15_75",
+  "name": "15式 轻型坦克（第75集团军）",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/15式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.5,
+   "width": 3.2,
+   "height": 2.3
+  },
+  "mass_kg": 36000.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_105mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第75集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_96b_75",
+  "name": "96B 主战坦克（第75集团军）",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/96B式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.5,
+   "width": 3.4,
+   "height": 2.3
+  },
+  "mass_kg": 43500.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第75集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_04a_75",
+  "name": "04A 步兵战车（第75集团军）",
+  "roster_path": "CN/PLA Army/主战装备/步兵战车/04A式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.2,
+   "width": 3.2,
+   "height": 2.5
+  },
+  "mass_kg": 26000.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_100mm_gun",
+    "count": 1
+   },
+   {
+    "weapon": "cn_30mm_autocannon",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第75集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_08_75",
+  "name": "08式 轮式步兵战车（第75集团军）",
+  "roster_path": "CN/PLA Army/主战装备/步兵战车/08式轮式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 2.4
+  },
+  "mass_kg": 21000.0,
+  "performance": {
+   "max_speed_kmh": 100.0,
+   "range_km": 800.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_30mm_autocannon",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第75集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_pcl181_75",
+  "name": "PCL-181 155mm 车载炮（第75集团军）",
+  "roster_path": "CN/PLA Army/主战装备/车载火炮/PCL-181",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 25000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_155mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第75集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_phl191_750_75",
+  "name": "PHL-191 750mm 模块（第75集团军）",
+  "roster_path": "CN/PLA Army/主战装备/远程火箭炮/PHL-191/750mm 模块",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "phl191_750mm",
+    "count": 2
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第75集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hq17_75",
+  "name": "红旗-17（第75集团军）",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/红旗-17",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.2,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 600.0,
+   "deploy_time_s": 60.0
+  },
+  "sensors": [
+   {
+    "sensor": "hq17_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_17",
+    "count": 8
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第75集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z10_75",
+  "name": "直-10（第75集团军）",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-10/直-10 基本型",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 14.15,
+   "wingspan": 12.0
+  },
+  "mass_kg": {
+   "empty": 5100.0,
+   "max_takeoff": 7000.0
+  },
+  "performance": {
+   "max_speed_mps": 81.0,
+   "ceiling_m": 6400.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 800000.0
+  },
+  "signatures": {
+   "rcs_m2": 3.0
+  },
+  "sensors": [
+   {
+    "sensor": "helo_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "akd_10",
+    "count": 8
+   },
+   {
+    "weapon": "ty_90",
+    "count": 2
+   },
+   {
+    "weapon": "cn_23mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "第75集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z20_75",
+  "name": "直-20（第75集团军）",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-20",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 15.6,
+   "wingspan": 16.4
+  },
+  "mass_kg": {
+   "empty": 5000.0,
+   "max_takeoff": 10000.0
+  },
+  "performance": {
+   "max_speed_mps": 83.0,
+   "ceiling_m": 6000.0,
+   "combat_radius_m": 500000.0,
+   "ferry_range_m": 1200000.0
+  },
+  "signatures": {
+   "rcs_m2": 5.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "第75集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_gj2_75",
+  "name": "攻击-2 察打一体无人机（第75集团军）",
+  "roster_path": "CN/PLA Army/主战装备/无人机/攻击-2(察打一体)",
+  "category": "uav",
+  "dimensions_m": {
+   "length": 8.0,
+   "wingspan": 14.0
+  },
+  "mass_kg": {
+   "empty": 800.0,
+   "max_takeoff": 1300.0
+  },
+  "performance": {
+   "max_speed_mps": 50.0,
+   "ceiling_m": 8000.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 3000000.0
+  },
+  "signatures": {
+   "rcs_m2": 1.0
+  },
+  "sensors": [
+   {
+    "sensor": "cn_uav_eo",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "akd_10",
+    "count": 4
+   }
+  ],
+  "crew": 0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "第75集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_15_76",
+  "name": "15式 轻型坦克（第76集团军）",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/15式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.5,
+   "width": 3.2,
+   "height": 2.3
+  },
+  "mass_kg": 36000.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_105mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第76集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_96b_76",
+  "name": "96B 主战坦克（第76集团军）",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/96B式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.5,
+   "width": 3.4,
+   "height": 2.3
+  },
+  "mass_kg": 43500.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第76集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_04a_76",
+  "name": "04A 步兵战车（第76集团军）",
+  "roster_path": "CN/PLA Army/主战装备/步兵战车/04A式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.2,
+   "width": 3.2,
+   "height": 2.5
+  },
+  "mass_kg": 26000.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_100mm_gun",
+    "count": 1
+   },
+   {
+    "weapon": "cn_30mm_autocannon",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第76集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_pcl181_76",
+  "name": "PCL-181 155mm 车载炮（第76集团军）",
+  "roster_path": "CN/PLA Army/主战装备/车载火炮/PCL-181",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 25000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_155mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第76集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_phl191_750_76",
+  "name": "PHL-191 750mm 模块（第76集团军）",
+  "roster_path": "CN/PLA Army/主战装备/远程火箭炮/PHL-191/750mm 模块",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "phl191_750mm",
+    "count": 2
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第76集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_plz07_76",
+  "name": "PLZ-07 122mm 自行炮（第76集团军）",
+  "roster_path": "CN/PLA Army/主战装备/自行火炮/PLZ-07",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.6,
+   "width": 2.8,
+   "height": 2.5
+  },
+  "mass_kg": 24300.0,
+  "performance": {
+   "max_speed_kmh": 55.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_122mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第76集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hq17_76",
+  "name": "红旗-17（第76集团军）",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/红旗-17",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.2,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 600.0,
+   "deploy_time_s": 60.0
+  },
+  "sensors": [
+   {
+    "sensor": "hq17_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_17",
+    "count": 8
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第76集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z10_76",
+  "name": "直-10（第76集团军）",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-10/直-10 基本型",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 14.15,
+   "wingspan": 12.0
+  },
+  "mass_kg": {
+   "empty": 5100.0,
+   "max_takeoff": 7000.0
+  },
+  "performance": {
+   "max_speed_mps": 81.0,
+   "ceiling_m": 6400.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 800000.0
+  },
+  "signatures": {
+   "rcs_m2": 3.0
+  },
+  "sensors": [
+   {
+    "sensor": "helo_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "akd_10",
+    "count": 8
+   },
+   {
+    "weapon": "ty_90",
+    "count": 2
+   },
+   {
+    "weapon": "cn_23mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "第76集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z20_76",
+  "name": "直-20（第76集团军）",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-20",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 15.6,
+   "wingspan": 16.4
+  },
+  "mass_kg": {
+   "empty": 5000.0,
+   "max_takeoff": 10000.0
+  },
+  "performance": {
+   "max_speed_mps": 83.0,
+   "ceiling_m": 6000.0,
+   "combat_radius_m": 500000.0,
+   "ferry_range_m": 1200000.0
+  },
+  "signatures": {
+   "rcs_m2": 5.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "第76集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_bzk005_76",
+  "name": "BZK-005 侦察无人机（第76集团军）",
+  "roster_path": "CN/PLA Army/主战装备/无人机/BZK-005(侦察校射)",
+  "category": "uav",
+  "dimensions_m": {
+   "length": 8.0,
+   "wingspan": 18.0
+  },
+  "mass_kg": {
+   "empty": 800.0,
+   "max_takeoff": 1200.0
+  },
+  "performance": {
+   "max_speed_mps": 40.0,
+   "ceiling_m": 8000.0,
+   "combat_radius_m": 500000.0,
+   "ferry_range_m": 3000000.0
+  },
+  "signatures": {
+   "rcs_m2": 1.0
+  },
+  "sensors": [
+   {
+    "sensor": "cn_uav_eo",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "crew": 0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "第76集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_99a_77",
+  "name": "99A 主战坦克（第77集团军）",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/99A式/99A",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.6,
+   "width": 3.5,
+   "height": 2.4
+  },
+  "mass_kg": 58000.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第77集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_96a_77",
+  "name": "96A 主战坦克（第77集团军）",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/96A式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.5,
+   "width": 3.4,
+   "height": 2.3
+  },
+  "mass_kg": 42500.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第77集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_04a_77",
+  "name": "04A 步兵战车（第77集团军）",
+  "roster_path": "CN/PLA Army/主战装备/步兵战车/04A式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.2,
+   "width": 3.2,
+   "height": 2.5
+  },
+  "mass_kg": 26000.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_100mm_gun",
+    "count": 1
+   },
+   {
+    "weapon": "cn_30mm_autocannon",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第77集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_phl191_370_77",
+  "name": "PHL-191 370mm 模块（第77集团军）",
+  "roster_path": "CN/PLA Army/主战装备/远程火箭炮/PHL-191/370mm 模块",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "phl191_370mm",
+    "count": 8
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第77集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_phl191_750_77",
+  "name": "PHL-191 750mm 模块（第77集团军）",
+  "roster_path": "CN/PLA Army/主战装备/远程火箭炮/PHL-191/750mm 模块",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "phl191_750mm",
+    "count": 2
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第77集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_plz05a_77",
+  "name": "PLZ-05A 155mm 自行炮（第77集团军）",
+  "roster_path": "CN/PLA Army/主战装备/自行火炮/PLZ-05/PLZ-05A",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 11.0,
+   "width": 3.4,
+   "height": 2.8
+  },
+  "mass_kg": 44000.0,
+  "performance": {
+   "max_speed_kmh": 56.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_155mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第77集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hq17_77",
+  "name": "红旗-17（第77集团军）",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/红旗-17",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.2,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 600.0,
+   "deploy_time_s": 60.0
+  },
+  "sensors": [
+   {
+    "sensor": "hq17_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_17",
+    "count": 8
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第77集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z10a_77",
+  "name": "直-10 改进型(增推)（第77集团军）",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-10/直-10 改进型(增推)",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 14.15,
+   "wingspan": 12.0
+  },
+  "mass_kg": {
+   "empty": 5300.0,
+   "max_takeoff": 7500.0
+  },
+  "performance": {
+   "max_speed_mps": 83.0,
+   "ceiling_m": 6400.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 800000.0
+  },
+  "signatures": {
+   "rcs_m2": 3.0
+  },
+  "sensors": [
+   {
+    "sensor": "helo_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "akd_10",
+    "count": 8
+   },
+   {
+    "weapon": "ty_90",
+    "count": 2
+   },
+   {
+    "weapon": "cn_23mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "第77集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z20_77",
+  "name": "直-20（第77集团军）",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-20",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 15.6,
+   "wingspan": 16.4
+  },
+  "mass_kg": {
+   "empty": 5000.0,
+   "max_takeoff": 10000.0
+  },
+  "performance": {
+   "max_speed_mps": 83.0,
+   "ceiling_m": 6000.0,
+   "combat_radius_m": 500000.0,
+   "ferry_range_m": 1200000.0
+  },
+  "signatures": {
+   "rcs_m2": 5.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "第77集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_gj2_77",
+  "name": "攻击-2 察打一体无人机（第77集团军）",
+  "roster_path": "CN/PLA Army/主战装备/无人机/攻击-2(察打一体)",
+  "category": "uav",
+  "dimensions_m": {
+   "length": 8.0,
+   "wingspan": 14.0
+  },
+  "mass_kg": {
+   "empty": 800.0,
+   "max_takeoff": 1300.0
+  },
+  "performance": {
+   "max_speed_mps": 50.0,
+   "ceiling_m": 8000.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 3000000.0
+  },
+  "signatures": {
+   "rcs_m2": 1.0
+  },
+  "sensors": [
+   {
+    "sensor": "cn_uav_eo",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "akd_10",
+    "count": 4
+   }
+  ],
+  "crew": 0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "第77集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_99a_78",
+  "name": "99A 主战坦克（第78集团军）",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/99A式/99A",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.6,
+   "width": 3.5,
+   "height": 2.4
+  },
+  "mass_kg": 58000.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第78集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_96b_78",
+  "name": "96B 主战坦克（第78集团军）",
+  "roster_path": "CN/PLA Army/主战装备/主战坦克/96B式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.5,
+   "width": 3.4,
+   "height": 2.3
+  },
+  "mass_kg": 43500.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "zpt_125mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第78集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_04a_78",
+  "name": "04A 步兵战车（第78集团军）",
+  "roster_path": "CN/PLA Army/主战装备/步兵战车/04A式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.2,
+   "width": 3.2,
+   "height": 2.5
+  },
+  "mass_kg": 26000.0,
+  "performance": {
+   "max_speed_kmh": 65.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_100mm_gun",
+    "count": 1
+   },
+   {
+    "weapon": "cn_30mm_autocannon",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第78集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_08_78",
+  "name": "08式 轮式步兵战车（第78集团军）",
+  "roster_path": "CN/PLA Army/主战装备/步兵战车/08式轮式",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 2.4
+  },
+  "mass_kg": 21000.0,
+  "performance": {
+   "max_speed_kmh": 100.0,
+   "range_km": 800.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_30mm_autocannon",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第78集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_phl191_370_78",
+  "name": "PHL-191 370mm 模块（第78集团军）",
+  "roster_path": "CN/PLA Army/主战装备/远程火箭炮/PHL-191/370mm 模块",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "phl191_370mm",
+    "count": 8
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第78集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_pcl181_78",
+  "name": "PCL-181 155mm 车载炮（第78集团军）",
+  "roster_path": "CN/PLA Army/主战装备/车载火炮/PCL-181",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 25000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 600.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_155mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第78集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_plz05a_78",
+  "name": "PLZ-05A 155mm 自行炮（第78集团军）",
+  "roster_path": "CN/PLA Army/主战装备/自行火炮/PLZ-05/PLZ-05A",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 11.0,
+   "width": 3.4,
+   "height": 2.8
+  },
+  "mass_kg": 44000.0,
+  "performance": {
+   "max_speed_kmh": 56.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cn_155mm_howitzer",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第78集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_hq17_78",
+  "name": "红旗-17（第78集团军）",
+  "roster_path": "CN/PLA Army/主战装备/防空装备/红旗-17",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 7.0,
+   "width": 3.2,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 600.0,
+   "deploy_time_s": 60.0
+  },
+  "sensors": [
+   {
+    "sensor": "hq17_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_17",
+    "count": 8
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "第78集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_ground_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z10_78",
+  "name": "直-10（第78集团军）",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-10/直-10 基本型",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 14.15,
+   "wingspan": 12.0
+  },
+  "mass_kg": {
+   "empty": 5100.0,
+   "max_takeoff": 7000.0
+  },
+  "performance": {
+   "max_speed_mps": 81.0,
+   "ceiling_m": 6400.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 800000.0
+  },
+  "signatures": {
+   "rcs_m2": 3.0
+  },
+  "sensors": [
+   {
+    "sensor": "helo_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "akd_10",
+    "count": 8
+   },
+   {
+    "weapon": "ty_90",
+    "count": 2
+   },
+   {
+    "weapon": "cn_23mm_gun",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "第78集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_z20_78",
+  "name": "直-20（第78集团军）",
+  "roster_path": "CN/PLA Army/主战装备/直升机/直-20",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 15.6,
+   "wingspan": 16.4
+  },
+  "mass_kg": {
+   "empty": 5000.0,
+   "max_takeoff": 10000.0
+  },
+  "performance": {
+   "max_speed_mps": 83.0,
+   "ceiling_m": 6000.0,
+   "combat_radius_m": 500000.0,
+   "ferry_range_m": 1200000.0
+  },
+  "signatures": {
+   "rcs_m2": 5.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "第78集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_helo_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "a_gj2_78",
+  "name": "攻击-2 察打一体无人机（第78集团军）",
+  "roster_path": "CN/PLA Army/主战装备/无人机/攻击-2(察打一体)",
+  "category": "uav",
+  "dimensions_m": {
+   "length": 8.0,
+   "wingspan": 14.0
+  },
+  "mass_kg": {
+   "empty": 800.0,
+   "max_takeoff": 1300.0
+  },
+  "performance": {
+   "max_speed_mps": 50.0,
+   "ceiling_m": 8000.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 3000000.0
+  },
+  "signatures": {
+   "rcs_m2": 1.0
+  },
+  "sensors": [
+   {
+    "sensor": "cn_uav_eo",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "akd_10",
+    "count": 4
+   }
+  ],
+  "crew": 0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/航程取公开数据量级",
+  "notes": "第78集团军重写编制；数量按强敌口径估算。",
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ }
+]

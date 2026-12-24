@@ -1,0 +1,2081 @@
+[
+ {
+  "id": "base_qingdao",
+  "name": "青岛基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "lat": 36.07,
+  "lon": 120.38,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 10,
+   "drydocks": 2,
+   "repair_level": 3,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计：北海舰队主要基地",
+  "notes": "",
+  "service": "PLA Navy"
+ },
+ {
+  "id": "base_dalian",
+  "name": "大连基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "lat": 38.92,
+  "lon": 121.63,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 8,
+   "drydocks": 2,
+   "repair_level": 3,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Navy"
+ },
+ {
+  "id": "base_zhoushan",
+  "name": "舟山基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "lat": 30.0,
+  "lon": 122.1,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 12,
+   "drydocks": 3,
+   "repair_level": 3,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计：东海舰队主要基地",
+  "notes": "",
+  "service": "PLA Navy"
+ },
+ {
+  "id": "base_ningbo",
+  "name": "宁波基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "lat": 29.87,
+  "lon": 121.55,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 8,
+   "drydocks": 1,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Navy"
+ },
+ {
+  "id": "base_zhanjiang",
+  "name": "湛江基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "lat": 21.27,
+  "lon": 110.35,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 10,
+   "drydocks": 2,
+   "repair_level": 3,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计：南海舰队主要基地",
+  "notes": "",
+  "service": "PLA Navy"
+ },
+ {
+  "id": "base_sanya",
+  "name": "三亚基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "lat": 18.25,
+  "lon": 109.51,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 12,
+   "drydocks": 3,
+   "repair_level": 3,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计：南海舰队核潜艇基地",
+  "notes": "",
+  "service": "PLA Navy"
+ },
+ {
+  "id": "base_woody",
+  "name": "永兴岛基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "lat": 16.83,
+  "lon": 112.33,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 4,
+   "drydocks": 0,
+   "repair_level": 1,
+   "fuel_kg": 300000.0,
+   "ammo_kg": 200000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Navy"
+ },
+ {
+  "id": "base_mischief",
+  "name": "美济礁基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "lat": 9.9,
+  "lon": 115.5,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 4,
+   "drydocks": 0,
+   "repair_level": 1,
+   "fuel_kg": 300000.0,
+   "ammo_kg": 200000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Navy"
+ },
+ {
+  "id": "base_fiery_cross",
+  "name": "永暑礁基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "lat": 9.55,
+  "lon": 112.9,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 4,
+   "drydocks": 0,
+   "repair_level": 1,
+   "fuel_kg": 300000.0,
+   "ammo_kg": 200000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Navy"
+ },
+ {
+  "id": "base_wuhu",
+  "name": "芜湖机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 31.3,
+  "lon": 118.4,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "ground_ylc8b",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "capacity": {
+   "parking": 48,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 90.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 800000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 芜湖基地/空军第9旅歼-20A（强敌口径）",
+  "notes": "芜湖：空军第9旅 J-20A；J-20S、攻击-11、无侦-10 尚未确认常驻，置 0；保留场务、发动机修理、伞降救援保障分队。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_suixi",
+  "name": "遂溪机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 21.2,
+  "lon": 110.2,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "ground_ylc8b",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "capacity": {
+   "parking": 64,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 60.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 800000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 遂溪基地/空军第6旅 J-16、苏-35SK、J-16D（强敌口径）",
+  "notes": "遂溪：空军第6旅 J-16 与苏-35SK；J-16D 电子战型按 8 架；j16d_ew 重复条置 0；停车位调到 64。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_anshan",
+  "name": "鞍山机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 41.1,
+  "lon": 122.9,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "ground_ylc8b",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "capacity": {
+   "parking": 48,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 30.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 2500000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_cangzhou",
+  "name": "沧州机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 38.3,
+  "lon": 116.8,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "ground_ylc8b",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "capacity": {
+   "parking": 48,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 2500000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计：飞训基地",
+  "notes": "",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_anqing",
+  "name": "安庆机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 30.5,
+  "lon": 117.0,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "ground_ylc8b",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "capacity": {
+   "parking": 48,
+   "runways": [
+    {
+     "length_m": 2800.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 安庆基地/空军第10轰炸机师 H-6K（强敌口径）",
+  "notes": "安庆：第10轰炸机师 H-6K；H-6N 当前驻桂林；H-5/H-6/H-6G/轰油-6/J-8F/无侦-5 置 0；保留高新、直-8K 与保障分队。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_fuzhou",
+  "name": "福州机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 26.1,
+  "lon": 119.3,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "ground_ylc8b",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "capacity": {
+   "parking": 32,
+   "runways": [
+    {
+     "length_m": 2800.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_shantou",
+  "name": "汕头机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 23.35,
+  "lon": 116.7,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "ground_ylc8b",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "capacity": {
+   "parking": 32,
+   "runways": [
+    {
+     "length_m": 2800.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_lingshui",
+  "name": "陵水机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 18.5,
+  "lon": 110.0,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "ground_ylc8b",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "capacity": {
+   "parking": 40,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 陵水/南海方向海军航空兵 H-6J、空警-500/500A（强敌口径）",
+  "notes": "陵水：H-6J 24、KJ-500 8、KJ-500A 4；停车位 40。H-6J 实际为海军航空兵，当前数据的 service 仍按 PLA Air Force 归类，待统一。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_guilin",
+  "name": "桂林机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 25.2,
+  "lon": 110.3,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "ground_ylc8b",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "capacity": {
+   "parking": 40,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_radar_fuzhou",
+  "name": "福州雷达站",
+  "category": "radar_site",
+  "nation": "CN",
+  "lat": 26.0,
+  "lon": 119.4,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "ground_ylc8b",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "capacity": {
+   "height_m": 30.0,
+   "mobility": "fixed"
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_radar_sanya",
+  "name": "三亚雷达站",
+  "category": "radar_site",
+  "nation": "CN",
+  "lat": 18.3,
+  "lon": 109.5,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "ground_ylc8b",
+    "count": 1
+   },
+   {
+    "sensor": "ground_jy27a",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "capacity": {
+   "height_m": 30.0,
+   "mobility": "fixed"
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_radar_woody",
+  "name": "永兴岛雷达站",
+  "category": "radar_site",
+  "nation": "CN",
+  "lat": 16.84,
+  "lon": 112.34,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "ground_ylc8b",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "capacity": {
+   "height_m": 25.0,
+   "mobility": "fixed"
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_sam_shanghai",
+  "name": "上海防空阵地",
+  "category": "sam_site",
+  "nation": "CN",
+  "lat": 31.23,
+  "lon": 121.47,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "hq9_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_9b",
+    "count": 8
+   }
+  ],
+  "capacity": {
+   "launchers": 8,
+   "reload_s": 300.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_sam_fuzhou",
+  "name": "福州防空阵地",
+  "category": "sam_site",
+  "nation": "CN",
+  "lat": 26.08,
+  "lon": 119.3,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "hq9_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_9b",
+    "count": 8
+   }
+  ],
+  "capacity": {
+   "launchers": 8,
+   "reload_s": 300.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_sam_guangzhou",
+  "name": "广州防空阵地",
+  "category": "sam_site",
+  "nation": "CN",
+  "lat": 23.13,
+  "lon": 113.26,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "hq9_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_9b",
+    "count": 8
+   }
+  ],
+  "capacity": {
+   "launchers": 8,
+   "reload_s": 300.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_sam_beijing",
+  "name": "北京防空阵地",
+  "category": "sam_site",
+  "nation": "CN",
+  "lat": 39.9,
+  "lon": 116.4,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [
+   {
+    "sensor": "s400_radar",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "s_400",
+    "count": 8
+   }
+  ],
+  "capacity": {
+   "launchers": 8,
+   "reload_s": 300.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "S-400 部署位置公开报道较多，此处为近似",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_command_beijing",
+  "name": "北京指挥所",
+  "category": "command_post",
+  "nation": "CN",
+  "lat": 39.9,
+  "lon": 116.4,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "staff": 300
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "联合作战"
+ },
+ {
+  "id": "base_command_east",
+  "name": "东部战区指挥所",
+  "category": "command_post",
+  "nation": "CN",
+  "lat": 32.06,
+  "lon": 118.8,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "staff": 200
+  },
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "service": "联合作战"
+ },
+ {
+  "id": "base_army_71",
+  "name": "第71集团军基地",
+  "category": "ground_base",
+  "nation": "CN",
+  "service": "PLA Army",
+  "lat": 34.26,
+  "lon": 117.19,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 第71集团军（东部战区/徐州）现代重装编制（强敌口径）",
+  "notes": "第71集团军：99A/96B/04A重装合成、PHL-191 370/750、PLZ-07、HQ-17、Z-10、GJ-2、通信干扰；DF-11A 已转存武汉仓库并置 0。"
+ },
+ {
+  "id": "base_army_72",
+  "name": "第72集团军基地",
+  "category": "ground_base",
+  "nation": "CN",
+  "service": "PLA Army",
+  "lat": 30.87,
+  "lon": 120.09,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开报道：集团军机关驻地城市；位置/容量为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_army_73",
+  "name": "第73集团军基地",
+  "category": "ground_base",
+  "nation": "CN",
+  "service": "PLA Army",
+  "lat": 24.48,
+  "lon": 118.09,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开报道：集团军机关驻地城市；位置/容量为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_army_74",
+  "name": "第74集团军基地",
+  "category": "ground_base",
+  "nation": "CN",
+  "service": "PLA Army",
+  "lat": 23.11,
+  "lon": 114.42,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开报道：集团军机关驻地城市；位置/容量为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_army_79",
+  "name": "第79集团军基地",
+  "category": "ground_base",
+  "nation": "CN",
+  "service": "PLA Army",
+  "lat": 41.27,
+  "lon": 123.17,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开报道：集团军机关驻地城市；位置/容量为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_army_80",
+  "name": "第80集团军基地",
+  "category": "ground_base",
+  "nation": "CN",
+  "service": "PLA Army",
+  "lat": 36.71,
+  "lon": 119.16,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开报道：集团军机关驻地城市；位置/容量为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_army_81",
+  "name": "第81集团军基地",
+  "category": "ground_base",
+  "nation": "CN",
+  "service": "PLA Army",
+  "lat": 40.82,
+  "lon": 114.88,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开报道：集团军机关驻地城市；位置/容量为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_army_82",
+  "name": "第82集团军基地",
+  "category": "ground_base",
+  "nation": "CN",
+  "service": "PLA Army",
+  "lat": 38.87,
+  "lon": 115.46,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开报道：集团军机关驻地城市；位置/容量为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_army_83",
+  "name": "第83集团军基地",
+  "category": "ground_base",
+  "nation": "CN",
+  "service": "PLA Army",
+  "lat": 35.3,
+  "lon": 113.93,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开报道：集团军机关驻地城市；位置/容量为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_rf_61",
+  "name": "火箭军61基地",
+  "category": "missile_site",
+  "nation": "CN",
+  "service": "PLA Rocket Force",
+  "lat": 29.71,
+  "lon": 118.34,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cj_10",
+    "count": 1
+   },
+   {
+    "weapon": "df_15b",
+    "count": 1
+   },
+   {
+    "weapon": "df_16",
+    "count": 1
+   },
+   {
+    "weapon": "df_17",
+    "count": 1
+   },
+   {
+    "weapon": "df_21d",
+    "count": 1
+   },
+   {
+    "weapon": "df_26",
+    "count": 2
+   }
+  ],
+  "capacity": {
+   "launchers": 6,
+   "reload_s": 600.0,
+   "fuel_kg": 800000.0,
+   "ammo_kg": 300000.0
+  },
+  "confidence": "estimate",
+  "source": "公开报道：火箭军基地机关驻地近似；具体部署保密",
+  "notes": "阵地内导弹型号按编制内火箭军单位汇总（占位，未计实际库存）。"
+ },
+ {
+  "id": "base_rf_63",
+  "name": "火箭军63基地",
+  "category": "missile_site",
+  "nation": "CN",
+  "service": "PLA Rocket Force",
+  "lat": 27.55,
+  "lon": 110.0,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cj_100",
+    "count": 1
+   },
+   {
+    "weapon": "cj_10a",
+    "count": 1
+   },
+   {
+    "weapon": "df_11a",
+    "count": 1
+   },
+   {
+    "weapon": "df_16a",
+    "count": 2
+   },
+   {
+    "weapon": "df_21",
+    "count": 1
+   },
+   {
+    "weapon": "df_21c",
+    "count": 1
+   },
+   {
+    "weapon": "df_26b",
+    "count": 1
+   }
+  ],
+  "capacity": {
+   "launchers": 6,
+   "reload_s": 600.0,
+   "fuel_kg": 800000.0,
+   "ammo_kg": 300000.0
+  },
+  "confidence": "estimate",
+  "source": "公开报道：火箭军基地机关驻地近似；具体部署保密",
+  "notes": "阵地内导弹型号按编制内火箭军单位汇总（占位，未计实际库存）。"
+ },
+ {
+  "id": "base_rf_65",
+  "name": "火箭军65基地",
+  "category": "missile_site",
+  "nation": "CN",
+  "service": "PLA Rocket Force",
+  "lat": 41.8,
+  "lon": 123.43,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "df_31ag",
+    "count": 1
+   },
+   {
+    "weapon": "df_41",
+    "count": 1
+   }
+  ],
+  "capacity": {
+   "launchers": 6,
+   "reload_s": 600.0,
+   "fuel_kg": 800000.0,
+   "ammo_kg": 300000.0
+  },
+  "confidence": "estimate",
+  "source": "公开报道：火箭军基地机关驻地近似；具体部署保密",
+  "notes": "阵地内导弹型号按编制内火箭军单位汇总（占位，未计实际库存）。"
+ },
+ {
+  "id": "base_rf_66",
+  "name": "火箭军66基地",
+  "category": "missile_site",
+  "nation": "CN",
+  "service": "PLA Rocket Force",
+  "lat": 34.62,
+  "lon": 112.45,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "cj_20",
+    "count": 1
+   },
+   {
+    "weapon": "df_11",
+    "count": 1
+   },
+   {
+    "weapon": "df_15",
+    "count": 1
+   },
+   {
+    "weapon": "df_31",
+    "count": 2
+   },
+   {
+    "weapon": "df_31a",
+    "count": 1
+   },
+   {
+    "weapon": "df_5",
+    "count": 1
+   },
+   {
+    "weapon": "df_5a",
+    "count": 1
+   },
+   {
+    "weapon": "df_5b",
+    "count": 1
+   },
+   {
+    "weapon": "df_5c",
+    "count": 1
+   }
+  ],
+  "capacity": {
+   "launchers": 6,
+   "reload_s": 600.0,
+   "fuel_kg": 800000.0,
+   "ammo_kg": 300000.0
+  },
+  "confidence": "estimate",
+  "source": "公开报道：火箭军基地机关驻地近似；具体部署保密",
+  "notes": "阵地内导弹型号按编制内火箭军单位汇总（占位，未计实际库存）。"
+ },
+ {
+  "id": "base_rf_67",
+  "name": "火箭军67基地",
+  "category": "missile_site",
+  "nation": "CN",
+  "service": "PLA Rocket Force",
+  "lat": 34.36,
+  "lon": 107.24,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "df_2",
+    "count": 1
+   },
+   {
+    "weapon": "df_3",
+    "count": 1
+   },
+   {
+    "weapon": "df_4",
+    "count": 2
+   }
+  ],
+  "capacity": {
+   "launchers": 6,
+   "reload_s": 600.0,
+   "fuel_kg": 800000.0,
+   "ammo_kg": 300000.0
+  },
+  "confidence": "estimate",
+  "source": "公开报道：火箭军基地机关驻地近似；具体部署保密",
+  "notes": "阵地内导弹型号按编制内火箭军单位汇总（占位，未计实际库存）。"
+ },
+ {
+  "id": "base_af_jinan",
+  "name": "济南机场",
+  "category": "airbase",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 36.68,
+  "lon": 116.98,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 36,
+   "runways": [
+    {
+     "length_m": 3000,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：机场位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_af_zhengzhou",
+  "name": "郑州机场",
+  "category": "airbase",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 34.75,
+  "lon": 113.62,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 48,
+   "runways": [
+    {
+     "length_m": 3000,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：机场位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_af_wuhan",
+  "name": "武汉机场",
+  "category": "airbase",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 30.78,
+  "lon": 114.21,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 48,
+   "runways": [
+    {
+     "length_m": 3000,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：机场位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_af_changsha",
+  "name": "长沙机场",
+  "category": "airbase",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 28.23,
+  "lon": 112.94,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 40,
+   "runways": [
+    {
+     "length_m": 2800,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：机场位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_af_guangzhou",
+  "name": "广州机场",
+  "category": "airbase",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 23.13,
+  "lon": 113.26,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 48,
+   "runways": [
+    {
+     "length_m": 3000,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：机场位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_af_nanning",
+  "name": "南宁机场",
+  "category": "airbase",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 22.82,
+  "lon": 108.37,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 36,
+   "runways": [
+    {
+     "length_m": 2800,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：机场位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_af_xian",
+  "name": "西安机场",
+  "category": "airbase",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 34.34,
+  "lon": 108.94,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 48,
+   "runways": [
+    {
+     "length_m": 3000,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：机场位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_af_shenyang",
+  "name": "沈阳机场",
+  "category": "airbase",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 41.8,
+  "lon": 123.43,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 48,
+   "runways": [
+    {
+     "length_m": 3000,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：机场位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_af_changchun",
+  "name": "长春机场",
+  "category": "airbase",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 43.9,
+  "lon": 125.32,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 40,
+   "runways": [
+    {
+     "length_m": 2800,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：机场位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_af_taiyuan",
+  "name": "太原机场",
+  "category": "airbase",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 37.87,
+  "lon": 112.55,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 36,
+   "runways": [
+    {
+     "length_m": 2800,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：机场位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_af_hangzhou",
+  "name": "杭州机场",
+  "category": "airbase",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 30.27,
+  "lon": 120.15,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 40,
+   "runways": [
+    {
+     "length_m": 2800,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：机场位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_af_nanjing",
+  "name": "南京机场",
+  "category": "airbase",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 32.06,
+  "lon": 118.8,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 48,
+   "runways": [
+    {
+     "length_m": 3000,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 600000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：机场位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_navy_xiamen",
+  "name": "厦门基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "service": "PLA Navy",
+  "lat": 24.48,
+  "lon": 118.09,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 6,
+   "drydocks": 1,
+   "repair_level": 2,
+   "fuel_kg": 1200000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：军港位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_navy_shanghai",
+  "name": "上海基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "service": "PLA Navy",
+  "lat": 31.23,
+  "lon": 121.47,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 8,
+   "drydocks": 2,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：军港位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_navy_huludao",
+  "name": "葫芦岛基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "service": "PLA Navy",
+  "lat": 40.71,
+  "lon": 120.84,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 6,
+   "drydocks": 1,
+   "repair_level": 2,
+   "fuel_kg": 1200000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：军港位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_navy_shantou",
+  "name": "汕头基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "service": "PLA Navy",
+  "lat": 23.35,
+  "lon": 116.7,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 4,
+   "drydocks": 0,
+   "repair_level": 2,
+   "fuel_kg": 800000.0,
+   "ammo_kg": 300000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：军港位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_navy_wenzhou",
+  "name": "温州基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "service": "PLA Navy",
+  "lat": 28.0,
+  "lon": 120.7,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 4,
+   "drydocks": 0,
+   "repair_level": 2,
+   "fuel_kg": 800000.0,
+   "ammo_kg": 300000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：军港位置公开，容量为估计",
+  "notes": ""
+ },
+ {
+  "id": "base_radar_xiamen",
+  "name": "厦门雷达站",
+  "category": "radar_site",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 24.48,
+  "lon": 118.09,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "height_m": 25.0,
+   "mobility": "fixed"
+  },
+  "confidence": "estimate",
+  "source": "公开资料：雷达站位置近似",
+  "notes": ""
+ },
+ {
+  "id": "base_radar_haikou",
+  "name": "海口雷达站",
+  "category": "radar_site",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 20.04,
+  "lon": 110.34,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "height_m": 20.0,
+   "mobility": "fixed"
+  },
+  "confidence": "estimate",
+  "source": "公开资料：雷达站位置近似",
+  "notes": ""
+ },
+ {
+  "id": "base_radar_zhoushan",
+  "name": "舟山雷达站",
+  "category": "radar_site",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 30.0,
+  "lon": 122.1,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "height_m": 25.0,
+   "mobility": "fixed"
+  },
+  "confidence": "estimate",
+  "source": "公开资料：雷达站位置近似",
+  "notes": ""
+ },
+ {
+  "id": "base_radar_zhanjiang",
+  "name": "湛江雷达站",
+  "category": "radar_site",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 21.27,
+  "lon": 110.35,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "height_m": 25.0,
+   "mobility": "fixed"
+  },
+  "confidence": "estimate",
+  "source": "公开资料：雷达站位置近似",
+  "notes": ""
+ },
+ {
+  "id": "base_sam_nanjing",
+  "name": "南京防空阵地",
+  "category": "sam_site",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 32.06,
+  "lon": 118.8,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "launchers": 8,
+   "reload_s": 300.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：防空阵地位置近似",
+  "notes": ""
+ },
+ {
+  "id": "base_sam_wuhan",
+  "name": "武汉防空阵地",
+  "category": "sam_site",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 30.59,
+  "lon": 114.3,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "launchers": 8,
+   "reload_s": 300.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：防空阵地位置近似",
+  "notes": ""
+ },
+ {
+  "id": "base_sam_xian",
+  "name": "西安防空阵地",
+  "category": "sam_site",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 34.34,
+  "lon": 108.94,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "launchers": 8,
+   "reload_s": 300.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：防空阵地位置近似",
+  "notes": ""
+ },
+ {
+  "id": "base_sam_dalian",
+  "name": "大连防空阵地",
+  "category": "sam_site",
+  "nation": "CN",
+  "service": "PLA Air Force",
+  "lat": 38.92,
+  "lon": 121.63,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "launchers": 8,
+   "reload_s": 300.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：防空阵地位置近似",
+  "notes": ""
+ },
+ {
+  "id": "base_command_south",
+  "name": "南部战区指挥所",
+  "category": "command_post",
+  "nation": "CN",
+  "service": "联合作战",
+  "lat": 23.13,
+  "lon": 113.26,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "staff": 250
+  },
+  "confidence": "estimate",
+  "source": "公开报道：战区指挥所驻地近似",
+  "notes": ""
+ },
+ {
+  "id": "base_command_north",
+  "name": "北部战区指挥所",
+  "category": "command_post",
+  "nation": "CN",
+  "service": "联合作战",
+  "lat": 41.8,
+  "lon": 123.43,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "staff": 200
+  },
+  "confidence": "estimate",
+  "source": "公开报道：战区指挥所驻地近似",
+  "notes": ""
+ },
+ {
+  "id": "base_command_central",
+  "name": "中部战区指挥所",
+  "category": "command_post",
+  "nation": "CN",
+  "service": "联合作战",
+  "lat": 39.9,
+  "lon": 116.4,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "staff": 250
+  },
+  "confidence": "estimate",
+  "source": "公开报道：战区指挥所驻地近似",
+  "notes": ""
+ },
+ {
+  "id": "base_depot_wuhan",
+  "name": "武汉仓库",
+  "category": "depot",
+  "nation": "CN",
+  "service": "联合作战",
+  "lat": 30.59,
+  "lon": 114.3,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0,
+   "repair_level": 1
+  },
+  "confidence": "estimate",
+  "source": "公开资料：仓库位置为量级估计",
+  "notes": " 第71集团军旧 DF-11A 封存于此（0）。"
+ },
+ {
+  "id": "base_depot_zhengzhou",
+  "name": "郑州仓库",
+  "category": "depot",
+  "nation": "CN",
+  "service": "联合作战",
+  "lat": 34.75,
+  "lon": 113.62,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0,
+   "repair_level": 1
+  },
+  "confidence": "estimate",
+  "source": "公开资料：仓库位置为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_depot_shenyang",
+  "name": "沈阳仓库",
+  "category": "depot",
+  "nation": "CN",
+  "service": "联合作战",
+  "lat": 41.8,
+  "lon": 123.43,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0,
+   "repair_level": 1
+  },
+  "confidence": "estimate",
+  "source": "公开资料：仓库位置为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_depot_guangzhou",
+  "name": "广州仓库",
+  "category": "depot",
+  "nation": "CN",
+  "service": "联合作战",
+  "lat": 23.13,
+  "lon": 113.26,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0,
+   "repair_level": 1
+  },
+  "confidence": "estimate",
+  "source": "公开资料：仓库位置为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_army_75",
+  "name": "第75集团军基地",
+  "category": "ground_base",
+  "nation": "CN",
+  "service": "PLA Army",
+  "lat": 25.04,
+  "lon": 105.0,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 第75集团军（南部战区/昆明）现代编制（强敌口径）",
+  "notes": "实际机关驻地约昆明；当前地图仅覆盖105–150E/5–45N，本基地为昆明的西缘投影，仅作战区/方向占位。15/96B/04A/08、PCL-181、PHL-191、HQ-17、Z-10/Z-20、GJ-2；装备数量级。"
+ },
+ {
+  "id": "base_army_76",
+  "name": "第76集团军基地",
+  "category": "ground_base",
+  "nation": "CN",
+  "service": "PLA Army",
+  "lat": 36.62,
+  "lon": 105.0,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 第76集团军（西部战区/西宁）现代编制（强敌口径）",
+  "notes": "实际机关驻地约西宁；当前地图仅覆盖105–150E/5–45N，本基地为西宁的西缘投影，仅作战区/方向占位。15/96B/04A、PCL-181、PHL-191、PLZ-07、HQ-17、Z-10/Z-20、BZK-005；装备数量级。"
+ },
+ {
+  "id": "base_army_77",
+  "name": "第77集团军基地",
+  "category": "ground_base",
+  "nation": "CN",
+  "service": "PLA Army",
+  "lat": 30.57,
+  "lon": 105.0,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 第77集团军（西部战区/成都）现代编制（强敌口径）",
+  "notes": "实际机关驻地约成都；当前地图仅覆盖105–150E/5–45N，本基地为成都的西缘投影，仅作战区/方向占位。99A/96A/04A、PHL-191、PLZ-05A、HQ-17、Z-10A/Z-20、GJ-2；装备数量级。"
+ },
+ {
+  "id": "base_army_78",
+  "name": "第78集团军基地",
+  "category": "ground_base",
+  "nation": "CN",
+  "service": "PLA Army",
+  "lat": 44.9,
+  "lon": 126.53,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 第78集团军（北部战区/哈尔滨）现代编制（强敌口径）",
+  "notes": "实际机关驻地约哈尔滨；当前地图仅覆盖105–150E/5–45N，本基地为哈尔滨的北缘投影，仅作战区/方向占位。99A/96B/04A/08、PHL-191、PCL-181、PLZ-05A、HQ-17、Z-10/Z-20、GJ-2；装备数量级。"
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "cuas_radar",
+  "name": "反无人机侦测雷达",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 0.5,
+  "reference_range_m": 20000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 50,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ },
+ {
+  "id": "ground_comm_jam",
+  "name": "通信干扰车",
+  "kind": "ecm",
+  "roles": [
+   "ecm"
+  ],
+  "reference_range_m": 50000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 1,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ },
+ {
+  "id": "ground_radar_jam",
+  "name": "雷达干扰车",
+  "kind": "ecm",
+  "roles": [
+   "ecm"
+  ],
+  "reference_range_m": 80000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 1,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ },
+ {
+  "id": "cuas_jammer",
+  "name": "反无人机干扰设备",
+  "kind": "ecm",
+  "roles": [
+   "ecm"
+  ],
+  "reference_range_m": 5000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 1,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：性能取公开报道中数量级",
+  "notes": ""
+ }
+]

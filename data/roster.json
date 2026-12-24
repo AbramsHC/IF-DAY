@@ -1,0 +1,5345 @@
+[
+ {
+  "name": "General Program",
+  "level": 0,
+  "children": []
+ },
+ {
+  "name": "CN",
+  "level": 0,
+  "children": [
+   {
+    "name": "PLA Air Force",
+    "level": 1,
+    "children": [
+     {
+      "name": "兵种构成",
+      "level": 2,
+      "children": [
+       {
+        "name": "航空兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "歼击航空兵",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "轰炸航空兵",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "运输航空兵",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "特种机部队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "地空导弹兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "远程防空",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "中程防空",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "近程防空",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "雷达兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "远程预警雷达",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "低空补盲雷达",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "机动雷达",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "空降兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "空降步兵",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "空降装甲",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "直升机分队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "电子对抗力量",
+        "level": 3,
+        "children": [
+         {
+          "name": "电子战飞机",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "地面电子对抗",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "主战装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "战斗机",
+        "level": 3,
+        "children": [
+         {
+          "name": "歼20隐身重型",
+          "level": 4,
+          "children": [
+           {
+            "name": "早期生产批次(AL-31F)",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "后续批次(涡扇-10C)",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "歼20A(改进型)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼20S(双座)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼35A",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼16(多用途重型)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼16D(电子战)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼10C",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼10B",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼10A",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼10S",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼11B",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼11BS",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼11BG",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼11A",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "苏35SK",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "苏-30MKK",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼轰-7A",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼轰-7AII",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼-8F/DF",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼-7G",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼轰-7",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "强-5",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼-7E",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼-7",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼-8B",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼-8",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼-6",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼-5",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "电子战飞机",
+        "level": 3,
+        "children": [
+         {
+          "name": "歼-16D",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "运-9G",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "运-9",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "高新系列(运-8 平台改型)",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "轰炸机",
+        "level": 3,
+        "children": [
+         {
+          "name": "轰-6K",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "轰-6N",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "轰-6J",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "轰-6G",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "轰-6",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "轰-5",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "运输机",
+        "level": 3,
+        "children": [
+         {
+          "name": "运-20",
+          "level": 4,
+          "children": [
+           {
+            "name": "运-20 基本型",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "运-20A(改进)",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "运-9",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "运-8",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "伊尔-76",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "运-7",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "运-5",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "加油机",
+        "level": 3,
+        "children": [
+         {
+          "name": "运油-20",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "轰油-6",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "预警机",
+        "level": 3,
+        "children": [
+         {
+          "name": "空警-500",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "空警-500A",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "空警-2000",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "空警-200",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "教练机",
+        "level": 3,
+        "children": [
+         {
+          "name": "初教-6",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "教-8",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "教-10",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "教-9",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼教-7",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼教-6",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "无人机",
+        "level": 3,
+        "children": [
+         {
+          "name": "无侦-7",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "无侦-10",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "无侦-8",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "攻击-11",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "攻击-2",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "无侦-5",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "地空导弹",
+        "level": 3,
+        "children": [
+         {
+          "name": "红旗-9B",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红旗-9",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红旗-22",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红旗-12",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "S-400",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红旗-6A",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "S-300PMU",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红旗-2",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "直升机",
+        "level": 3,
+        "children": [
+         {
+          "name": "直-8K",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "直-20",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "米-171",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "空降装备",
+        "level": 3,
+        "children": [
+         {
+          "name": "ZBD-03",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "空降突击车",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "保障装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "机场工程",
+        "level": 3,
+        "children": [
+         {
+          "name": "跑道抢修",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "场务保障",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "航材保障",
+        "level": 3,
+        "children": [
+         {
+          "name": "航材储供",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "发动机修理",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "雷达阵地",
+        "level": 3,
+        "children": [
+         {
+          "name": "固定阵地",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "机动阵地",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "气象",
+        "level": 3,
+        "children": [
+         {
+          "name": "气象雷达",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "气象卫星接收",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "搜索救援",
+        "level": 3,
+        "children": [
+         {
+          "name": "搜救直升机",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "伞降救援",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "电子信息装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "地面雷达网",
+        "level": 3,
+        "children": [
+         {
+          "name": "YLC-8B(反隐身)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "JY-27A(米波)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "YLC-2V(机动)",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "指挥自动化系统",
+        "level": 3,
+        "children": [
+         {
+          "name": "空军指挥所系统",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "空天信息链路",
+        "level": 3,
+        "children": [
+         {
+          "name": "卫星通信",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "数据链",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "电子对抗",
+        "level": 3,
+        "children": [
+         {
+          "name": "地面干扰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "侦察测向",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PLA Army",
+    "level": 1,
+    "children": [
+     {
+      "name": "兵种构成",
+      "level": 2,
+      "children": [
+       {
+        "name": "步兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "摩托化步兵",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "机械化步兵",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "轻型高机动步兵",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "山地步兵",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "装甲兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "重型合成旅",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "中型合成旅",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "轻型合成旅",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "炮兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "身管炮兵",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "火箭炮兵",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "反坦克导弹分队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "防空兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "中远程防空",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "近程防空",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "弹炮结合",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "陆军航空兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "武装直升机部队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "运输直升机部队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "侦察直升机分队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "工程兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "舟桥部队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "工程作业分队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "伪装分队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "防化兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "核生化侦察",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "洗消分队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "发烟分队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "通信兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "野战通信",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "数据链保障",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "特种作战力量",
+        "level": 3,
+        "children": [
+         {
+          "name": "特战旅",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "侦察分队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "主战装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "主战坦克",
+        "level": 3,
+        "children": [
+         {
+          "name": "99A式",
+          "level": 4,
+          "children": [
+           {
+            "name": "99A",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "99A2",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "99式",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "96B式",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "96A式",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "96式",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "15式",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "88A/88B式",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "99B",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "100式",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "59式及 59D",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "79式",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "69式",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "62式轻型坦克",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "63式水陆坦克",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "步兵战车",
+        "level": 3,
+        "children": [
+         {
+          "name": "04A式",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "04式",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "08式轮式",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "89式",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "86式",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "装甲输送车",
+        "level": 3,
+        "children": [
+         {
+          "name": "89式装甲输送车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "92式轮式装甲车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "63式装甲输送车",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "自行火炮",
+        "level": 3,
+        "children": [
+         {
+          "name": "PLZ-05",
+          "level": 4,
+          "children": [
+           {
+            "name": "PLZ-05 基本型",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "PLZ-05A",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "PLZ-07",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "PLZ-89",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "PLZ-83",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "车载火炮",
+        "level": 3,
+        "children": [
+         {
+          "name": "PCL-181",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "PLL-09",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "PLL-05",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "牵引火炮",
+        "level": 3,
+        "children": [
+         {
+          "name": "66式152mm 加榴炮",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "59式130mm 加农炮",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "83式122mm 榴弹炮",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "54式122mm 榴弹炮",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "远程火箭炮",
+        "level": 3,
+        "children": [
+         {
+          "name": "PHL-191",
+          "level": 4,
+          "children": [
+           {
+            "name": "370mm 模块",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "750mm 模块",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "PHL-03",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "PHL-11",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "89式122mm",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "81式122mm",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "63式107mm",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "战术导弹",
+        "level": 3,
+        "children": [
+         {
+          "name": "东风-11A(近程)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-15B(近程)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-16(中程)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-16A(改进型)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-11",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "反坦克导弹",
+        "level": 3,
+        "children": [
+         {
+          "name": "红箭-10(光纤制导,车载)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红箭-12(单兵)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红箭-9(车载)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红箭-8(车载/便携)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红箭-73",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "防空装备",
+        "level": 3,
+        "children": [
+         {
+          "name": "红旗-17",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红旗-17A(轮式底盘)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红旗-16A",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红旗-16B(增程)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红旗-7B",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "PGZ-09",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "PGZ-95",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红旗-2",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "红旗-61",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "直升机",
+        "level": 3,
+        "children": [
+         {
+          "name": "直-10",
+          "level": 4,
+          "children": [
+           {
+            "name": "直-10 基本型",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "直-10 改进型(增推)",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "直-19",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "直-20",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "直-8G",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "直-8L",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "直-9WZ",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "米-171",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "米-8",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "直-5",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "无人机",
+        "level": 3,
+        "children": [
+         {
+          "name": "攻击-2(察打一体)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "彩虹-4(察打一体)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "彩虹-5(察打一体)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "BZK-005(侦察校射)",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "保障装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "装甲抢修",
+        "level": 3,
+        "children": [
+         {
+          "name": "装甲抢修车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "坦克牵引车",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "工程作业",
+        "level": 3,
+        "children": [
+         {
+          "name": "推土机",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "挖掘机",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "架桥车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "重型舟桥",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "补给",
+        "level": 3,
+        "children": [
+         {
+          "name": "战术卡车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "油罐车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "野战炊事车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "卫生救护车",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "电子信息装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "野战通信网",
+        "level": 3,
+        "children": [
+         {
+          "name": "短波电台",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "超短波电台",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "卫星通信终端",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "战术数据链",
+        "level": 3,
+        "children": [
+         {
+          "name": "营连级数据链",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "指挥信息系统",
+        "level": 3,
+        "children": [
+         {
+          "name": "旅营连指挥系统",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "陆基电子对抗",
+        "level": 3,
+        "children": [
+         {
+          "name": "通信干扰车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "雷达干扰车",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "反无人机系统",
+        "level": 3,
+        "children": [
+         {
+          "name": "侦测雷达",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "干扰设备",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "硬杀伤武器",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PLA Navy",
+    "level": 1,
+    "children": [
+     {
+      "name": "兵种构成",
+      "level": 2,
+      "children": [
+       {
+        "name": "潜艇部队",
+        "level": 3,
+        "children": [
+         {
+          "name": "战略导弹核潜艇部队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "攻击核潜艇部队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "常规潜艇部队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "水面舰艇部队",
+        "level": 3,
+        "children": [
+         {
+          "name": "航母编队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "驱逐舰支队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "护卫舰支队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "登陆舰支队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "海军航空兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "舰载航空兵",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "岸基航空兵",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "直升机部队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "岸防兵",
+        "level": 3,
+        "children": [
+         {
+          "name": "岸舰导弹部队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "海岸防御部队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "海军陆战队",
+        "level": 3,
+        "children": [
+         {
+          "name": "两栖装甲分队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "陆战步兵",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "陆战特战",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "主战装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "航空母舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "辽宁舰(001型,1 艘)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "山东舰(002型,1 艘)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "福建舰(003型,1 艘)",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "驱逐舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "055型",
+          "level": 4,
+          "children": [
+           {
+            "name": "第一批",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "第二批",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "052D型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "052DL型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "052C型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "051C型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "051B型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "052B型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "956E/956EM 现代级",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "052型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "051型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "07型",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "护卫舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "054A型",
+          "level": 4,
+          "children": [
+           {
+            "name": "第一批",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "第二批",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "第三批",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "第四批",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "054B型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "056A型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "053H3型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "053H2/H1/H 型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "65型",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "导弹艇",
+        "level": 3,
+        "children": [
+         {
+          "name": "022型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "037II型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "021型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "024型",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "两栖舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "075型两栖攻击舰",
+          "level": 4,
+          "children": [
+           {
+            "name": "首批",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "后续批次",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "076型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "071型船坞登陆舰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "072A型坦克登陆舰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "072III型坦克登陆舰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "073A型中型登陆舰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "074A型登陆艇",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "726型气垫登陆艇",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "958型野牛气垫船",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "072型",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "潜艇",
+        "level": 3,
+        "children": [
+         {
+          "name": "094型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "094A型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "096型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "093型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "093A型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "093B型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "039A型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "039B型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "039C型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "039型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "基洛级",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "032型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "035型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "033型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "091型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "092型",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "舰载航空",
+        "level": 3,
+        "children": [
+         {
+          "name": "歼-15",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼-15T",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼-15D",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "歼-35",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "空警-600",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "直-20F(反潜)",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "直-18",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "直-9D",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "直-9C",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "卡-28",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "岸防",
+        "level": 3,
+        "children": [
+         {
+          "name": "鹰击-62",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "鹰击-12B",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "鹰击-8",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "海鹰-2",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "保障装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "综合补给舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "901型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "903型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "903A型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "904型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "904A/904B型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "908型",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "医院船",
+        "level": 3,
+        "children": [
+         {
+          "name": "和平方舟",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "920型",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "救捞船",
+        "level": 3,
+        "children": [
+         {
+          "name": "大马力远洋拖船",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "深潜救生艇",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "潜艇支援舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "926型",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "扫雷舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "082II型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "529型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "082型",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "训练舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "郑和舰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "戚继光舰",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "电子信息装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "舰载相控阵雷达",
+        "level": 3,
+        "children": [
+         {
+          "name": "346型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "346A型",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "346B型",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "综合作战系统",
+        "level": 3,
+        "children": [
+         {
+          "name": "舰载指挥控制系统",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "数据链",
+        "level": 3,
+        "children": [
+         {
+          "name": "全军综合数据链",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "协同交战能力",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "舰载电子战",
+        "level": 3,
+        "children": [
+         {
+          "name": "电子侦察",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "有源干扰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "箔条与诱饵",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "舰载声呐",
+        "level": 3,
+        "children": [
+         {
+          "name": "舰壳声呐",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "拖曳线列阵声呐",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "海洋监视卫星",
+        "level": 3,
+        "children": [
+         {
+          "name": "遥感系列",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "海洋系列",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PLA Rocket Force",
+    "level": 1,
+    "children": [
+     {
+      "name": "射程层级",
+      "level": 2,
+      "children": [
+       {
+        "name": "洲际弹道导弹",
+        "level": 3,
+        "children": [
+         {
+          "name": "东风-41",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-31AG",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-31A",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-5B",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-5C",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-31",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-5A",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-5",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-4",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-3",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-2",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "中远程弹道导弹",
+        "level": 3,
+        "children": [
+         {
+          "name": "东风-26",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-26B",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "中程弹道导弹",
+        "level": 3,
+        "children": [
+         {
+          "name": "东风-17",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-21D",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-21C",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-21",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "近程弹道导弹",
+        "level": 3,
+        "children": [
+         {
+          "name": "东风-16",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-16A",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-15B",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-11A",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-15",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "东风-11",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "巡航导弹",
+        "level": 3,
+        "children": [
+         {
+          "name": "长剑-10",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "长剑-10A",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "长剑-100",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "长剑-20",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "配套",
+      "level": 2,
+      "children": [
+       {
+        "name": "指挥控制",
+        "level": 3,
+        "children": [
+         {
+          "name": "战略指挥所",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "指挥通信网",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "发射阵地",
+        "level": 3,
+        "children": [
+         {
+          "name": "井基阵地",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "公路机动",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "铁路机动",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "装填运输",
+        "level": 3,
+        "children": [
+         {
+          "name": "运输起竖发射车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "装填车",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "核常兼备保障体系",
+        "level": 3,
+        "children": [
+         {
+          "name": "核弹头储存",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "常规弹头",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "测控与气象保障",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "US",
+  "level": 0,
+  "children": [
+   {
+    "name": "US Army（美国陆军）",
+    "level": 1,
+    "children": [
+     {
+      "name": "兵种构成",
+      "level": 2,
+      "children": [
+       {
+        "name": "步兵",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "装甲兵",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "野战炮兵",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "防空炮兵",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "陆军航空兵",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "工程兵",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "通信兵",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "军事情报",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "运输与军需",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "宪兵",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "化学兵",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "特种作战部队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "网络与电子战部队",
+        "level": 3,
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "编制",
+      "level": 2,
+      "children": [
+       {
+        "name": "野战集团军（1 个）",
+        "level": 3,
+        "children": [
+         {
+          "name": "第 8 集团军（驻韩）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "军（4 个）",
+        "level": 3,
+        "children": [
+         {
+          "name": "第 1 军",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 3 军",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 5 军",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 18 空降军",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "师（现役 10 个 + 国民警卫队 8 个）",
+        "level": 3,
+        "children": [
+         {
+          "name": "第 1 装甲师",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 1 骑兵师",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 1 步兵师",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 2 步兵师",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 3 步兵师",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 4 步兵师",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 10 山地师",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 25 步兵师",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 82 空降师",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 101 空降师（空中突击）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "旅级战斗队（BCT，现役约 31 个）",
+        "level": 3,
+        "children": [
+         {
+          "name": "装甲旅级战斗队 ABCT",
+          "level": 4,
+          "children": [
+           {
+            "name": "约 4 700 人",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "3 个合成营（每营 2 坦克连 + 2 机步连）",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "坦克连 14 辆",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "机步连 14 辆布莱德利",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "旅属炮兵营 18 门 155 自行炮",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "斯特赖克旅级战斗队 SBCT",
+          "level": 4,
+          "children": [
+           {
+            "name": "约 4 000 人",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "3 个步兵营 + 1 个侦察中队",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "斯特赖克装甲车约 300 辆",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "12 门 M777 155 榴弹炮",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "步兵旅级战斗队 IBCT",
+          "level": 4,
+          "children": [
+           {
+            "name": "约 3 300 人",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "3 个步兵营 + 1 个侦察中队",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "12 门 M777 或 105 榴弹炮",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "空降旅级战斗队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "空中突击旅级战斗队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "国民警卫队旅级战斗队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "支援与保障编制",
+        "level": 3,
+        "children": [
+         {
+          "name": "师属航空旅",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "战斗支援旅",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "保障旅",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "特种部队群",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 75 游骑兵团",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "2025 陆军转型计划（ATI）",
+        "level": 3,
+        "children": [
+         {
+          "name": "压缩编制、裁撤部分步兵旅",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "新建无人机与反无人机力量",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "主战装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "主战坦克",
+        "level": 3,
+        "children": [
+         {
+          "name": "M1A2 SEPv3（约 780 辆）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M1A2 SEPv2（约 1 320 辆）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M1A1 SA（约 540 辆）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M1A1/A2 封存（1 500 辆以上）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "步兵战车",
+        "level": 3,
+        "children": [
+         {
+          "name": "M2A4（新造，交付中）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M2A3",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M2A2 ODS",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M2A2/A3 合计约 2 989 辆",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "装甲侦察车",
+        "level": 3,
+        "children": [
+         {
+          "name": "M3A2/A3 约 1 745 辆",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "装甲输送车",
+        "level": 3,
+        "children": [
+         {
+          "name": "M113A3/A4",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "AMPV（M113 替代型，交付中）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "装甲运兵车合计约 9 876 辆",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "轮式装甲车",
+        "level": 3,
+        "children": [
+         {
+          "name": "斯特赖克 M1126 装甲运兵车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M1127 侦察车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M1128 机动火炮系统（退役中）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M1134 反坦克导弹车（1 133 辆级）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M1135 核生化侦察车（234 辆）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "自行火炮",
+        "level": 3,
+        "children": [
+         {
+          "name": "M109A7（155mm，交付中）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M109A6 Paladin",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "155mm 自行火炮合计约 671 门",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "牵引火炮",
+        "level": 3,
+        "children": [
+         {
+          "name": "M777（155mm）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M119（105mm）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "牵引火炮合计约 1 212 门",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "火箭炮",
+        "level": 3,
+        "children": [
+         {
+          "name": "M142 HIMARS",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M270A2",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "多管火箭炮合计约 674 门",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "迫击炮",
+        "level": 3,
+        "children": [
+         {
+          "name": "M120 / M121（120mm）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "合计约 2 577 门",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "防空装备",
+        "level": 3,
+        "children": [
+         {
+          "name": "爱国者 PAC-3 MSE",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "萨德 THAAD",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "间接火力防护能力 IFPC",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "毒刺 Stinger",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "复仇者 Avenger（退役中）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "反坦克导弹",
+        "level": 3,
+        "children": [
+         {
+          "name": "标枪 Javelin",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "陶 TOW",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "地狱火 Hellfire",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "陆军航空",
+        "level": 3,
+        "children": [
+         {
+          "name": "AH-64E 阿帕奇",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "UH-60M 黑鹰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "CH-47F 支奴干",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "UH-72A 拉科塔",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "MH-60（特种作战）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "无人机",
+        "level": 3,
+        "children": [
+         {
+          "name": "MQ-1C 灰鹰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "RQ-11 渡鸦",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "RQ-20 美洲狮",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "弹簧刀 Switchblade 巡飞弹",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "保障装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "运输车辆",
+        "level": 3,
+        "children": [
+         {
+          "name": "FMTV 中型战术卡车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "HEMTT 重型战术卡车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "JLTV 联合轻型战术车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "HMMWV 高机动多用途车（退役中）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "抢修与救援",
+        "level": 3,
+        "children": [
+         {
+          "name": "M88A2 装甲抢修车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M88A3（在研）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "装甲工程车（418 辆）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "装甲抢修与救援车（1 293 辆以上）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "工程作业",
+        "level": 3,
+        "children": [
+         {
+          "name": "突击破障车 ABV",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M1074 联合突击桥",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "架桥车（415 部）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "布雷与扫雷车（149 辆以上）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "医疗与后勤",
+        "level": 3,
+        "children": [
+         {
+          "name": "野战救护车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "油料补给车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "野战净水",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "电子信息装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "通信",
+        "level": 3,
+        "children": [
+         {
+          "name": "SINCGARS 战术电台",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "战术网络（Capability Set 25/27）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "卫星通信终端",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "指挥控制",
+        "level": 3,
+        "children": [
+         {
+          "name": "JBC-P 联合战场指挥平台",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "任务指挥系统",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "雷达",
+        "level": 3,
+        "children": [
+         {
+          "name": "AN/TPQ-53 反炮兵雷达",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "AN/TPQ-50",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "防空雷达",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "电子战",
+        "level": 3,
+        "children": [
+         {
+          "name": "地面电子战系统",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "信号情报",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "反无人机",
+        "level": 3,
+        "children": [
+         {
+          "name": "探测与干扰系统",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "硬杀伤拦截",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "US Navy（美国海军）",
+    "level": 1,
+    "children": [
+     {
+      "name": "兵种构成（部队类型）",
+      "level": 2,
+      "children": [
+       {
+        "name": "水面舰艇部队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "潜艇部队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "海军航空兵",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "两栖部队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "海军特种作战",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "舰队网络与信息",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "军事海运",
+        "level": 3,
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "编制",
+      "level": 2,
+      "children": [
+       {
+        "name": "舰队",
+        "level": 3,
+        "children": [
+         {
+          "name": "太平洋舰队",
+          "level": 4,
+          "children": [
+           {
+            "name": "第 3 舰队",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "第 7 舰队",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "大西洋舰队",
+          "level": 4,
+          "children": [
+           {
+            "name": "第 2 舰队",
+            "level": 5,
+            "children": []
+           },
+           {
+            "name": "第 6 舰队",
+            "level": 5,
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "第 4 舰队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 5 舰队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "航母打击群 CSG",
+        "level": 3,
+        "children": [
+         {
+          "name": "1 艘航母",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "2 至 4 艘驱逐舰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "1 艘补给舰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "1 艘攻击核潜艇",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "舰载机联队 CVW",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "两栖戒备群 ARG",
+        "level": 3,
+        "children": [
+         {
+          "name": "1 艘两栖攻击舰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "1 艘船坞运输舰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "1 艘船坞登陆舰",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "1 个陆战远征队 MEU",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "驱逐舰中队 DESRON",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "潜艇中队 SUBRON",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "舰载机联队 CVW",
+        "level": 3,
+        "children": [
+         {
+          "name": "4 个战斗攻击机中队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "1 个电子战中隊",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "1 个预警机中队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "直升机中队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "主战装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "航空母舰（11 艘）",
+        "level": 3,
+        "children": [
+         {
+          "name": "尼米兹级（10 艘）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "福特级（1 艘，后续在建）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "驱逐舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "阿利·伯克级 Flight I/II",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "阿利·伯克级 Flight IIA",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "阿利·伯克级 Flight III",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "朱姆沃尔特级（3 艘）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "巡洋舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "提康德罗加级（退役中）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "护卫舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "星座级（在研，首舰试航）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "滨海战斗舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "自由级",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "独立级",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "攻击核潜艇",
+        "level": 3,
+        "children": [
+         {
+          "name": "弗吉尼亚级 Block I/II",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "弗吉尼亚级 Block III/IV",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "洛杉矶级",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "海狼级（2 艘）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "弹道导弹核潜艇",
+        "level": 3,
+        "children": [
+         {
+          "name": "俄亥俄级（14 艘）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "巡航导弹核潜艇",
+        "level": 3,
+        "children": [
+         {
+          "name": "俄亥俄级改装（4 艘）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "两栖攻击舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "美国级（2 艘）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "黄蜂级（7 艘）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "船坞运输舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "圣安东尼奥级",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "船坞登陆舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "惠德贝岛级",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "舰载航空",
+        "level": 3,
+        "children": [
+         {
+          "name": "F/A-18E/F 超级大黄蜂",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "EA-18G 咆哮者",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "F-35C",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "E-2D 先进鹰眼",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "MH-60R",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "MH-60S",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "CMV-22B",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "岸基航空",
+        "level": 3,
+        "children": [
+         {
+          "name": "P-8A 海神",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "MQ-4C 人鱼海神",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "MH-53E（退役中）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "导弹",
+        "level": 3,
+        "children": [
+         {
+          "name": "三叉戟 II D5",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "战斧",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "标准-2 / 标准-3 / 标准-6",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "LRASM 反舰导弹",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "扫雷舰艇",
+        "level": 3,
+        "children": [
+         {
+          "name": "复仇者级扫雷舰（约 4 艘）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "潜艇支援舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "埃默里·S·兰德级（约 2 艘）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "保障装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "补给舰",
+        "level": 3,
+        "children": [
+         {
+          "name": "补给油船 T-AO",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "干货弹药船 T-AKE",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "快速战斗支援舰 T-AOE",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "医院船",
+        "level": 3,
+        "children": [
+         {
+          "name": "舒适号 USNS Comfort",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "仁慈号 USNS Mercy",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "打捞与救援",
+        "level": 3,
+        "children": [
+         {
+          "name": "舰队拖船",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "潜艇救援船",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "海运",
+        "level": 3,
+        "children": [
+         {
+          "name": "军事海运司令部船队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "电子信息装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "宙斯盾作战系统",
+        "level": 3,
+        "children": [
+         {
+          "name": "AN/SPY-1D",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "AN/SPY-6",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "数据链",
+        "level": 3,
+        "children": [
+         {
+          "name": "Link 16",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "协同交战能力 CEC",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "电子战",
+        "level": 3,
+        "children": [
+         {
+          "name": "AN/SLQ-32",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "舰载电子对抗",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "声呐",
+        "level": 3,
+        "children": [
+         {
+          "name": "AN/SQS-53 舰壳声呐",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "拖曳线列阵声呐",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "网络",
+        "level": 3,
+        "children": [
+         {
+          "name": "CANES 综合舰船网络",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "US Marine Corps（美国海军陆战队）",
+    "level": 1,
+    "children": [
+     {
+      "name": "兵种构成",
+      "level": 2,
+      "children": [
+       {
+        "name": "步兵",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "炮兵",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "防空",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "装甲（坦克已撤编）",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "航空兵",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "两栖突击",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "后勤",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "特种作战 MARSOC",
+        "level": 3,
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "编制",
+      "level": 2,
+      "children": [
+       {
+        "name": "陆战远征部队 MEF（3 个）",
+        "level": 3,
+        "children": [
+         {
+          "name": "第 1 陆战远征部队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 2 陆战远征部队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 3 陆战远征部队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "陆战师（3 个）",
+        "level": 3,
+        "children": [
+         {
+          "name": "第 1 陆战师",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 2 陆战师",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 3 陆战师",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "陆战航空联队（3 个）",
+        "level": 3,
+        "children": [
+         {
+          "name": "第 1 航空联队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 2 航空联队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 3 航空联队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "陆战后勤群（3 个）",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "陆战远征队 MEU（约 2 200 人）",
+        "level": 3,
+        "children": [
+         {
+          "name": "1 个营登陆队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "1 个直升机中队（加强）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "1 个后勤分队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "2025 转型",
+        "level": 3,
+        "children": [
+         {
+          "name": "撤编坦克连",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "退役 LAV 与 AAV",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "换装 ACV",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "主战装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "战斗机",
+        "level": 3,
+        "children": [
+         {
+          "name": "F-35B（短距起降）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "F-35C（舰载型）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "AV-8B 鹞式（退役中）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "倾转旋翼机",
+        "level": 3,
+        "children": [
+         {
+          "name": "MV-22B 鱼鹰",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "直升机",
+        "level": 3,
+        "children": [
+         {
+          "name": "CH-53K 种马王",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "CH-53E（退役中）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "AH-1Z 蝰蛇",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "UH-1Y 毒液",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "运输与加油",
+        "level": 3,
+        "children": [
+         {
+          "name": "KC-130J",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "无人机",
+        "level": 3,
+        "children": [
+         {
+          "name": "MQ-9A",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "两栖车辆",
+        "level": 3,
+        "children": [
+         {
+          "name": "ACV 两栖战斗车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "LAV-25（退役中）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "AAV-7（退役）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "火炮与导弹",
+        "level": 3,
+        "children": [
+         {
+          "name": "M777 155 榴弹炮",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "M120 迫击炮",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "HIMARS",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "标枪 Javelin",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "保障装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "登陆艇",
+        "level": 3,
+        "children": [
+         {
+          "name": "LCAC 气垫登陆艇",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "LCU 通用登陆艇",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "补给与运输",
+        "level": 3,
+        "children": [
+         {
+          "name": "战术卡车",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "野战补给",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "电子信息装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "通信与数据链",
+        "level": 3,
+        "children": [
+         {
+          "name": "战术电台",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "数据链",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "指挥控制",
+        "level": 3,
+        "children": [
+         {
+          "name": "战术指挥系统",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "US Air Force（美国空军）",
+    "level": 1,
+    "children": [
+     {
+      "name": "兵种构成",
+      "level": 2,
+      "children": [
+       {
+        "name": "战斗机部队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "轰炸机部队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "运输机部队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "空中加油部队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "情报监视侦察部队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "特种作战部队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "无人机部队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "洲际弹道导弹部队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "训练部队",
+        "level": 3,
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "编制",
+      "level": 2,
+      "children": [
+       {
+        "name": "一级司令部",
+        "level": 3,
+        "children": [
+         {
+          "name": "空战司令部 ACC",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "全球打击司令部 AFGSC",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "空中机动司令部 AMC",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "特种作战司令部 AFSOC",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "太平洋空军 PACAF",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "驻欧空军 USAFE",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "空中教育与训练司令部 AETC",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "装备司令部 AFMC",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "编号航空队 NAF",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "联队 Wing",
+        "level": 3,
+        "children": [
+         {
+          "name": "作战联队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "空运联队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "加油联队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "导弹联队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "训练联队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "大队 Group",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "中队 Squadron",
+        "level": 3,
+        "children": [
+         {
+          "name": "战斗机中队（约 18 至 24 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "轰炸机中队（约 8 至 12 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "导弹中队（约 50 枚）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "加油机中队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "洲际导弹联队（3 个）",
+        "level": 3,
+        "children": [
+         {
+          "name": "第 341 导弹联队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 90 导弹联队",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "第 91 导弹联队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "主战装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "战斗机",
+        "level": 3,
+        "children": [
+         {
+          "name": "F-22A 猛禽（183 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "F-35A（约 700 架级，含各军种合计 753 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "F-15E 攻击鹰（约 203 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "F-15EX 鹰 II（约 27 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "F-15C/D（约 42 架，退役中）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "F-16C/D（约 700 至 900 架）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "轰炸机",
+        "level": 3,
+        "children": [
+         {
+          "name": "B-52H（76 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "B-1B（约 45 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "B-2A（约 18 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "B-21（在研，少量交付）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "运输机",
+        "level": 3,
+        "children": [
+         {
+          "name": "C-17A（约 220 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "C-5M（约 52 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "C-130J（约 200 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "C-12J 休伦（约 4 架）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "加油机",
+        "level": 3,
+        "children": [
+         {
+          "name": "KC-46A 飞马（约 100 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "KC-135R/T（约 350 架）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "预警与侦察",
+        "level": 3,
+        "children": [
+         {
+          "name": "E-3 哨兵（退役中）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "RC-135",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "U-2（退役中）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "E-7 楔尾（在研）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "无人机",
+        "level": 3,
+        "children": [
+         {
+          "name": "MQ-9 死神",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "RQ-4 全球鹰",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "特种作战飞机",
+        "level": 3,
+        "children": [
+         {
+          "name": "AC-130J",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "MC-130J",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "CV-22B",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "教练机",
+        "level": 3,
+        "children": [
+         {
+          "name": "T-6A 德州人 II（约 740 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "T-38C（约 500 架）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "T-7A 红鹰（交付中）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "洲际弹道导弹",
+        "level": 3,
+        "children": [
+         {
+          "name": "LGM-30G 民兵 III（约 400 枚部署）",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "LGM-35A 哨兵（在研）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "核航弹",
+        "level": 3,
+        "children": [
+         {
+          "name": "B61-12",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "保障装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "机场与基地",
+        "level": 3,
+        "children": [
+         {
+          "name": "跑道与场务",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "RED HORSE 工程队",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "后勤",
+        "level": 3,
+        "children": [
+         {
+          "name": "燃料补给",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "弹药支援",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "航空维修",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "搜索救援",
+        "level": 3,
+        "children": [
+         {
+          "name": "HH-60W 快乐绿巨人 II（约 8 架）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "电子信息装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "指挥控制",
+        "level": 3,
+        "children": [
+         {
+          "name": "C2 系统",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "通信",
+        "level": 3,
+        "children": [
+         {
+          "name": "卫星通信",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "战术数据链",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "电子战",
+        "level": 3,
+        "children": [
+         {
+          "name": "电子攻击与支援",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "雷达",
+        "level": 3,
+        "children": [
+         {
+          "name": "预警雷达",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "气象雷达",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "US Space Force（美国太空军）",
+    "level": 1,
+    "children": [
+     {
+      "name": "兵种构成",
+      "level": 2,
+      "children": [
+       {
+        "name": "太空作战",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "太空系统采办",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "太空训练与战备",
+        "level": 3,
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "编制",
+      "level": 2,
+      "children": [
+       {
+        "name": "太空作战司令部 SpOC",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "太空系统司令部 SSC",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "太空训练与战备司令部 STARCOM",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "任务三角洲 Delta",
+        "level": 3,
+        "children": [
+         {
+          "name": "导弹预警 Delta",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "太空态势感知 Delta",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "卫星通信 Delta",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "轨道战 Delta",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "电子战 Delta",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "中队 Squadron",
+        "level": 3,
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "主战装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "导航卫星",
+        "level": 3,
+        "children": [
+         {
+          "name": "GPS III",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "GPS IIIF（在研）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "导弹预警",
+        "level": 3,
+        "children": [
+         {
+          "name": "SBIRS",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "下一代过顶红外 Next-Gen OPIR（在研）",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "通信卫星",
+        "level": 3,
+        "children": [
+         {
+          "name": "AEHF",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "WGS",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "试验与侦察",
+        "level": 3,
+        "children": [
+         {
+          "name": "X-37B",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "GSSAP",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "反卫与电子战",
+        "level": 3,
+        "children": [
+         {
+          "name": "地基干扰系统",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "太空态势感知传感器",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "保障装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "发射",
+        "level": 3,
+        "children": [
+         {
+          "name": "国家安全太空发射 NSSL",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "发射场与测控",
+        "level": 3,
+        "children": [
+         {
+          "name": "卡纳维拉尔角",
+          "level": 4,
+          "children": []
+         },
+         {
+          "name": "范登堡",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "电子信息装备",
+      "level": 2,
+      "children": [
+       {
+        "name": "指挥控制与处理",
+        "level": 3,
+        "children": [
+         {
+          "name": "太空作战中心",
+          "level": 4,
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "网络",
+        "level": 3,
+        "children": [
+         {
+          "name": "太空网络防御",
+          "level": 4,
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "跨军种与联合",
+    "level": 1,
+    "children": [
+     {
+      "name": "核三位一体（战略司令部）",
+      "level": 2,
+      "children": [
+       {
+        "name": "陆基：民兵 III（空军全球打击司令部）",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "海基：三叉戟 II D5 / 俄亥俄级（海军）",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "空基：B-2A、B-52H、B-21 与 B61-12（空军）",
+        "level": 3,
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "导弹防御（国防部导弹防御局）",
+      "level": 2,
+      "children": [
+       {
+        "name": "地基中段拦截 GMD",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "萨德 THAAD",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "宙斯盾 BMD",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "爱国者",
+        "level": 3,
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "特种作战司令部 SOCOM",
+      "level": 2,
+      "children": [
+       {
+        "name": "陆军特种部队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "海军海豹突击队",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "空军特种作战",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "陆战队 MARSOC",
+        "level": 3,
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "网络司令部 CYBERCOM",
+      "level": 2,
+      "children": [
+       {
+        "name": "网络任务部队",
+        "level": 3,
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "太空司令部 USSPACECOM",
+      "level": 2,
+      "children": []
+     },
+     {
+      "name": "运输司令部",
+      "level": 2,
+      "children": [
+       {
+        "name": "战略海运与空运",
+        "level": 3,
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "海岸警卫队（国土安全部，战时转隶海军）",
+      "level": 2,
+      "children": [
+       {
+        "name": "巡防舰",
+        "level": 3,
+        "children": []
+       },
+       {
+        "name": "巡逻舰",
+        "level": 3,
+        "children": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "FR",
+  "level": 0,
+  "children": []
+ },
+ {
+  "name": "UK",
+  "level": 0,
+  "children": []
+ },
+ {
+  "name": "RU",
+  "level": 0,
+  "children": []
+ }
+]

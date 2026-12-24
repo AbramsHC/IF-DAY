@@ -1,0 +1,508 @@
+﻿军种,基地,基地类别,单位ID,单位名称,类别,数量
+PLA Navy,三亚基地,naval_base,cv_002,山东舰 (002型),航母,1
+PLA Navy,三亚基地,naval_base,ddg_055_b2,055型（第二批）,驱逐舰,
+PLA Navy,三亚基地,naval_base,j_15t,歼-15T,战斗机,
+PLA Navy,三亚基地,naval_base,lha_075_b2,075型（后续批次）,两栖舰,
+PLA Navy,三亚基地,naval_base,lpd_071,071型船坞登陆舰,两栖舰,
+PLA Navy,三亚基地,naval_base,n_haiyang,海洋系列海洋监视卫星,地面装备,
+PLA Navy,三亚基地,naval_base,n_radar_346b,346B型相控阵雷达,地面装备,
+PLA Navy,三亚基地,naval_base,n_towed_sonar,拖曳线列阵声呐,地面装备,
+PLA Navy,三亚基地,naval_base,sal_dsrv,深潜救生艇,救捞船,
+PLA Navy,三亚基地,naval_base,ssbn_092,092型战略核潜艇,潜艇,
+PLA Navy,三亚基地,naval_base,ssbn_094,094型战略核潜艇,潜艇,
+PLA Navy,三亚基地,naval_base,ssbn_094a,094A型战略核潜艇,潜艇,
+PLA Navy,三亚基地,naval_base,ssbn_096,096型战略核潜艇,潜艇,
+PLA Navy,三亚基地,naval_base,ssn_093,093型攻击核潜艇,潜艇,
+PLA Navy,三亚基地,naval_base,ssn_093a,093A型攻击核潜艇,潜艇,
+PLA Navy,三亚基地,naval_base,ssn_093b,093B型攻击核潜艇,潜艇,
+PLA Navy,三亚基地,naval_base,ssp_926,926型潜艇支援舰,潜艇支援舰,
+PLA Navy,三亚基地,naval_base,z_20f,直-20F (反潜),直升机,
+PLA Navy,三亚基地,naval_base,z_9c,直-9C,直升机,
+PLA Navy,上海基地,naval_base,ffg_054a_b3,054A型（第三批）,护卫舰,
+PLA Navy,厦门基地,naval_base,coastal_yj_62,鹰击-62 岸舰导弹,岸防导弹,
+PLA Navy,厦门基地,naval_base,ffg_056a,056A型轻型护卫舰,轻型护卫舰,
+PLA Navy,厦门基地,naval_base,missileboat_024,024型导弹艇,导弹艇,
+PLA Navy,厦门基地,naval_base,missileboat_037ii,037II型导弹艇,导弹艇,
+PLA Navy,厦门基地,naval_base,msv_529,529型扫雷舰,扫雷舰,
+PLA Navy,厦门基地,naval_base,spl_904,904型补给舰,综合补给舰,
+PLA Navy,厦门基地,naval_base,spl_904ab,904A/904B型补给舰,综合补给舰,
+PLA Navy,大连基地,naval_base,ddg_07,07型驱逐舰,驱逐舰,
+PLA Navy,大连基地,naval_base,ssb_032,032型试验潜艇,潜艇,
+PLA Navy,大连基地,naval_base,ssk_035,035型常规潜艇,潜艇,
+PLA Navy,大连基地,naval_base,ssk_039,039型常规潜艇,潜艇,
+PLA Navy,大连基地,naval_base,trn_zhenghe,郑和舰,训练舰,
+PLA Navy,宁波基地,naval_base,ddg_052c,052C型驱逐舰,驱逐舰,
+PLA Navy,宁波基地,naval_base,ddg_956e,956E/956EM 现代级,驱逐舰,
+PLA Navy,永兴岛基地,naval_base,ssk_039c,039C型常规潜艇,潜艇,
+PLA Navy,永暑礁基地,naval_base,lc_074a,074A型登陆艇,两栖舰,
+PLA Navy,汕头基地,naval_base,coastal_yj_12b,鹰击-12B 岸舰导弹,岸防导弹,
+PLA Navy,汕头基地,naval_base,missileboat_022,022型导弹艇,导弹艇,
+PLA Navy,汕头机场,airbase,ffg_053h2,053H2/H1/H型护卫舰,护卫舰,
+PLA Navy,汕头机场,airbase,ffg_054a_b4,054A型（第四批）,护卫舰,
+PLA Navy,汕头机场,airbase,msv_082,082型扫雷舰,扫雷舰,
+PLA Navy,温州基地,naval_base,coastal_yj_8,鹰击-8 岸舰导弹,岸防导弹,
+PLA Navy,温州基地,naval_base,ffg_053h3,053H3型护卫舰,护卫舰,
+PLA Navy,温州基地,naval_base,missileboat_021,021型导弹艇,导弹艇,
+PLA Navy,湛江基地,naval_base,ddg_051b,051B型驱逐舰,驱逐舰,
+PLA Navy,湛江基地,naval_base,ddg_052,052型驱逐舰,驱逐舰,
+PLA Navy,湛江基地,naval_base,ddg_052b,052B型驱逐舰,驱逐舰,
+PLA Navy,湛江基地,naval_base,ddg_052dl,052DL型驱逐舰,驱逐舰,
+PLA Navy,湛江基地,naval_base,ffg_054a_b2,054A型（第二批）,护卫舰,
+PLA Navy,湛江基地,naval_base,hsp_920,920型医院船,医院船,
+PLA Navy,湛江基地,naval_base,lcac_726,726型气垫登陆艇,两栖舰,
+PLA Navy,湛江基地,naval_base,lcac_958,958型野牛气垫船,两栖舰,
+PLA Navy,湛江基地,naval_base,lha_075,075型两栖攻击舰,两栖舰,
+PLA Navy,湛江基地,naval_base,lha_075_b1,075型（首批）,两栖舰,
+PLA Navy,湛江基地,naval_base,lsd_072a,072A型坦克登陆舰,两栖舰,
+PLA Navy,湛江基地,naval_base,lsd_072iii,072III型坦克登陆舰,两栖舰,
+PLA Navy,湛江基地,naval_base,n_chaff,箔条与诱饵发射装置,地面装备,
+PLA Navy,湛江基地,naval_base,sal_tug,大马力远洋拖船,救捞船,
+PLA Navy,湛江基地,naval_base,spl_903a,903A型综合补给舰,综合补给舰,
+PLA Navy,湛江基地,naval_base,spl_908,908型综合补给舰,综合补给舰,
+PLA Navy,湛江基地,naval_base,ssk_039b,039B型常规潜艇,潜艇,
+PLA Navy,湛江基地,naval_base,z_18,直-18,直升机,
+PLA Navy,美济礁基地,naval_base,lsm_073a,073A型中型登陆舰,两栖舰,
+PLA Navy,舟山基地,naval_base,cv_003,福建舰 (003型),航母,1
+PLA Navy,舟山基地,naval_base,ddg_052d,052D型驱逐舰,驱逐舰,
+PLA Navy,舟山基地,naval_base,ddg_055_b1,055型（第一批）,驱逐舰,
+PLA Navy,舟山基地,naval_base,ffg_054a,054A型护卫舰,护卫舰,
+PLA Navy,舟山基地,naval_base,ffg_054a_b1,054A型（第一批）,护卫舰,
+PLA Navy,舟山基地,naval_base,ffg_054b,054B型护卫舰,护卫舰,
+PLA Navy,舟山基地,naval_base,hsp_peace,和平方舟医院船,医院船,
+PLA Navy,舟山基地,naval_base,j_15d,歼-15D,电子战机,
+PLA Navy,舟山基地,naval_base,j_35,歼-35 (舰载),战斗机,
+PLA Navy,舟山基地,naval_base,kj_600,空警-600,预警/巡逻机,
+PLA Navy,舟山基地,naval_base,lha_076,076型两栖攻击舰,两栖舰,
+PLA Navy,舟山基地,naval_base,msv_082ii,082II型扫雷舰,扫雷舰,
+PLA Navy,舟山基地,naval_base,n_all_force_dl,全军综合数据链终端,地面装备,
+PLA Navy,舟山基地,naval_base,n_esm,舰载电子侦察,地面装备,
+PLA Navy,舟山基地,naval_base,n_hull_sonar,舰壳声呐,地面装备,
+PLA Navy,舟山基地,naval_base,n_radar_346,346型相控阵雷达,地面装备,
+PLA Navy,舟山基地,naval_base,n_yaogan,遥感系列海洋监视卫星,地面装备,
+PLA Navy,舟山基地,naval_base,spl_903,903型综合补给舰,综合补给舰,
+PLA Navy,舟山基地,naval_base,ssk_039a,039A型常规潜艇,潜艇,
+PLA Navy,葫芦岛基地,naval_base,ssk_033,033型常规潜艇,潜艇,
+PLA Navy,青岛基地,naval_base,coastal_hy_2,海鹰-2 岸舰导弹,岸防导弹,
+PLA Navy,青岛基地,naval_base,cv_001,辽宁舰 (001型),航母,1
+PLA Navy,青岛基地,naval_base,ddg_051,051型驱逐舰,驱逐舰,
+PLA Navy,青岛基地,naval_base,ddg_051c,051C型驱逐舰,驱逐舰,
+PLA Navy,青岛基地,naval_base,ddg_055,055型驱逐舰,驱逐舰,
+PLA Navy,青岛基地,naval_base,ffg_65,65型护卫舰,护卫舰,
+PLA Navy,青岛基地,naval_base,j_15,歼-15,战斗机,
+PLA Navy,青岛基地,naval_base,ka_28,卡-28,直升机,
+PLA Navy,青岛基地,naval_base,lsd_072,072型坦克登陆舰,两栖舰,
+PLA Navy,青岛基地,naval_base,n_cec,协同交战能力 (CEC),地面装备,
+PLA Navy,青岛基地,naval_base,n_combat_system,舰载指挥控制系统,地面装备,
+PLA Navy,青岛基地,naval_base,n_ecm,舰载有源干扰,地面装备,
+PLA Navy,青岛基地,naval_base,n_radar_346a,346A型相控阵雷达,地面装备,
+PLA Navy,青岛基地,naval_base,spl_901,901型综合补给舰,综合补给舰,
+PLA Navy,青岛基地,naval_base,ssk_kilo,基洛级常规潜艇,潜艇,
+PLA Navy,青岛基地,naval_base,ssn_091,091型攻击核潜艇,潜艇,
+PLA Navy,青岛基地,naval_base,trn_qijiguang,戚继光舰,训练舰,
+PLA Navy,青岛基地,naval_base,z_9d,直-9D,直升机,
+PLA Air Force,三亚雷达站,radar_site,af_jy27a,JY-27A 米波雷达,地面装备,
+PLA Air Force,三亚雷达站,radar_site,af_radar_mobile,雷达阵地（机动）,地面装备,
+PLA Air Force,上海防空阵地,sam_site,sam_hq12,红旗-12,防空导弹,
+PLA Air Force,东部战区指挥所,command_post,af_command_post,空军指挥所系统,地面装备,
+PLA Air Force,中部战区指挥所,command_post,af_datalink,数据链车/站,地面装备,
+PLA Air Force,北京防空阵地,sam_site,sam_s400,S-400,防空导弹,
+PLA Air Force,北部战区指挥所,command_post,af_satcom,卫星通信车/站,地面装备,
+PLA Air Force,南京机场,airbase,j8b,歼-8B,战斗机,
+PLA Air Force,南京防空阵地,sam_site,sam_hq9,红旗-9,防空导弹,
+PLA Air Force,南宁机场,airbase,j7,歼-7,战斗机,
+PLA Air Force,南宁机场,airbase,j7e,歼-7E,战斗机,
+PLA Air Force,厦门雷达站,radar_site,af_weather_radar,气象雷达站,地面装备,
+PLA Air Force,大连防空阵地,sam_site,sam_hq2,红旗-2,防空导弹,
+PLA Air Force,太原机场,airbase,j5,歼-5,战斗机,
+PLA Air Force,太原机场,airbase,j6,歼-6,战斗机,
+PLA Air Force,太原机场,airbase,jj6,歼教-6,教练机,
+PLA Air Force,太原机场,airbase,y5,运-5,运输机,
+PLA Air Force,太原机场,airbase,y7,运-7,运输机,
+PLA Air Force,安庆机场,airbase,af_aviation_supply,航材储供分队,地面装备,1
+PLA Air Force,安庆机场,airbase,af_runway_repair,跑道抢修分队,地面装备,1
+PLA Air Force,安庆机场,airbase,gaoxin,高新系列 (运-8 平台改型),电子战机,1
+PLA Air Force,安庆机场,airbase,h5,轰-5,轰炸机,0
+PLA Air Force,安庆机场,airbase,h6,轰-6,轰炸机,0
+PLA Air Force,安庆机场,airbase,h6g,轰-6G,轰炸机,0
+PLA Air Force,安庆机场,airbase,h6k,轰-6K,轰炸机,32
+PLA Air Force,安庆机场,airbase,hy6,轰油-6,加油机,0
+PLA Air Force,安庆机场,airbase,j8f,歼-8F/DF,战斗机,0
+PLA Air Force,安庆机场,airbase,wz5,无侦-5,无人机,0
+PLA Air Force,安庆机场,airbase,z8k,直-8K,直升机,2
+PLA Air Force,广州机场,airbase,j8,歼-8,战斗机,
+PLA Air Force,广州防空阵地,sam_site,sam_hq22,红旗-22,防空导弹,
+PLA Air Force,杭州机场,airbase,j7g,歼-7G,战斗机,
+PLA Air Force,桂林机场,airbase,h6n,轰-6N,轰炸机,
+PLA Air Force,桂林机场,airbase,mi171,米-171,直升机,
+PLA Air Force,桂林机场,airbase,q5,强-5,战斗机,
+PLA Air Force,桂林机场,airbase,su30mkk,苏-30MKK,战斗机,
+PLA Air Force,桂林机场,airbase,wz7,无侦-7,无人机,
+PLA Air Force,桂林机场,airbase,wz8,无侦-8,无人机,
+PLA Air Force,桂林机场,airbase,y9_ew,运-9 (电子战型),电子战机,
+PLA Air Force,桂林机场,airbase,y9g,运-9G (电子战),电子战机,
+PLA Air Force,武汉机场,airbase,j10a,歼-10A,战斗机,
+PLA Air Force,武汉机场,airbase,j10s,歼-10S,战斗机,
+PLA Air Force,武汉机场,airbase,y20_base,运-20 基本型,运输机,
+PLA Air Force,武汉机场,airbase,y20a,运-20A(改进),运输机,
+PLA Air Force,武汉机场,airbase,y8,运-8,运输机,
+PLA Air Force,武汉机场,airbase,yy20,运油-20,加油机,
+PLA Air Force,武汉机场,airbase,zbd03,ZBD-03,地面装备,
+PLA Air Force,武汉防空阵地,sam_site,sam_hq6a,红旗-6A,防空导弹,
+PLA Air Force,永兴岛雷达站,radar_site,af_ylc2v,YLC-2V 机动雷达,地面装备,
+PLA Air Force,汕头机场,airbase,gj2,攻击-2,无人机,
+PLA Air Force,汕头机场,airbase,jh7a,歼轰-7A,战斗机,
+PLA Air Force,汕头机场,airbase,jh7aii,歼轰-7AII,战斗机,
+PLA Air Force,沈阳机场,airbase,j11b,歼-11B,战斗机,
+PLA Air Force,沈阳机场,airbase,j11bs,歼-11BS,战斗机,
+PLA Air Force,沈阳机场,airbase,jj10,教-10,教练机,
+PLA Air Force,沧州机场,airbase,kj2000,空警-2000,预警/巡逻机,
+PLA Air Force,济南机场,airbase,j11bg,歼-11BG,战斗机,
+PLA Air Force,济南机场,airbase,jj9,教-9,教练机,
+PLA Air Force,海口雷达站,radar_site,af_weather_sat,气象卫星接收站,地面装备,
+PLA Air Force,湛江雷达站,radar_site,af_ground_esm,电子侦察测向站,地面装备,
+PLA Air Force,福州机场,airbase,af_sar_helo,搜救直升机,直升机,
+PLA Air Force,福州机场,airbase,j10c,歼-10C,战斗机,
+PLA Air Force,福州机场,airbase,j35a,歼-35A,战斗机,
+PLA Air Force,福州防空阵地,sam_site,sam_hq9b,红旗-9B,防空导弹,
+PLA Air Force,福州雷达站,radar_site,af_radar_fixed,雷达阵地（固定）,地面装备,
+PLA Air Force,福州雷达站,radar_site,af_ylc8b,YLC-8B 反隐身雷达,地面装备,
+PLA Air Force,舟山雷达站,radar_site,af_ground_jam,地面电子干扰站,地面装备,
+PLA Air Force,芜湖机场,airbase,af_airfield_service,场务保障分队,地面装备,1
+PLA Air Force,芜湖机场,airbase,af_engine_repair,发动机修理分队,地面装备,1
+PLA Air Force,芜湖机场,airbase,af_para_rescue,伞降救援分队,地面装备,1
+PLA Air Force,芜湖机场,airbase,gj11,攻击-11,无人机,0
+PLA Air Force,芜湖机场,airbase,j20_late,歼-20 后续批次(涡扇-10C),战斗机,0
+PLA Air Force,芜湖机场,airbase,j20a_wuhu,歼-20A（芜湖）,战斗机,32
+PLA Air Force,芜湖机场,airbase,j20s,歼-20S(双座),战斗机,0
+PLA Air Force,芜湖机场,airbase,wz10,无侦-10,无人机,0
+PLA Air Force,芜湖机场,airbase,z20_af,直-20,直升机,0
+PLA Air Force,西安机场,airbase,jh7,歼轰-7,战斗机,
+PLA Air Force,西安防空阵地,sam_site,sam_s300,S-300PMU,防空导弹,
+PLA Air Force,遂溪机场,airbase,j16,歼-16(多用途重型),战斗机,32
+PLA Air Force,遂溪机场,airbase,j16d,歼-16D(电子战),电子战机,8
+PLA Air Force,遂溪机场,airbase,j16d_ew,歼-16D (电子战),电子战机,0
+PLA Air Force,遂溪机场,airbase,su35sk,苏-35SK,战斗机,24
+PLA Air Force,郑州机场,airbase,airborne_assault,空降突击车,地面装备,
+PLA Air Force,郑州机场,airbase,il76,伊尔-76,运输机,
+PLA Air Force,郑州机场,airbase,jj7,歼教-7,教练机,
+PLA Air Force,郑州机场,airbase,kj200,空警-200,预警/巡逻机,
+PLA Air Force,郑州机场,airbase,y9,运-9,运输机,
+PLA Air Force,长春机场,airbase,cj6,初教-6,教练机,
+PLA Air Force,长春机场,airbase,j11a,歼-11A,战斗机,
+PLA Air Force,长春机场,airbase,jj8,教-8,教练机,
+PLA Air Force,长沙机场,airbase,j10b,歼-10B,战斗机,
+PLA Air Force,陵水机场,airbase,h6j,轰-6J,轰炸机,24
+PLA Air Force,陵水机场,airbase,kj500,空警-500,预警/巡逻机,8
+PLA Air Force,陵水机场,airbase,kj500a,空警-500A,预警/巡逻机,4
+PLA Air Force,鞍山机场,airbase,j20_early,歼-20 早期批次(AL-31F),战斗机,
+PLA Air Force,鞍山机场,airbase,j20a,歼-20A(改进型),战斗机,
+PLA Army,上海防空阵地,sam_site,a_cuas_gun,反无人机硬杀伤武器,防空导弹,1
+PLA Army,上海防空阵地,sam_site,a_hq16b,红旗-16B,防空导弹,1
+PLA Army,东部战区指挥所,command_post,a_bn_datalink,营连级数据链终端,地面装备,1
+PLA Army,中部战区指挥所,command_post,a_bde_c2,旅营连指挥系统,地面装备,1
+PLA Army,北京指挥所,command_post,a_hf_radio,短波电台车,地面装备,1
+PLA Army,北京防空阵地,sam_site,a_hq17,红旗-17,防空导弹,1
+PLA Army,南京防空阵地,sam_site,a_hq17a,红旗-17A,防空导弹,1
+PLA Army,南部战区指挥所,command_post,a_sat_terminal,卫星通信终端,地面装备,1
+PLA Army,南部战区指挥所,command_post,a_vhf_radio,超短波电台车,地面装备,1
+PLA Army,大连防空阵地,sam_site,a_hq2,红旗-2,防空导弹,0
+PLA Army,广州仓库,depot,a_ambulance,卫生救护车,地面装备,1
+PLA Army,广州仓库,depot,a_bulldozer,推土机,地面装备,1
+PLA Army,广州仓库,depot,a_pontoon,重型舟桥,地面装备,1
+PLA Army,广州防空阵地,sam_site,a_hq7b,红旗-7B,防空导弹,0
+PLA Army,武汉仓库,depot,a_df11a,东风-11A (陆军),地面装备,0
+PLA Army,武汉仓库,depot,a_excavator,挖掘机,地面装备,1
+PLA Army,武汉仓库,depot,a_field_kitchen,野战炊事车,地面装备,1
+PLA Army,武汉仓库,depot,a_fuel_truck,油罐车,地面装备,1
+PLA Army,武汉防空阵地,sam_site,a_hq61,红旗-61,防空导弹,0
+PLA Army,武汉防空阵地,sam_site,a_pgz09,PGZ-09 弹炮结合,防空导弹,1
+PLA Army,沈阳仓库,depot,a_armor_recovery,装甲抢修车,地面装备,1
+PLA Army,沈阳仓库,depot,a_tank_tractor,坦克牵引车,地面装备,1
+PLA Army,福州防空阵地,sam_site,a_hq16a,红旗-16A,防空导弹,1
+PLA Army,第71集团军基地,ground_base,a_04a,04A 步兵战车,地面装备,168
+PLA Army,第71集团军基地,ground_base,a_96b,96B 主战坦克,地面装备,84
+PLA Army,第71集团军基地,ground_base,a_99a_71,99A 主战坦克（第71集团军）,地面装备,56
+PLA Army,第71集团军基地,ground_base,a_comm_jammer,通信干扰车,地面装备,8
+PLA Army,第71集团军基地,ground_base,a_gj2,攻击-2 察打一体无人机,无人机,12
+PLA Army,第71集团军基地,ground_base,a_hq17_71,红旗-17（第71集团军）,防空导弹,24
+PLA Army,第71集团军基地,ground_base,a_phl191_370,PHL-191 370mm 模块,地面装备,24
+PLA Army,第71集团军基地,ground_base,a_phl191_750_71,PHL-191 750mm（第71集团军）,地面装备,12
+PLA Army,第71集团军基地,ground_base,a_plz07,PLZ-07 122mm 自行炮,地面装备,36
+PLA Army,第71集团军基地,ground_base,a_z10,直-10 基本型,直升机,24
+PLA Army,第72集团军基地,ground_base,a_04,04式 步兵战车,地面装备,168
+PLA Army,第72集团军基地,ground_base,a_96a,96A 主战坦克,地面装备,84
+PLA Army,第72集团军基地,ground_base,a_ch4,彩虹-4 察打一体无人机,无人机,12
+PLA Army,第72集团军基地,ground_base,a_df15b,东风-15B (陆军),地面装备,0
+PLA Army,第72集团军基地,ground_base,a_phl191_750,PHL-191 750mm 模块,地面装备,12
+PLA Army,第72集团军基地,ground_base,a_plz89,PLZ-89 122mm 自行炮,地面装备,0
+PLA Army,第72集团军基地,ground_base,a_radar_jammer,雷达干扰车,地面装备,8
+PLA Army,第72集团军基地,ground_base,a_z10a,直-10 改进型(增推),直升机,24
+PLA Army,第73集团军基地,ground_base,a_62,62式 轻型坦克,地面装备,0
+PLA Army,第73集团军基地,ground_base,a_63,63式 水陆坦克,地面装备,0
+PLA Army,第73集团军基地,ground_base,a_96,96式 主战坦克,地面装备,84
+PLA Army,第73集团军基地,ground_base,a_ch5,彩虹-5 察打一体无人机,无人机,12
+PLA Army,第73集团军基地,ground_base,a_cuas_radar,反无人机侦测雷达,地面装备,8
+PLA Army,第73集团军基地,ground_base,a_df16,东风-16 (陆军),地面装备,0
+PLA Army,第73集团军基地,ground_base,a_phl03,PHL-03 300mm 火箭炮,地面装备,24
+PLA Army,第73集团军基地,ground_base,a_pll09,PLL-09 122mm 车载炮,地面装备,36
+PLA Army,第73集团军基地,ground_base,a_z19,直-19,直升机,24
+PLA Army,第74集团军基地,ground_base,a_15,15式 轻型坦克,地面装备,84
+PLA Army,第74集团军基地,ground_base,a_92,92式 轮式装甲车,地面装备,0
+PLA Army,第74集团军基地,ground_base,a_bzk005,BZK-005 侦察无人机,无人机,12
+PLA Army,第74集团军基地,ground_base,a_cuas_jammer,反无人机干扰设备,地面装备,8
+PLA Army,第74集团军基地,ground_base,a_df16a,东风-16A (陆军),地面装备,0
+PLA Army,第74集团军基地,ground_base,a_pcl181,PCL-181 155mm 车载炮,地面装备,36
+PLA Army,第74集团军基地,ground_base,a_phl11,PHL-11 122mm 火箭炮,地面装备,24
+PLA Army,第74集团军基地,ground_base,a_z20,直-20,直升机,12
+PLA Army,第75集团军基地,ground_base,a_04a_75,04A 步兵战车（第75集团军）,地面装备,112
+PLA Army,第75集团军基地,ground_base,a_08_75,08式 轮式步兵战车（第75集团军）,地面装备,168
+PLA Army,第75集团军基地,ground_base,a_15_75,15式 轻型坦克（第75集团军）,地面装备,84
+PLA Army,第75集团军基地,ground_base,a_96b_75,96B 主战坦克（第75集团军）,地面装备,56
+PLA Army,第75集团军基地,ground_base,a_gj2_75,攻击-2 察打一体无人机（第75集团军）,无人机,12
+PLA Army,第75集团军基地,ground_base,a_hq17_75,红旗-17（第75集团军）,防空导弹,24
+PLA Army,第75集团军基地,ground_base,a_pcl181_75,PCL-181 155mm 车载炮（第75集团军）,地面装备,36
+PLA Army,第75集团军基地,ground_base,a_phl191_750_75,PHL-191 750mm 模块（第75集团军）,地面装备,12
+PLA Army,第75集团军基地,ground_base,a_z10_75,直-10（第75集团军）,直升机,24
+PLA Army,第75集团军基地,ground_base,a_z20_75,直-20（第75集团军）,直升机,12
+PLA Army,第76集团军基地,ground_base,a_04a_76,04A 步兵战车（第76集团军）,地面装备,112
+PLA Army,第76集团军基地,ground_base,a_15_76,15式 轻型坦克（第76集团军）,地面装备,84
+PLA Army,第76集团军基地,ground_base,a_96b_76,96B 主战坦克（第76集团军）,地面装备,84
+PLA Army,第76集团军基地,ground_base,a_bzk005_76,BZK-005 侦察无人机（第76集团军）,无人机,12
+PLA Army,第76集团军基地,ground_base,a_hq17_76,红旗-17（第76集团军）,防空导弹,24
+PLA Army,第76集团军基地,ground_base,a_pcl181_76,PCL-181 155mm 车载炮（第76集团军）,地面装备,36
+PLA Army,第76集团军基地,ground_base,a_phl191_750_76,PHL-191 750mm 模块（第76集团军）,地面装备,12
+PLA Army,第76集团军基地,ground_base,a_plz07_76,PLZ-07 122mm 自行炮（第76集团军）,地面装备,24
+PLA Army,第76集团军基地,ground_base,a_z10_76,直-10（第76集团军）,直升机,24
+PLA Army,第76集团军基地,ground_base,a_z20_76,直-20（第76集团军）,直升机,12
+PLA Army,第77集团军基地,ground_base,a_04a_77,04A 步兵战车（第77集团军）,地面装备,168
+PLA Army,第77集团军基地,ground_base,a_96a_77,96A 主战坦克（第77集团军）,地面装备,84
+PLA Army,第77集团军基地,ground_base,a_99a_77,99A 主战坦克（第77集团军）,地面装备,56
+PLA Army,第77集团军基地,ground_base,a_gj2_77,攻击-2 察打一体无人机（第77集团军）,无人机,12
+PLA Army,第77集团军基地,ground_base,a_hq17_77,红旗-17（第77集团军）,防空导弹,24
+PLA Army,第77集团军基地,ground_base,a_phl191_370_77,PHL-191 370mm 模块（第77集团军）,地面装备,24
+PLA Army,第77集团军基地,ground_base,a_phl191_750_77,PHL-191 750mm 模块（第77集团军）,地面装备,12
+PLA Army,第77集团军基地,ground_base,a_plz05a_77,PLZ-05A 155mm 自行炮（第77集团军）,地面装备,36
+PLA Army,第77集团军基地,ground_base,a_z10a_77,直-10 改进型(增推)（第77集团军）,直升机,24
+PLA Army,第77集团军基地,ground_base,a_z20_77,直-20（第77集团军）,直升机,12
+PLA Army,第78集团军基地,ground_base,a_04a_78,04A 步兵战车（第78集团军）,地面装备,168
+PLA Army,第78集团军基地,ground_base,a_08_78,08式 轮式步兵战车（第78集团军）,地面装备,112
+PLA Army,第78集团军基地,ground_base,a_96b_78,96B 主战坦克（第78集团军）,地面装备,84
+PLA Army,第78集团军基地,ground_base,a_99a_78,99A 主战坦克（第78集团军）,地面装备,84
+PLA Army,第78集团军基地,ground_base,a_gj2_78,攻击-2 察打一体无人机（第78集团军）,无人机,12
+PLA Army,第78集团军基地,ground_base,a_hq17_78,红旗-17（第78集团军）,防空导弹,24
+PLA Army,第78集团军基地,ground_base,a_pcl181_78,PCL-181 155mm 车载炮（第78集团军）,地面装备,36
+PLA Army,第78集团军基地,ground_base,a_phl191_370_78,PHL-191 370mm 模块（第78集团军）,地面装备,24
+PLA Army,第78集团军基地,ground_base,a_plz05a_78,PLZ-05A 155mm 自行炮（第78集团军）,地面装备,36
+PLA Army,第78集团军基地,ground_base,a_z10_78,直-10（第78集团军）,直升机,24
+PLA Army,第78集团军基地,ground_base,a_z20_78,直-20（第78集团军）,直升机,12
+PLA Army,第79集团军基地,ground_base,a_100,100式 坦克,地面装备,84
+PLA Army,第79集团军基地,ground_base,a_79,79式 主战坦克,地面装备,0
+PLA Army,第79集团军基地,ground_base,a_89ifv,89式 步兵战车,地面装备,0
+PLA Army,第79集团军基地,ground_base,a_df11,东风-11 (陆军),地面装备,0
+PLA Army,第79集团军基地,ground_base,a_hj73,红箭-73,地面装备,0
+PLA Army,第79集团军基地,ground_base,a_z8g,直-8G,直升机,12
+PLA Army,第80集团军基地,ground_base,a_59_130,59式 130mm 加农炮,地面装备,0
+PLA Army,第80集团军基地,ground_base,a_81_122_rocket,81式 122mm 火箭炮,地面装备,0
+PLA Army,第80集团军基地,ground_base,a_86,86式 步兵战车,地面装备,0
+PLA Army,第80集团军基地,ground_base,a_88,88A/88B 主战坦克,地面装备,0
+PLA Army,第80集团军基地,ground_base,a_hj8,红箭-8,地面装备,0
+PLA Army,第80集团军基地,ground_base,a_pll05,PLL-05 120mm 迫榴炮,地面装备,36
+PLA Army,第80集团军基地,ground_base,a_z8l,直-8L,直升机,12
+PLA Army,第81集团军基地,ground_base,a_54_122,54式 122mm 榴弹炮,地面装备,0
+PLA Army,第81集团军基地,ground_base,a_63_107_rocket,63式 107mm 火箭炮,地面装备,0
+PLA Army,第81集团军基地,ground_base,a_89apc,89式 装甲输送车,地面装备,0
+PLA Army,第81集团军基地,ground_base,a_99,99式 主战坦克,地面装备,56
+PLA Army,第81集团军基地,ground_base,a_99a,99A 主战坦克,地面装备,56
+PLA Army,第81集团军基地,ground_base,a_hj10,红箭-10 反坦克导弹组,地面装备,24
+PLA Army,第81集团军基地,ground_base,a_plz05a,PLZ-05A 155mm 自行炮,地面装备,36
+PLA Army,第81集团军基地,ground_base,a_z9wz,直-9WZ,直升机,12
+PLA Army,第82集团军基地,ground_base,a_83_122,83式 122mm 榴弹炮,地面装备,0
+PLA Army,第82集团军基地,ground_base,a_99a2,99A2 主战坦克,地面装备,56
+PLA Army,第82集团军基地,ground_base,a_99b,99B 主战坦克,地面装备,0
+PLA Army,第82集团军基地,ground_base,a_hj12,红箭-12 (单兵),地面装备,24
+PLA Army,第82集团军基地,ground_base,a_mi171,米-171,直升机,12
+PLA Army,第82集团军基地,ground_base,a_plz05,PLZ-05 155mm 自行炮,地面装备,36
+PLA Army,第83集团军基地,ground_base,a_08,08式 轮式步兵战车,地面装备,168
+PLA Army,第83集团军基地,ground_base,a_59,59式/59D,地面装备,0
+PLA Army,第83集团军基地,ground_base,a_63apc,63式 装甲输送车,地面装备,0
+PLA Army,第83集团军基地,ground_base,a_66_152,66式 152mm 加榴炮,地面装备,0
+PLA Army,第83集团军基地,ground_base,a_69,69式 主战坦克,地面装备,0
+PLA Army,第83集团军基地,ground_base,a_89_122_rocket,89式 122mm 火箭炮,地面装备,0
+PLA Army,第83集团军基地,ground_base,a_hj9,红箭-9 (车载),地面装备,0
+PLA Army,第83集团军基地,ground_base,a_mi8,米-8,直升机,0
+PLA Army,第83集团军基地,ground_base,a_plz83,PLZ-83 152mm 自行炮,地面装备,0
+PLA Army,第83集团军基地,ground_base,a_z5,直-5,直升机,0
+PLA Army,西安防空阵地,sam_site,a_pgz95,PGZ-95 弹炮结合,防空导弹,1
+PLA Army,郑州仓库,depot,a_bridge_layer,架桥车,地面装备,1
+PLA Army,郑州仓库,depot,a_tactical_truck,战术卡车,地面装备,1
+PLA Rocket Force,北京指挥所,command_post,rf_command_post,战略指挥所,地面装备,
+PLA Rocket Force,火箭军61基地,missile_site,rf_cj10,长剑-10 (CJ-10),地面装备,
+PLA Rocket Force,火箭军61基地,missile_site,rf_df15b,东风-15B,地面装备,
+PLA Rocket Force,火箭军61基地,missile_site,rf_df16,东风-16,地面装备,
+PLA Rocket Force,火箭军61基地,missile_site,rf_df17,东风-17,地面装备,
+PLA Rocket Force,火箭军61基地,missile_site,rf_df21d,东风-21D,地面装备,
+PLA Rocket Force,火箭军61基地,missile_site,rf_df26,东风-26,地面装备,
+PLA Rocket Force,火箭军61基地,missile_site,rf_road_mobile,公路机动发射单元,地面装备,
+PLA Rocket Force,火箭军61基地,missile_site,rf_ttc,测控与气象保障站,地面装备,
+PLA Rocket Force,火箭军63基地,missile_site,rf_cj100,长剑-100 (CJ-100),地面装备,
+PLA Rocket Force,火箭军63基地,missile_site,rf_cj10a,长剑-10A (CJ-10A),地面装备,
+PLA Rocket Force,火箭军63基地,missile_site,rf_df11a,东风-11A,地面装备,
+PLA Rocket Force,火箭军63基地,missile_site,rf_df16a,东风-16A,地面装备,
+PLA Rocket Force,火箭军63基地,missile_site,rf_df21,东风-21,地面装备,
+PLA Rocket Force,火箭军63基地,missile_site,rf_df21c,东风-21C,地面装备,
+PLA Rocket Force,火箭军63基地,missile_site,rf_df26b,东风-26B,地面装备,
+PLA Rocket Force,火箭军63基地,missile_site,rf_tel,运输起竖发射车 (TEL),地面装备,
+PLA Rocket Force,火箭军65基地,missile_site,rf_df31ag,东风-31AG,地面装备,
+PLA Rocket Force,火箭军65基地,missile_site,rf_df41,东风-41,地面装备,
+PLA Rocket Force,火箭军65基地,missile_site,rf_loader,导弹装填车,地面装备,
+PLA Rocket Force,火箭军66基地,missile_site,rf_cj20,长剑-20 (CJ-20),地面装备,
+PLA Rocket Force,火箭军66基地,missile_site,rf_command_net,指挥通信网节点,地面装备,
+PLA Rocket Force,火箭军66基地,missile_site,rf_conv_warhead,常规弹头储存设施,地面装备,
+PLA Rocket Force,火箭军66基地,missile_site,rf_df11,东风-11,地面装备,
+PLA Rocket Force,火箭军66基地,missile_site,rf_df15,东风-15,地面装备,
+PLA Rocket Force,火箭军66基地,missile_site,rf_df31,东风-31,地面装备,
+PLA Rocket Force,火箭军66基地,missile_site,rf_df31a,东风-31A,地面装备,
+PLA Rocket Force,火箭军66基地,missile_site,rf_df5,东风-5,地面装备,
+PLA Rocket Force,火箭军66基地,missile_site,rf_df5a,东风-5A,地面装备,
+PLA Rocket Force,火箭军66基地,missile_site,rf_df5b,东风-5B,地面装备,
+PLA Rocket Force,火箭军66基地,missile_site,rf_df5c,东风-5C,地面装备,
+PLA Rocket Force,火箭军66基地,missile_site,rf_rail_mobile,铁路机动发射单元,地面装备,
+PLA Rocket Force,火箭军67基地,missile_site,rf_df2,东风-2,地面装备,
+PLA Rocket Force,火箭军67基地,missile_site,rf_df3,东风-3,地面装备,
+PLA Rocket Force,火箭军67基地,missile_site,rf_df4,东风-4,地面装备,
+PLA Rocket Force,火箭军67基地,missile_site,rf_nuke_storage,核弹头储存设施,地面装备,
+PLA Rocket Force,火箭军67基地,missile_site,rf_silo,井基发射阵地,地面装备,
+USN,Apra Harbor 基地,naval_base,cvn78,福特级航母,航母,0
+USN,Apra Harbor 基地,naval_base,ddg_flight3,阿利·伯克 Flight III,驱逐舰,0
+USN,Apra Harbor 基地,naval_base,lcs_independence,独立级滨海战斗舰,轻型护卫舰,0
+USN,Apra Harbor 基地,naval_base,lpd17,圣安东尼奥级,两栖舰,0
+USN,Apra Harbor 基地,naval_base,lsd41,惠德贝岛级,两栖舰,0
+USN,Apra Harbor 基地,naval_base,ssbn726,俄亥俄级 SSBN,潜艇,0
+USN,Apra Harbor 基地,naval_base,ssgn726,俄亥俄级 SSGN,潜艇,0
+USN,Apra Harbor 基地,naval_base,ssn21,海狼级,潜艇,0
+USN,Apra Harbor 基地,naval_base,ssn688,洛杉矶级,潜艇,4
+USN,Apra Harbor 基地,naval_base,ssn774,弗吉尼亚 Block I/II,潜艇,2
+USN,Apra Harbor 基地,naval_base,ssn774_b3,弗吉尼亚 Block III/IV,潜艇,1
+USN,Apra Harbor 基地,naval_base,sub_tender_land,埃默里·S·兰德级潜艇支援舰,潜艇支援舰,2
+USN,Iwakuni 基地,airbase,cmv22b,CMV-22B,运输机,4
+USN,Iwakuni 基地,airbase,e2d,E-2D 先进鹰眼,预警/巡逻机,5
+USN,Iwakuni 基地,airbase,ea18g,EA-18G 咆哮者,电子战机,6
+USN,Iwakuni 基地,airbase,f18e,F/A-18E/F 超级大黄蜂,战斗机,24
+USN,Iwakuni 基地,airbase,f35c,F-35C,战斗机,12
+USN,Iwakuni 基地,airbase,mh60r,MH-60R,直升机,6
+USN,Iwakuni 基地,airbase,mh60s_iwakuni,MH-60S（岩国）,直升机,4
+USN,Kadena 空军基地,airbase,mq4c,MQ-4C 人鱼海神,无人机,4
+USN,Kadena 空军基地,airbase,p8a,P-8A 海神,预警/巡逻机,6
+USN,Sasebo 基地,naval_base,ddg_flight2a,阿利·伯克 Flight IIA,驱逐舰,2
+USN,Sasebo 基地,naval_base,lha6,美国级两栖攻击舰,两栖舰,1
+USN,Sasebo 基地,naval_base,lhd1,黄蜂级两栖攻击舰,两栖舰,0
+USN,Sasebo 基地,naval_base,lpd17_sasebo,圣安东尼奥级船坞运输舰（佐世保）,两栖舰,2
+USN,Sasebo 基地,naval_base,lsd41_sasebo,惠德贝岛级船坞登陆舰（佐世保）,两栖舰,2
+USN,Sasebo 基地,naval_base,mcm_avenger,复仇者级扫雷舰,扫雷舰,4
+USN,Sasebo 基地,naval_base,mh53e,MH-53E,直升机,4
+USN,Sasebo 基地,naval_base,mh60s,MH-60S,直升机,4
+USN,Subic Bay 基地,naval_base,ffg62,星座级,护卫舰,
+USN,White Beach 基地,naval_base,lcs_freedom,自由级滨海战斗舰,轻型护卫舰,
+USN,Yokosuka 基地,naval_base,cg47,提康德罗加级,巡洋舰,1
+USN,Yokosuka 基地,naval_base,cvn68,尼米兹级航母,航母,1
+USN,Yokosuka 基地,naval_base,ddg1000,朱姆沃尔特级,驱逐舰,0
+USN,Yokosuka 基地,naval_base,ddg_flight1,阿利·伯克 Flight I/II,驱逐舰,1
+USN,Yokosuka 基地,naval_base,ddg_flight2a_yokosuka,阿利·伯克 Flight IIA（横须贺）,驱逐舰,10
+USAF,Andersen 空军基地,airbase,b1b,B-1B,轰炸机,4
+USAF,Andersen 空军基地,airbase,b21,B-21,轰炸机,0
+USAF,Andersen 空军基地,airbase,b2a,B-2A,轰炸机,2
+USAF,Andersen 空军基地,airbase,b52h,B-52H,轰炸机,6
+USAF,Andersen 空军基地,airbase,c17a,C-17A,运输机,4
+USAF,Andersen 空军基地,airbase,c5m,C-5M,运输机,2
+USAF,Andersen 空军基地,airbase,kc135rt_andersen,KC-135R/T（安德森）,加油机,4
+USAF,Andersen 空军基地,airbase,minuteman3,LGM-30G 民兵 III,地面装备,0
+USAF,Andersen 空军基地,airbase,sentinel,LGM-35A 哨兵,地面装备,0
+USAF,Camp Zama,ground_base,c12j_zama,C-12J 休伦（座间）,运输机,2
+USAF,Clark 空军基地,airbase,c130j_clark,C-130J（克拉克轮换）,运输机,4
+USAF,Clark 空军基地,airbase,c17a_clark,C-17A（克拉克轮换）,运输机,2
+USAF,Clark 空军基地,airbase,f22a_clark,F-22A（克拉克轮换）,战斗机,4
+USAF,Clark 空军基地,airbase,kc135rt_clark,KC-135R/T（克拉克轮换）,加油机,2
+USAF,Clark 空军基地,airbase,mq9,MQ-9 死神,无人机,4
+USAF,Kadena 空军基地,airbase,ac130j,AC-130J,轰炸机,4
+USAF,Kadena 空军基地,airbase,e3,E-3 哨兵,预警/巡逻机,5
+USAF,Kadena 空军基地,airbase,e7,E-7 楔尾,预警/巡逻机,2
+USAF,Kadena 空军基地,airbase,f15e_kadena,F-15E 攻击鹰（嘉手纳轮换）,战斗机,12
+USAF,Kadena 空军基地,airbase,f15ex,F-15EX 鹰 II,战斗机,4
+USAF,Kadena 空军基地,airbase,f16cd_kadena,F-16C/D（嘉手纳轮换）,战斗机,12
+USAF,Kadena 空军基地,airbase,f22a,F-22A 猛禽,战斗机,24
+USAF,Kadena 空军基地,airbase,f35a,F-35A,战斗机,24
+USAF,Kadena 空军基地,airbase,hh60w,HH-60W 快乐绿巨人 II,直升机,8
+USAF,Kadena 空军基地,airbase,kc135rt,KC-135R/T,加油机,18
+USAF,Kadena 空军基地,airbase,rc135,RC-135,电子战机,5
+USAF,Kunsan 空军基地,airbase,f16cd,F-16C/D,战斗机,900
+USAF,Misawa 空军基地,airbase,f15cd,F-15C/D,战斗机,0
+USAF,Misawa 空军基地,airbase,f35a_misawa,F-35A（三泽）,战斗机,48
+USAF,Osan 空军基地,airbase,f15e,F-15E 攻击鹰,战斗机,24
+USAF,Osan 空军基地,airbase,f16cd_osan,F-16C/D（奥斯安）,战斗机,24
+USAF,Osan 空军基地,airbase,t38c,T-38C,教练机,0
+USAF,Osan 空军基地,airbase,t7a,T-7A 红鹰,教练机,0
+USAF,Osan 空军基地,airbase,u2,U-2,预警/巡逻机,4
+USAF,Yokota 空军基地,airbase,c12j,C-12J 休伦,运输机,4
+USAF,Yokota 空军基地,airbase,c130j,C-130J,运输机,16
+USAF,Yokota 空军基地,airbase,cv22b,CV-22B,运输机,8
+USAF,Yokota 空军基地,airbase,kc46a,KC-46A 飞马,加油机,0
+USAF,Yokota 空军基地,airbase,mc130j,MC-130J,运输机,0
+USAF,Yokota 空军基地,airbase,rq4,RQ-4 全球鹰,无人机,4
+USAF,Yokota 空军基地,airbase,t6a,T-6A 德州人 II,教练机,0
+USMC,Camp Blaz,ground_base,himars_usmc,HIMARS (USMC),地面装备,
+USMC,Camp Blaz,ground_base,m120_usmc,M120 120mm 迫击炮 (USMC),地面装备,
+USMC,Camp Blaz,ground_base,m777_usmc,M777 155mm (USMC),地面装备,
+USMC,Camp Butler,ground_base,aav7,AAV-7,地面装备,
+USMC,Camp Butler,ground_base,acv,ACV 两栖战斗车,地面装备,
+USMC,Camp Butler,ground_base,javelin_usmc,标枪 Javelin (USMC),地面装备,
+USMC,Camp Butler,ground_base,lav25,LAV-25,地面装备,
+USMC,Futenma 陆战队航空站,airbase,ah1z,AH-1Z 蝰蛇,直升机,12
+USMC,Futenma 陆战队航空站,airbase,av8b,AV-8B 鹞式,战斗机,0
+USMC,Futenma 陆战队航空站,airbase,ch53e,CH-53E,直升机,12
+USMC,Futenma 陆战队航空站,airbase,ch53k,CH-53K 种马王,直升机,0
+USMC,Futenma 陆战队航空站,airbase,f35c_usmc,F-35C (USMC),战斗机,0
+USMC,Futenma 陆战队航空站,airbase,mq9a,MQ-9A,无人机,8
+USMC,Futenma 陆战队航空站,airbase,mv22b,MV-22B 鱼鹰,运输机,24
+USMC,Futenma 陆战队航空站,airbase,uh1y,UH-1Y 毒液,直升机,12
+USMC,Iwakuni 基地,airbase,f35b,F-35B,战斗机,16
+USMC,Iwakuni 基地,airbase,kc130j_usmc,KC-130J (USMC),加油机,12
+USA,Andersen 空军基地,airbase,thaad,萨德 THAAD,防空导弹,1
+USA,Camp Humphreys,ground_base,ah64e,AH-64E 阿帕奇,直升机,24
+USA,Camp Humphreys,ground_base,ch47f,CH-47F 支奴干,直升机,12
+USA,Camp Humphreys,ground_base,hellfire_team,地狱火发射组,地面装备,0
+USA,Camp Humphreys,ground_base,javelin_atgm,标枪 Javelin 反坦克组,地面装备,24
+USA,Camp Humphreys,ground_base,m109a6,M109A6 Paladin,地面装备,0
+USA,Camp Humphreys,ground_base,m109a7,M109A7 155mm,地面装备,18
+USA,Camp Humphreys,ground_base,m1127,M1127 侦察车,地面装备,30
+USA,Camp Humphreys,ground_base,m1128,M1128 MGS,地面装备,0
+USA,Camp Humphreys,ground_base,m1134,M1134 反坦克导弹车,地面装备,27
+USA,Camp Humphreys,ground_base,m1135,M1135 核生化侦察车,地面装备,0
+USA,Camp Humphreys,ground_base,m113a3,M113A3/A4,地面装备,30
+USA,Camp Humphreys,ground_base,m119,M119 105mm,地面装备,18
+USA,Camp Humphreys,ground_base,m120_m121,M120/M121 120mm 迫击炮,地面装备,18
+USA,Camp Humphreys,ground_base,m142_himars,M142 HIMARS,地面装备,18
+USA,Camp Humphreys,ground_base,m1a1_sa,M1A1 SA,地面装备,0
+USA,Camp Humphreys,ground_base,m1a2_sepv3,M1A2 SEPv3,地面装备,58
+USA,Camp Humphreys,ground_base,m270a2,M270A2,地面装备,18
+USA,Camp Humphreys,ground_base,m2a2_ods,M2A2 ODS,地面装备,0
+USA,Camp Humphreys,ground_base,m2a4,M2A4,地面装备,87
+USA,Camp Humphreys,ground_base,m777,M777 155mm,地面装备,18
+USA,Camp Humphreys,ground_base,mh60_sof,MH-60 特种作战,直升机,0
+USA,Camp Humphreys,ground_base,mq1c,MQ-1C 灰鹰,无人机,12
+USA,Camp Humphreys,ground_base,rq11,RQ-11 渡鸦,无人机,18
+USA,Camp Humphreys,ground_base,rq20,RQ-20 美洲狮,无人机,18
+USA,Camp Humphreys,ground_base,stinger_manpads,毒刺 Stinger,防空导弹,24
+USA,Camp Humphreys,ground_base,stryker_m1126,斯特赖克 M1126,地面装备,100
+USA,Camp Humphreys,ground_base,tow,陶 TOW 反坦克组,地面装备,0
+USA,Camp Humphreys,ground_base,uh60m,UH-60M 黑鹰,直升机,30
+USA,Camp Zama,ground_base,ampv,AMPV,地面装备,0
+USA,Camp Zama,ground_base,avenger,复仇者 Avenger,防空导弹,1
+USA,Camp Zama,ground_base,m1a1_a2_reserve,M1A1/A2（封存）,地面装备,0
+USA,Camp Zama,ground_base,m1a2_sepv2,M1A2 SEPv2,地面装备,0
+USA,Camp Zama,ground_base,m2a3,M2A3,地面装备,0
+USA,Camp Zama,ground_base,m3a2_a3,M3A2/A3,地面装备,0
+USA,Camp Zama,ground_base,switchblade,Switchblade 巡飞弹,无人机,0
+USA,Camp Zama,ground_base,uh60m_zama,UH-60M 黑鹰（座间）,直升机,8
+USA,Camp Zama,ground_base,uh72a,UH-72A 拉科塔,直升机,4
+USA,Osan 空军基地,airbase,ifpc,IFPC 间接火力防护,防空导弹,1
+USA,USFK 指挥所,command_post,patriot_pac3,爱国者 PAC-3 MSE,防空导弹,

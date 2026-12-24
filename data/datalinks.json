@@ -1,0 +1,13 @@
+[
+  {"id":"cn_cec","name":"协同交战能力（CEC）","range_m":400000.0,"latency_ms":30.0,"share_ratio":1.0,"confidence":"estimate","source":"公开资料估计：编队级协同交战，能在多平台间合成火控级航迹","notes":"允许 A 射 B 导；受链路带宽和时延限制"},
+  {"id":"cn_navy_dl","name":"海军综合数据链","range_m":500000.0,"latency_ms":120.0,"share_ratio":1.0,"confidence":"estimate","source":"公开资料估计：全军综合数据链海军型","notes":"共享航迹级信息，部分火控数据"},
+  {"id":"cn_navy_dl_legacy","name":"早期舰载数据链","range_m":150000.0,"latency_ms":300.0,"share_ratio":1.0,"confidence":"estimate","source":"公开资料估计：老舰的编队数据链","notes":"带宽低，只能共享简略航迹"},
+  {"id":"cn_afl_dl","name":"空军战术数据链","range_m":500000.0,"latency_ms":80.0,"share_ratio":0.65,"confidence":"estimate","source":"公开资料估计：机载数据链（含 16 号链类）","notes":"空对空/空对地协同"},
+  {"id":"cn_aew_dl","name":"预警机数据链","range_m":600000.0,"latency_ms":100.0,"share_ratio":0.85,"confidence":"estimate","source":"公开资料估计：预警机作为信息节点","notes":"分发搜索航迹，引导战斗机"},
+  {"id":"cn_helo_dl","name":"直升机数据链","range_m":200000.0,"latency_ms":150.0,"share_ratio":0.45,"confidence":"estimate","source":"公开资料估计","notes":"舰机协同/反潜"},
+  {"id":"cn_sub_dl","name":"潜艇数据链","range_m":1000000.0,"latency_ms":5000.0,"share_ratio":0.2,"confidence":"estimate","source":"公开资料估计：潜艇的卫星/低频通信","notes":"低速率、长时延，只能断续上报"},
+  {"id":"cn_ground_dl","name":"岸基数据链","range_m":300000.0,"latency_ms":200.0,"share_ratio":0.5,"confidence":"estimate","source":"公开资料估计：岸防部队与上级/友邻的链路","notes":""},
+  {"id":"cn_sat_dl","name":"卫星数据链","range_m":3000000.0,"latency_ms":600.0,"share_ratio":1.0,"confidence":"placeholder","source":"公开资料估计：卫星通信链路","notes":"超视距；后续接入，覆盖全球但时延高"},
+  {"id":"cn_aux_dl","name":"辅助舰艇数据链","range_m":200000.0,"latency_ms":400.0,"share_ratio":0.25,"confidence":"estimate","source":"公开资料估计：补给/保障舰艇的链路","notes":"基本航迹共享"},
+  {"id":"us_link16","name":"Link 16","range_m":550000.0,"latency_ms":50.0,"share_ratio":1.0,"confidence":"estimate","source":"公开资料估计：美军制式战术数据链","notes":"空/海/地通用"}
+]

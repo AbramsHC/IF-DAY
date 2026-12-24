@@ -1,0 +1,1429 @@
+[
+ {
+  "id": "j20_early",
+  "name": "歼-20 早期批次(AL-31F)",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼20隐身重型/早期生产批次(AL-31F)",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 20.4,
+   "wingspan": 13.0
+  },
+  "mass_kg": {
+   "empty": 17000.0,
+   "max_takeoff": 36000.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1100000.0,
+   "ferry_range_m": 5500000.0
+  },
+  "signatures": {
+   "rcs_m2": 0.05
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_15",
+    "count": 4
+   },
+   {
+    "weapon": "pl_10",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计：歼-20 早期使用 AL-31F",
+  "notes": "RCS 为量级估计",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j20_late",
+  "name": "歼-20 后续批次(涡扇-10C)",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼20隐身重型/后续批次(涡扇-10C)",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 20.4,
+   "wingspan": 13.0
+  },
+  "mass_kg": {
+   "empty": 17000.0,
+   "max_takeoff": 37000.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1200000.0,
+   "ferry_range_m": 6000000.0
+  },
+  "signatures": {
+   "rcs_m2": 0.05
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_15",
+    "count": 4
+   },
+   {
+    "weapon": "pl_10",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j20a",
+  "name": "歼-20A(改进型)",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼20A(改进型)",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 20.4,
+   "wingspan": 13.0
+  },
+  "mass_kg": {
+   "empty": 17500.0,
+   "max_takeoff": 37000.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1300000.0,
+   "ferry_range_m": 6000000.0
+  },
+  "signatures": {
+   "rcs_m2": 0.04
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_15",
+    "count": 4
+   },
+   {
+    "weapon": "pl_10",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j20s",
+  "name": "歼-20S(双座)",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼20S(双座)",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 20.4,
+   "wingspan": 13.0
+  },
+  "mass_kg": {
+   "empty": 18000.0,
+   "max_takeoff": 38000.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1300000.0,
+   "ferry_range_m": 6000000.0
+  },
+  "signatures": {
+   "rcs_m2": 0.04
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_15",
+    "count": 4
+   },
+   {
+    "weapon": "pl_10",
+    "count": 2
+   }
+  ],
+  "crew": 2,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计：双座型，可指挥无人机",
+  "notes": "无人僚机指挥能力为推测",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j35a",
+  "name": "歼-35A",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼35A",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 17.5,
+   "wingspan": 13.6
+  },
+  "mass_kg": {
+   "empty": 15000.0,
+   "max_takeoff": 28000.0
+  },
+  "performance": {
+   "max_speed_mach": 1.8,
+   "max_speed_mps": 610.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1000000.0,
+   "ferry_range_m": 3000000.0
+  },
+  "signatures": {
+   "rcs_m2": 0.01
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_15",
+    "count": 4
+   },
+   {
+    "weapon": "pl_10",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计：中型隐身战斗机",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j16",
+  "name": "歼-16(多用途重型)",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼16(多用途重型)",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 21.9,
+   "wingspan": 14.7
+  },
+  "mass_kg": {
+   "empty": 17700.0,
+   "max_takeoff": 35000.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 17300.0,
+   "combat_radius_m": 1500000.0,
+   "ferry_range_m": 4000000.0
+  },
+  "signatures": {
+   "rcs_m2": 10.0
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_15",
+    "count": 4
+   },
+   {
+    "weapon": "pl_10",
+    "count": 2
+   },
+   {
+    "weapon": "kd_88",
+    "count": 2
+   },
+   {
+    "weapon": "yj_83",
+    "count": 2
+   }
+  ],
+  "crew": 2,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j16d",
+  "name": "歼-16D(电子战)",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼16D(电子战)",
+  "category": "ew",
+  "dimensions_m": {
+   "length": 21.9,
+   "wingspan": 14.7
+  },
+  "mass_kg": {
+   "empty": 18000.0,
+   "max_takeoff": 35000.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 17300.0,
+   "combat_radius_m": 1400000.0,
+   "ferry_range_m": 4000000.0
+  },
+  "signatures": {
+   "rcs_m2": 12.0
+  },
+  "sensors": [
+   {
+    "sensor": "esm_air",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_15",
+    "count": 2
+   },
+   {
+    "weapon": "pl_10",
+    "count": 2
+   }
+  ],
+  "crew": 2,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计：电子战型歼-16",
+  "notes": "翼尖电子战吊舱",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j10c",
+  "name": "歼-10C",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼10C",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 16.4,
+   "wingspan": 9.75
+  },
+  "mass_kg": {
+   "empty": 9750.0,
+   "max_takeoff": 19277.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1000000.0,
+   "ferry_range_m": 3500000.0
+  },
+  "signatures": {
+   "rcs_m2": 5.0
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_15",
+    "count": 4
+   },
+   {
+    "weapon": "pl_10",
+    "count": 2
+   },
+   {
+    "weapon": "kd_88",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j10b",
+  "name": "歼-10B",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼10B",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 16.4,
+   "wingspan": 9.75
+  },
+  "mass_kg": {
+   "empty": 9750.0,
+   "max_takeoff": 19277.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1000000.0,
+   "ferry_range_m": 3500000.0
+  },
+  "signatures": {
+   "rcs_m2": 6.0
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_12",
+    "count": 4
+   },
+   {
+    "weapon": "pl_8",
+    "count": 2
+   },
+   {
+    "weapon": "kd_88",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j10a",
+  "name": "歼-10A",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼10A",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 16.4,
+   "wingspan": 9.75
+  },
+  "mass_kg": {
+   "empty": 9750.0,
+   "max_takeoff": 19277.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1000000.0,
+   "ferry_range_m": 3500000.0
+  },
+  "signatures": {
+   "rcs_m2": 6.0
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_12",
+    "count": 4
+   },
+   {
+    "weapon": "pl_8",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j10s",
+  "name": "歼-10S",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼10S",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 16.4,
+   "wingspan": 9.75
+  },
+  "mass_kg": {
+   "empty": 10000.0,
+   "max_takeoff": 19277.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1000000.0,
+   "ferry_range_m": 3500000.0
+  },
+  "signatures": {
+   "rcs_m2": 6.0
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_12",
+    "count": 4
+   },
+   {
+    "weapon": "pl_8",
+    "count": 2
+   }
+  ],
+  "crew": 2,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j11b",
+  "name": "歼-11B",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼11B",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 21.9,
+   "wingspan": 14.7
+  },
+  "mass_kg": {
+   "empty": 17800.0,
+   "max_takeoff": 33000.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1500000.0,
+   "ferry_range_m": 3500000.0
+  },
+  "signatures": {
+   "rcs_m2": 15.0
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_12",
+    "count": 4
+   },
+   {
+    "weapon": "pl_8",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j11bs",
+  "name": "歼-11BS",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼11BS",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 21.9,
+   "wingspan": 14.7
+  },
+  "mass_kg": {
+   "empty": 18000.0,
+   "max_takeoff": 33000.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1500000.0,
+   "ferry_range_m": 3500000.0
+  },
+  "signatures": {
+   "rcs_m2": 15.0
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_12",
+    "count": 4
+   },
+   {
+    "weapon": "pl_8",
+    "count": 2
+   }
+  ],
+  "crew": 2,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j11bg",
+  "name": "歼-11BG",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼11BG",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 21.9,
+   "wingspan": 14.7
+  },
+  "mass_kg": {
+   "empty": 18000.0,
+   "max_takeoff": 33000.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1500000.0,
+   "ferry_range_m": 3500000.0
+  },
+  "signatures": {
+   "rcs_m2": 12.0
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_15",
+    "count": 4
+   },
+   {
+    "weapon": "pl_10",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计：升级型歼-11B",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j11a",
+  "name": "歼-11A",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼11A",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 21.9,
+   "wingspan": 14.7
+  },
+  "mass_kg": {
+   "empty": 17800.0,
+   "max_takeoff": 33000.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1500000.0,
+   "ferry_range_m": 3500000.0
+  },
+  "signatures": {
+   "rcs_m2": 15.0
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_12",
+    "count": 4
+   },
+   {
+    "weapon": "pl_8",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "su35sk",
+  "name": "苏-35SK",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/苏35SK",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 21.9,
+   "wingspan": 15.3
+  },
+  "mass_kg": {
+   "empty": 18400.0,
+   "max_takeoff": 34500.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1600000.0,
+   "ferry_range_m": 4500000.0
+  },
+  "signatures": {
+   "rcs_m2": 15.0
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_15",
+    "count": 4
+   },
+   {
+    "weapon": "pl_10",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "火控雷达为雪豹-E",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "su30mkk",
+  "name": "苏-30MKK",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/苏-30MKK",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 21.9,
+   "wingspan": 14.7
+  },
+  "mass_kg": {
+   "empty": 17700.0,
+   "max_takeoff": 34500.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 17300.0,
+   "combat_radius_m": 1500000.0,
+   "ferry_range_m": 4000000.0
+  },
+  "signatures": {
+   "rcs_m2": 15.0
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_12",
+    "count": 4
+   },
+   {
+    "weapon": "kd_88",
+    "count": 2
+   },
+   {
+    "weapon": "yj_83",
+    "count": 2
+   }
+  ],
+  "crew": 2,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "jh7a",
+  "name": "歼轰-7A",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼轰-7A",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 21.0,
+   "wingspan": 12.7
+  },
+  "mass_kg": {
+   "empty": 14500.0,
+   "max_takeoff": 28475.0
+  },
+  "performance": {
+   "max_speed_mach": 1.7,
+   "max_speed_mps": 500.0,
+   "ceiling_m": 15000.0,
+   "combat_radius_m": 1650000.0,
+   "ferry_range_m": 3650000.0
+  },
+  "signatures": {
+   "rcs_m2": 8.0
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "yj_83",
+    "count": 2
+   },
+   {
+    "weapon": "kd_88",
+    "count": 2
+   },
+   {
+    "weapon": "ls_6",
+    "count": 4
+   }
+  ],
+  "crew": 2,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "jh7aii",
+  "name": "歼轰-7AII",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼轰-7AII",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 21.0,
+   "wingspan": 12.7
+  },
+  "mass_kg": {
+   "empty": 14500.0,
+   "max_takeoff": 28475.0
+  },
+  "performance": {
+   "max_speed_mach": 1.7,
+   "max_speed_mps": 500.0,
+   "ceiling_m": 15000.0,
+   "combat_radius_m": 1650000.0,
+   "ferry_range_m": 3650000.0
+  },
+  "signatures": {
+   "rcs_m2": 8.0
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "yj_83",
+    "count": 2
+   },
+   {
+    "weapon": "kd_88",
+    "count": 2
+   },
+   {
+    "weapon": "ls_6",
+    "count": 4
+   }
+  ],
+  "crew": 2,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计：改进型歼轰-7A",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j8f",
+  "name": "歼-8F/DF",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼-8F/DF",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 21.4,
+   "wingspan": 9.34
+  },
+  "mass_kg": {
+   "empty": 9820.0,
+   "max_takeoff": 17800.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 20000.0,
+   "combat_radius_m": 800000.0,
+   "ferry_range_m": 2200000.0
+  },
+  "signatures": {
+   "rcs_m2": 8.0
+  },
+  "sensors": [
+   {
+    "sensor": "type_1493",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_12",
+    "count": 4
+   },
+   {
+    "weapon": "pl_8",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j7g",
+  "name": "歼-7G",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼-7G",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 14.9,
+   "wingspan": 8.32
+  },
+  "mass_kg": {
+   "empty": 5270.0,
+   "max_takeoff": 8650.0
+  },
+  "performance": {
+   "max_speed_mach": 1.8,
+   "max_speed_mps": 610.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 500000.0,
+   "ferry_range_m": 1500000.0
+  },
+  "signatures": {
+   "rcs_m2": 3.0
+  },
+  "sensors": [
+   {
+    "sensor": "type_1493",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_8",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "jh7",
+  "name": "歼轰-7",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼轰-7",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 21.0,
+   "wingspan": 12.7
+  },
+  "mass_kg": {
+   "empty": 14500.0,
+   "max_takeoff": 28475.0
+  },
+  "performance": {
+   "max_speed_mach": 1.7,
+   "max_speed_mps": 500.0,
+   "ceiling_m": 15000.0,
+   "combat_radius_m": 1500000.0,
+   "ferry_range_m": 3500000.0
+  },
+  "signatures": {
+   "rcs_m2": 8.0
+  },
+  "sensors": [
+   {
+    "sensor": "type_1493",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "yj_8",
+    "count": 2
+   }
+  ],
+  "crew": 2,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计：轰-7 早期型",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "q5",
+  "name": "强-5",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/强-5",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 15.6,
+   "wingspan": 9.7
+  },
+  "mass_kg": {
+   "empty": 6370.0,
+   "max_takeoff": 11300.0
+  },
+  "performance": {
+   "max_speed_mach": 1.4,
+   "max_speed_mps": 470.0,
+   "ceiling_m": 12000.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 1200000.0
+  },
+  "signatures": {
+   "rcs_m2": 4.0
+  },
+  "sensors": [
+   {
+    "sensor": "type_1493",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "ls_6",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计：强击机",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j7e",
+  "name": "歼-7E",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼-7E",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 14.9,
+   "wingspan": 8.32
+  },
+  "mass_kg": {
+   "empty": 5200.0,
+   "max_takeoff": 8600.0
+  },
+  "performance": {
+   "max_speed_mach": 1.8,
+   "max_speed_mps": 590.0,
+   "ceiling_m": 17500.0,
+   "combat_radius_m": 500000.0,
+   "ferry_range_m": 1400000.0
+  },
+  "signatures": {
+   "rcs_m2": 3.0
+  },
+  "sensors": [
+   {
+    "sensor": "type_1493",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_8",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j7",
+  "name": "歼-7",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼-7",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 14.9,
+   "wingspan": 8.32
+  },
+  "mass_kg": {
+   "empty": 4900.0,
+   "max_takeoff": 8300.0
+  },
+  "performance": {
+   "max_speed_mach": 1.8,
+   "max_speed_mps": 600.0,
+   "ceiling_m": 17000.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 1300000.0
+  },
+  "signatures": {
+   "rcs_m2": 3.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "pl_8",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计：早期型",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j8b",
+  "name": "歼-8B",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼-8B",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 21.4,
+   "wingspan": 9.34
+  },
+  "mass_kg": {
+   "empty": 9820.0,
+   "max_takeoff": 17800.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 20000.0,
+   "combat_radius_m": 800000.0,
+   "ferry_range_m": 2200000.0
+  },
+  "signatures": {
+   "rcs_m2": 8.0
+  },
+  "sensors": [
+   {
+    "sensor": "type_1493",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_8",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j8",
+  "name": "歼-8",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼-8",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 21.4,
+   "wingspan": 9.34
+  },
+  "mass_kg": {
+   "empty": 9820.0,
+   "max_takeoff": 17800.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 20000.0,
+   "combat_radius_m": 800000.0,
+   "ferry_range_m": 2200000.0
+  },
+  "signatures": {
+   "rcs_m2": 8.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计：早期型",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j6",
+  "name": "歼-6",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼-6",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 12.5,
+   "wingspan": 9.0
+  },
+  "mass_kg": {
+   "empty": 5400.0,
+   "max_takeoff": 9000.0
+  },
+  "performance": {
+   "max_speed_mach": 1.2,
+   "max_speed_mps": 420.0,
+   "ceiling_m": 16000.0,
+   "combat_radius_m": 300000.0,
+   "ferry_range_m": 1000000.0
+  },
+  "signatures": {
+   "rcs_m2": 2.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计：退役老机",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j5",
+  "name": "歼-5",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼-5",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 11.4,
+   "wingspan": 9.6
+  },
+  "mass_kg": {
+   "empty": 3600.0,
+   "max_takeoff": 6000.0
+  },
+  "performance": {
+   "max_speed_mach": 1.0,
+   "max_speed_mps": 300.0,
+   "ceiling_m": 16000.0,
+   "combat_radius_m": 200000.0,
+   "ferry_range_m": 800000.0
+  },
+  "signatures": {
+   "rcs_m2": 2.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计：退役老机",
+  "notes": "",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "j20a_wuhu",
+  "name": "歼-20A（芜湖）",
+  "roster_path": "CN/PLA Air Force/主战装备/战斗机/歼20A(改进型)",
+  "category": "fighter",
+  "dimensions_m": {
+   "length": 20.4,
+   "wingspan": 13.0
+  },
+  "mass_kg": {
+   "empty": 17500.0,
+   "max_takeoff": 37000.0
+  },
+  "performance": {
+   "max_speed_mach": 2.0,
+   "max_speed_mps": 680.0,
+   "ceiling_m": 18000.0,
+   "combat_radius_m": 1300000.0,
+   "ferry_range_m": 6000000.0
+  },
+  "signatures": {
+   "rcs_m2": 0.04
+  },
+  "sensors": [
+   {
+    "sensor": "air_aesa",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "pl_15",
+    "count": 4
+   },
+   {
+    "weapon": "pl_10",
+    "count": 2
+   }
+  ],
+  "crew": 1,
+  "datalink": "cn_afl_dl",
+  "silent": false,
+  "confidence": "estimate",
+  "source": "公开资料估计",
+  "notes": "空军第9旅；数量按强敌口径估算。",
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ }
+]

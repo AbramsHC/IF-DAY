@@ -1,0 +1,259 @@
+[
+  {
+    "id": "pl_12",
+    "name": "PL-12",
+    "kind": "aam",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 70000.0,
+    "speed_mps": 1000.0,
+    "warhead_kg": 20.0,
+    "warhead": "blast_frag",
+    "pk": 0.75,
+    "confidence": "estimate",
+    "source": "公开资料估计：主动雷达中距弹",
+    "notes": ""
+  },
+  {
+    "id": "pl_8",
+    "name": "PL-8",
+    "kind": "aam",
+    "guidance": [
+      "ir_terminal"
+    ],
+    "range_min_m": 500.0,
+    "range_max_m": 20000.0,
+    "speed_mps": 800.0,
+    "warhead_kg": 12.0,
+    "warhead": "blast_frag",
+    "pk": 0.75,
+    "confidence": "estimate",
+    "source": "公开资料估计：红外格斗弹",
+    "notes": ""
+  },
+  {
+    "id": "kd_88",
+    "name": "KD-88 空地导弹",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 10000.0,
+    "range_max_m": 180000.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 150.0,
+    "warhead": "he",
+    "pk": 0.7,
+    "confidence": "estimate",
+    "source": "公开资料估计：远程空地导弹",
+    "notes": "电视/雷达末制导"
+  },
+  {
+    "id": "yj_91",
+    "name": "YJ-91 反辐射导弹",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "passive_radar_terminal"
+    ],
+    "range_min_m": 10000.0,
+    "range_max_m": 120000.0,
+    "speed_mps": 700.0,
+    "warhead_kg": 165.0,
+    "warhead": "blast_frag",
+    "pk": 0.7,
+    "confidence": "estimate",
+    "source": "公开资料估计：反辐射导弹",
+    "notes": "专打雷达"
+  },
+  {
+    "id": "ls_6",
+    "name": "LS-6 制导炸弹",
+    "kind": "bomb",
+    "guidance": [
+      "ins",
+      "beidou"
+    ],
+    "range_min_m": 1000.0,
+    "range_max_m": 60000.0,
+    "speed_mps": 250.0,
+    "warhead_kg": 250.0,
+    "warhead": "he",
+    "pk": 0.7,
+    "confidence": "estimate",
+    "source": "公开资料估计：滑翔制导炸弹",
+    "notes": ""
+  },
+  {
+    "id": "cj_20",
+    "name": "CJ-20 空射巡航导弹",
+    "kind": "cruise_missile",
+    "guidance": [
+      "ins",
+      "beidou",
+      "terminal_maneuver"
+    ],
+    "range_min_m": 50000.0,
+    "range_max_m": 2000000.0,
+    "speed_mps": 250.0,
+    "warhead_kg": 500.0,
+    "warhead": "he",
+    "pk": 0.82,
+    "confidence": "estimate",
+    "source": "公开资料估计：轰-6K 挂载的空射巡航导弹",
+    "notes": "射程 2000 km 量级"
+  },
+  {
+    "id": "yj_12",
+    "name": "YJ-12A 空射反舰导弹",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 50000.0,
+    "range_max_m": 400000.0,
+    "speed_mps": 1000.0,
+    "warhead_kg": 300.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.8,
+    "confidence": "estimate",
+    "source": "公开资料估计：空射超音速反舰导弹",
+    "notes": ""
+  },
+  {
+    "id": "hq_22",
+    "name": "HQ-22",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 100000.0,
+    "speed_mps": 1000.0,
+    "warhead_kg": 70.0,
+    "warhead": "blast_frag",
+    "pk": 0.72,
+    "confidence": "estimate",
+    "source": "公开资料估计：中远程防空导弹",
+    "notes": "",
+    "target_alt_max_m": 27000.0
+  },
+  {
+    "id": "hq_12",
+    "name": "HQ-12",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 3000.0,
+    "range_max_m": 50000.0,
+    "speed_mps": 900.0,
+    "warhead_kg": 60.0,
+    "warhead": "blast_frag",
+    "pk": 0.68,
+    "confidence": "estimate",
+    "source": "公开资料估计：中程防空导弹",
+    "notes": "",
+    "target_alt_max_m": 20000.0
+  },
+  {
+    "id": "s_400",
+    "name": "S-400 (40N6/48N6E3)",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 10000.0,
+    "range_max_m": 250000.0,
+    "speed_mps": 1700.0,
+    "warhead_kg": 180.0,
+    "warhead": "blast_frag",
+    "pk": 0.78,
+    "confidence": "estimate",
+    "source": "公开资料估计：S-400 远程防空系统",
+    "notes": "",
+    "target_alt_max_m": 30000.0
+  },
+  {
+    "id": "hq_6a",
+    "name": "HQ-6A",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 1000.0,
+    "range_max_m": 10000.0,
+    "speed_mps": 800.0,
+    "warhead_kg": 30.0,
+    "warhead": "blast_frag",
+    "pk": 0.62,
+    "confidence": "estimate",
+    "source": "公开资料估计：近程防空/弹炮结合",
+    "notes": "",
+    "target_alt_max_m": 12000.0
+  },
+  {
+    "id": "s_300pmu",
+    "name": "S-300PMU (48N6)",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 10000.0,
+    "range_max_m": 150000.0,
+    "speed_mps": 1400.0,
+    "warhead_kg": 145.0,
+    "warhead": "blast_frag",
+    "pk": 0.72,
+    "confidence": "estimate",
+    "source": "公开资料估计：S-300PMU 系统",
+    "notes": "",
+    "target_alt_max_m": 27000.0
+  },
+  {
+    "id": "hq_2",
+    "name": "HQ-2",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "radio_terminal"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 40000.0,
+    "speed_mps": 900.0,
+    "warhead_kg": 200.0,
+    "warhead": "blast_frag",
+    "pk": 0.55,
+    "confidence": "estimate",
+    "source": "公开资料估计：老式防空导弹",
+    "notes": "",
+    "target_alt_max_m": 25000.0
+  },
+  {
+    "id": "hj_73",
+    "name": "HJ-73 反坦克导弹",
+    "kind": "atgm",
+    "guidance": [
+      "mclos"
+    ],
+    "range_min_m": 500.0,
+    "range_max_m": 3000.0,
+    "speed_mps": 120.0,
+    "warhead_kg": 3.0,
+    "warhead": "he",
+    "pk": 0.6,
+    "confidence": "estimate",
+    "source": "公开资料估计：第一代反坦克导弹",
+    "notes": ""
+  }
+]

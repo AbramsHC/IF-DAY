@@ -1,0 +1,499 @@
+[
+ {
+  "id": "base_kadena",
+  "name": "Kadena 空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 26.35,
+  "lon": 127.77,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 128,
+   "runways": [
+    {
+     "length_m": 4000.0,
+     "heading_deg": 60.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 5000000.0,
+   "ammo_kg": 2000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 嘉手纳轮换与常驻兵力（强敌口径）",
+  "notes": "2026-12 估算：F-15EX 首批常驻；F-22A/F-35A/F-15E/F-16C-D 按当前轮换，F-15C/D 已撤出；含 KC-135R/T、E-3、RC-135、AC-130J、P-8A、MQ-4C、HH-60W 等常驻/前沿单位。具体数量随轮换变化，为近似值。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_misawa",
+  "name": "Misawa 空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 40.7,
+  "lon": 141.37,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 72,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 90.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 三泽第35战斗机联队 F-35A 永久部署（强敌口径）",
+  "notes": "三泽常驻 F-35A；2026-03 首批永久部署，按满编约 48 架估算；F-15C/D 不属于三泽常驻编制。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_andersen",
+  "name": "Andersen 空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 13.58,
+  "lon": 144.93,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 120,
+   "runways": [
+    {
+     "length_m": 3400.0,
+     "heading_deg": 60.0
+    },
+    {
+     "length_m": 3400.0,
+     "heading_deg": 240.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 6000000.0,
+   "ammo_kg": 2000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 安德森第36联队/轰炸机特遣队轮换/THAAD（强敌口径）",
+  "notes": "安德森：Bomber Task Force 的 B-1B/B-2A/B-52H 轮换、KC-135 分遣、C-17/C-5 前沿运输，以及 THAAD 防空；B-21、民兵 III、哨兵不驻安德森，置 0。RQ-4 已移至横田。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_iwakuni",
+  "name": "Iwakuni 基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 34.14,
+  "lon": 132.22,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 112,
+   "runways": [
+    {
+     "length_m": 2440.0,
+     "heading_deg": 20.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 岩国 CVW-5 与 USMC 航空单位（强敌口径）",
+  "notes": "CVW-5 固定翼/旋翼机与 USMC 岩国航空站单位；CVW-5 由横须贺条目迁入。",
+  "service": "USMC"
+ },
+ {
+  "id": "base_clark",
+  "name": "Clark 空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 15.18,
+  "lon": 120.56,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 80,
+   "runways": [
+    {
+     "length_m": 3200.0,
+     "heading_deg": 20.0
+    }
+   ],
+   "repair_level": 2,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 克拉克轮换/演习前沿存在（强敌口径）",
+  "notes": "克拉克：MQ-9 前沿存在、Cope Thunder 的 F-22A、Balikatan 的 C-130J；KC-135/C-17 支援分遣。均为轮换/演习性质。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_yokosuka",
+  "name": "Yokosuka 基地",
+  "category": "naval_base",
+  "nation": "US",
+  "lat": 35.29,
+  "lon": 139.67,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 14,
+   "drydocks": 3,
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 横须贺母港水面舰艇（强敌口径）",
+  "notes": "横须贺母港：航母打击群、提康德罗加级、阿利·伯克 Flight I/II 与 Flight IIA 分遣；CVW-5 舰载机联队实际驻岩国，不放在本基地。朱姆沃尔特级当前不驻横须贺。",
+  "service": "USN"
+ },
+ {
+  "id": "base_sasebo",
+  "name": "Sasebo 基地",
+  "category": "naval_base",
+  "nation": "US",
+  "lat": 33.16,
+  "lon": 129.72,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 12,
+   "drydocks": 2,
+   "repair_level": 3,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 800000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 佐世保两栖/扫雷/水面舰艇（强敌口径）",
+  "notes": "佐世保母港：美国级两栖攻击舰、圣安东尼奥级船坞运输舰、惠德贝岛级船坞登陆舰、阿利·伯克 Flight IIA 分遣、复仇者级扫雷舰与 MH-53E/MH-60S 直升机分队；黄蜂级当前不驻佐世保。",
+  "service": "USN"
+ },
+ {
+  "id": "base_guam_naval",
+  "name": "Apra Harbor 基地",
+  "category": "naval_base",
+  "nation": "US",
+  "lat": 13.44,
+  "lon": 144.65,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 12,
+   "drydocks": 2,
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 关岛阿普拉港第15潜艇中队/潜艇支援舰（强敌口径）",
+  "notes": "阿普拉港：第15潜艇中队的洛杉矶级/弗吉尼亚级攻击核潜艇与埃默里·S·兰德级潜艇支援舰；航母、两栖舰、SSBN/SSGN 当前不驻。",
+  "service": "USN"
+ },
+ {
+  "id": "base_subic",
+  "name": "Subic Bay 基地",
+  "category": "naval_base",
+  "nation": "US",
+  "lat": 14.79,
+  "lon": 120.28,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 6,
+   "drydocks": 1,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 800000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：菲律宾苏比克湾",
+  "notes": "",
+  "service": "USN"
+ },
+ {
+  "id": "base_yokota",
+  "name": "Yokota 空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "service": "USAF",
+  "lat": 35.75,
+  "lon": 139.35,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 72,
+   "runways": [
+    {
+     "length_m": 3350,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 4000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 横田第5航空队/374空运联队、459空运中队、21特战中队、4侦察中队（强敌口径）",
+  "notes": "横田常驻：36th AS 的 C-130J、21st SOS 的 CV-22B、459th AS 的 C-12J、4th RS 的 RQ-4；UH-1N 已于 2025 年退役。KC-46A/MC-130J/T-6A 当前不列为横田常驻。"
+ },
+ {
+  "id": "base_osan",
+  "name": "Osan 空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "service": "USAF",
+  "lat": 37.09,
+  "lon": 127.03,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 72,
+   "runways": [
+    {
+     "length_m": 2740,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3500000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 奥斯安第51战斗机联队 F-16、第5侦察中队 U-2、F-15E 轮换、IFPC（强敌口径）",
+  "notes": "奥斯安：F-16C/D 常驻、U-2 侦察分遣、F-15E 轮换与 IFPC；T-38C/T-7A 暂不列为常驻；F-15EX 已调整到嘉手纳；RC-135 已调整到嘉手纳。"
+ },
+ {
+  "id": "base_kunsan",
+  "name": "Kunsan 空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "service": "USAF",
+  "lat": 35.9,
+  "lon": 126.62,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 48,
+   "runways": [
+    {
+     "length_m": 2740,
+     "heading_deg": 0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1200000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：基地位置/容量为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_white_beach",
+  "name": "White Beach 基地",
+  "category": "naval_base",
+  "nation": "US",
+  "service": "USN",
+  "lat": 26.3,
+  "lon": 127.9,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 4,
+   "drydocks": 0,
+   "repair_level": 1,
+   "fuel_kg": 500000.0,
+   "ammo_kg": 200000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：基地位置/容量为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_futenma",
+  "name": "Futenma 陆战队航空站",
+  "category": "airbase",
+  "nation": "US",
+  "service": "USMC",
+  "lat": 26.27,
+  "lon": 127.72,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 80,
+   "runways": [
+    {
+     "length_m": 2740,
+     "heading_deg": 60
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 2500000.0,
+   "ammo_kg": 800000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 普天间第1陆战队航空联队/MAG-36（强敌口径）",
+  "notes": "普天间：MV-22B、CH-53E、AH-1Z/UH-1Y 与 VMU-3 MQ-9A；F-35C、AV-8B、CH-53K 当前不驻普天间。"
+ },
+ {
+  "id": "base_camp_butler",
+  "name": "Camp Butler",
+  "category": "ground_base",
+  "nation": "US",
+  "service": "USMC",
+  "lat": 26.3,
+  "lon": 127.78,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 5000,
+   "repair_level": 2,
+   "fuel_kg": 1500000.0,
+   "ammo_kg": 500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：基地位置/容量为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_camp_blaz",
+  "name": "Camp Blaz",
+  "category": "ground_base",
+  "nation": "US",
+  "service": "USMC",
+  "lat": 13.5,
+  "lon": 144.8,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 3000,
+   "repair_level": 2,
+   "fuel_kg": 800000.0,
+   "ammo_kg": 300000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料：基地位置/容量为量级估计",
+  "notes": ""
+ },
+ {
+  "id": "base_camp_humphreys",
+  "name": "Camp Humphreys",
+  "category": "ground_base",
+  "nation": "US",
+  "service": "USA",
+  "lat": 36.96,
+  "lon": 127.03,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 700000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 汉弗莱斯营/第8集团军/第2步兵师/第2航空旅/轮换ABCT（强敌口径）",
+  "notes": "汉弗莱斯营：2ID/2CAB/轮换ABCT/210th FA Bde；AH-64E/UH-60M/CH-47F、M1A2 SEPv3/M2A4/M109A7/M270A2/HIMARS/Stryker 等；旧型 M1A1/M2A2/M109A6/M1128 置 0。"
+ },
+ {
+  "id": "base_camp_zama",
+  "name": "Camp Zama",
+  "category": "ground_base",
+  "nation": "US",
+  "service": "USA",
+  "lat": 35.51,
+  "lon": 139.39,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 4000,
+   "repair_level": 2,
+   "fuel_kg": 1000000.0,
+   "ammo_kg": 400000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 座间营/美国陆军日本司令部/陆军航空营（强敌口径）",
+  "notes": "座间营：USARJ/I Corps (Forward)、78th Aviation Battalion 的 UH-60M/UH-72A、运营支援 C-12J 与短程防空；装甲/炮兵/中程无人机不驻座间。"
+ },
+ {
+  "id": "base_usfk_hq",
+  "name": "USFK 指挥所",
+  "category": "command_post",
+  "nation": "US",
+  "service": "USA",
+  "lat": 36.96,
+  "lon": 127.03,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "staff": 500
+  },
+  "confidence": "estimate",
+  "source": "公开资料：基地位置/容量为量级估计",
+  "notes": ""
+ }
+]

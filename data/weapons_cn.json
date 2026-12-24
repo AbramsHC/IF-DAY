@@ -1,0 +1,347 @@
+[
+  {
+    "id": "ak_130",
+    "name": "AK-130 130mm舰炮",
+    "kind": "gun",
+    "guidance": [
+      "radar"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 30000.0,
+    "speed_mps": 850.0,
+    "warhead_kg": 33.0,
+    "warhead": "he",
+    "pk": 0.25,
+    "rate_rpm": 35.0,
+    "confidence": "estimate",
+    "source": "公开资料估计",
+    "notes": "现代级双联装主炮"
+  },
+  {
+    "id": "p_270",
+    "name": "P-270 Moskit",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 10000.0,
+    "range_max_m": 200000.0,
+    "speed_mps": 900.0,
+    "warhead_kg": 320.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.78,
+    "confidence": "estimate",
+    "source": "公开资料估计：现代级装备的超音速反舰导弹",
+    "notes": "末段掠海，超音速"
+  },
+  {
+    "id": "shtil_1",
+    "name": "Shtil-1 (9M317)",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 3000.0,
+    "range_max_m": 50000.0,
+    "speed_mps": 1000.0,
+    "warhead_kg": 70.0,
+    "warhead": "blast_frag",
+    "pk": 0.72,
+    "confidence": "estimate",
+    "source": "公开资料估计：施基利/无风系列中程防空",
+    "notes": "",
+    "target_alt_max_m": 15000.0
+  },
+  {
+    "id": "s_300fm",
+    "name": "S-300FM (48N6)",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 10000.0,
+    "range_max_m": 150000.0,
+    "speed_mps": 1400.0,
+    "warhead_kg": 145.0,
+    "warhead": "blast_frag",
+    "pk": 0.75,
+    "confidence": "estimate",
+    "source": "公开资料估计：051C 装备的远程防空弹",
+    "notes": "S-300F 海军型",
+    "target_alt_max_m": 27000.0
+  },
+  {
+    "id": "hhq_7",
+    "name": "HHQ-7",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 500.0,
+    "range_max_m": 15000.0,
+    "speed_mps": 600.0,
+    "warhead_kg": 14.0,
+    "warhead": "blast_frag",
+    "pk": 0.6,
+    "confidence": "estimate",
+    "source": "公开资料估计：红旗-7 舰载近程防空",
+    "notes": "",
+    "target_alt_max_m": 6000.0
+  },
+  {
+    "id": "hy_2",
+    "name": "HY-2 海鹰-2",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 10000.0,
+    "range_max_m": 100000.0,
+    "speed_mps": 250.0,
+    "warhead_kg": 450.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.6,
+    "confidence": "estimate",
+    "source": "公开资料估计：早期岸舰/舰舰导弹",
+    "notes": "亚音速，老式"
+  },
+  {
+    "id": "sy_1",
+    "name": "SY-1 上游-1",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 40000.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 450.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.55,
+    "confidence": "estimate",
+    "source": "公开资料估计：早期反舰导弹",
+    "notes": "64 式/上游系列"
+  },
+  {
+    "id": "yj_8",
+    "name": "YJ-8 鹰击-8",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 10000.0,
+    "range_max_m": 80000.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 165.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.65,
+    "confidence": "estimate",
+    "source": "公开资料估计：鹰击-8 早期型",
+    "notes": ""
+  },
+  {
+    "id": "yj_62",
+    "name": "YJ-62 鹰击-62",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 20000.0,
+    "range_max_m": 280000.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 300.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.72,
+    "confidence": "estimate",
+    "source": "公开资料估计：岸基/舰载远程反舰导弹",
+    "notes": "亚音速，地形匹配巡航"
+  },
+  {
+    "id": "yj_9",
+    "name": "YJ-9 鹰击-9",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 2000.0,
+    "range_max_m": 15000.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 50.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.6,
+    "confidence": "estimate",
+    "source": "公开资料估计：直-9D 挂载的轻型空射反舰导弹",
+    "notes": ""
+  },
+  {
+    "id": "yu_6",
+    "name": "Yu-6 鱼雷",
+    "kind": "torpedo",
+    "guidance": [
+      "sonar_homing"
+    ],
+    "range_min_m": 500.0,
+    "range_max_m": 30000.0,
+    "speed_mps": 25.7,
+    "warhead_kg": 300.0,
+    "warhead": "torpedo",
+    "pk": 0.65,
+    "confidence": "estimate",
+    "source": "公开资料估计：常规/核潜艇用鱼雷",
+    "notes": ""
+  },
+  {
+    "id": "yu_7",
+    "name": "Yu-7 轻型鱼雷",
+    "kind": "torpedo",
+    "guidance": [
+      "sonar_homing"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 15000.0,
+    "speed_mps": 20.6,
+    "warhead_kg": 45.0,
+    "warhead": "torpedo",
+    "pk": 0.6,
+    "confidence": "estimate",
+    "source": "公开资料估计：直升机/舰载轻型反潜鱼雷",
+    "notes": ""
+  },
+  {
+    "id": "jl_1",
+    "name": "JL-1 巨浪-1",
+    "kind": "slbm",
+    "guidance": [
+      "ins",
+      "beidou"
+    ],
+    "range_min_m": 100000.0,
+    "range_max_m": 1700000.0,
+    "speed_mps": 6000.0,
+    "warhead_kg": 600.0,
+    "warhead": "nuclear",
+    "pk": 0.99,
+    "confidence": "estimate",
+    "source": "公开资料估计：092 艇装备的潜射弹道导弹",
+    "notes": "早期型"
+  },
+  {
+    "id": "jl_2",
+    "name": "JL-2 巨浪-2",
+    "kind": "slbm",
+    "guidance": [
+      "ins",
+      "beidou",
+      "terminal_maneuver"
+    ],
+    "range_min_m": 200000.0,
+    "range_max_m": 7200000.0,
+    "speed_mps": 7000.0,
+    "warhead_kg": 700.0,
+    "warhead": "nuclear",
+    "pk": 0.99,
+    "confidence": "estimate",
+    "source": "公开资料估计：094 艇装备的潜射弹道导弹",
+    "notes": "单弹头（或分导）"
+  },
+  {
+    "id": "jl_3",
+    "name": "JL-3 巨浪-3",
+    "kind": "slbm",
+    "guidance": [
+      "ins",
+      "beidou",
+      "terminal_maneuver"
+    ],
+    "range_min_m": 300000.0,
+    "range_max_m": 10000000.0,
+    "speed_mps": 7000.0,
+    "warhead_kg": 700.0,
+    "warhead": "nuclear",
+    "pk": 0.99,
+    "confidence": "placeholder",
+    "source": "公开资料估计：新一代潜射弹道导弹",
+    "notes": "参数为占位"
+  },
+  {
+    "id": "club_s",
+    "name": "Club-S (3M-54E)",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 20000.0,
+    "range_max_m": 220000.0,
+    "speed_mps": 1000.0,
+    "cruise_speed_mps": 270.0,
+    "warhead_kg": 200.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.72,
+    "confidence": "estimate",
+    "source": "公开资料估计：基洛级 636M 的潜射反舰导弹",
+    "notes": "亚音速巡航+超音速末端"
+  },
+  {
+    "id": "pl_15",
+    "name": "PL-15",
+    "kind": "aam",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 200000.0,
+    "speed_mps": 1200.0,
+    "warhead_kg": 20.0,
+    "warhead": "blast_frag",
+    "pk": 0.8,
+    "confidence": "estimate",
+    "source": "公开资料估计：远程空空导弹，射程 200 km 量级",
+    "notes": "主动雷达末制导"
+  },
+  {
+    "id": "pl_10",
+    "name": "PL-10",
+    "kind": "aam",
+    "guidance": [
+      "ir_terminal"
+    ],
+    "range_min_m": 500.0,
+    "range_max_m": 20000.0,
+    "speed_mps": 800.0,
+    "warhead_kg": 12.0,
+    "warhead": "blast_frag",
+    "pk": 0.8,
+    "confidence": "estimate",
+    "source": "公开资料估计：近距格斗弹，红外成像导引",
+    "notes": "离轴发射能力"
+  },
+  {
+    "id": "hk_9",
+    "name": "HK-9 空地导弹",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "beidou"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 100000.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 200.0,
+    "warhead": "he",
+    "pk": 0.65,
+    "confidence": "estimate",
+    "source": "公开资料估计：轰炸机/歼击机用空地导弹",
+    "notes": ""
+  }
+]

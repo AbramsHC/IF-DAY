@@ -1,0 +1,80 @@
+# IF DAY
+
+**如果有一天。**
+
+现代联合作战 2D 兵棋推演，Python + PySide6。
+
+- GitHub：<https://github.com/AbramsHC/IF-DAY>
+- 制作：M1A1 SA
+- AI 协助：M1A1 AIM
+- Bilibili：澳布兰
+- 下载：<https://github.com/AbramsHC/IF-DAY/releases>
+
+![手机界面](docs/images/phone.png)
+
+## 自动更新
+
+- 程序启动约 4 秒后查询 GitHub 最新 Release；发现新版本后提示安装。
+- Windows 会下载 `IFDAY.exe`、核对 SHA-256，退出后自动替换并重启。
+- Android 会下载 APK、核对 SHA-256，然后调起系统安装器；首次需允许安装未知应用。
+- 也可在“帮助 → 检查更新...”手动检查。版本清单为仓库 Release 中的 `update.json`。
+- 如网络无法直接访问 GitHub，需要开启系统代理/VPN 后再检查更新。
+
+## 运行（源码）
+
+```powershell
+cd G:\wtx-work\cmo-sim
+python -m pip install -r requirements.txt
+python app\main.py
+```
+
+## 打包发布
+
+```powershell
+python -m pip install -r requirements-build.txt
+python tools\build_release.py
+```
+
+输出：
+
+- `dist\IFDAY-<version>\IFDAY.exe`
+- `dist\IFDAY-<version>-win64.zip`
+- `dist\latest.json`
+
+## 版本
+
+- 版本号：根目录 `VERSION` 与 `app/version.py`。
+- 更新日志：`CHANGELOG.md`。
+- 发版与更新流程：`docs\发布与更新.md`。
+- 打包版的存档与缓存写入 `%LOCALAPPDATA%\IFDAY`，替换 exe 不会丢档。
+- 旧 `%LOCALAPPDATA%\CMO-Lite` 数据会在首次启动时复制到新目录。
+- 游戏启动默认载入完整编制；顶部 **模式** 菜单可切换完整编制、初始部署、自定义模式与快速战斗。
+- 玩家阵营默认 `CN`，可在 `模式 → 玩家阵营` 切换为 `US`；攻击以玩家阵营单位/基地为攻击方。
+- 编队成员跟随组长移动；编队对话框按当前地图视角中心的距离由近到远排列单位。
+- 自动攻击按“攻击方 + 目标”限制：空中最多 2 次、水面/地面最多 4 次；手动攻击不受限制。
+- 空中载具弹药耗尽后会自动脱离并返航母基地；编队组员先脱离编队再返航。
+
+## 双人联机
+
+1. 在服务器电脑运行：
+
+   ```powershell
+   python server\ifday_server.py --host 0.0.0.0 --port 8765
+   ```
+
+   也可以双击 `server\start_server.bat`；首次需允许 Windows 防火墙。
+
+2. 双方在游戏里打开 `模式 → 账号设置...`，注册/登录账号，搜索并添加好友。
+3. `模式 → 房间...` 创建房间，再到好友页邀请；对方接受后自动 10× 开局。
+4. 房主为红方 CN，客机为蓝方 US；房间上限 2 人。
+
+详细说明见 [docs\联机对战.md](docs\联机对战.md)。
+
+## 测试
+
+```powershell
+python -m compileall -q app sim
+python tools\validate.py
+```
+
+更完整的功能说明见 `docs\`。

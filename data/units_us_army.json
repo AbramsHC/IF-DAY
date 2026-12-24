@@ -1,0 +1,1401 @@
+[
+ {
+  "id": "m1a2_sepv3",
+  "name": "M1A2 SEPv3",
+  "roster_path": "US/US Army（美国陆军）/主战装备/主战坦克/M1A2 SEPv3（约 780 辆）",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 9.8,
+   "width": 3.7,
+   "height": 2.4
+  },
+  "mass_kg": 73000.0,
+  "performance": {
+   "max_speed_kmh": 67.0,
+   "range_km": 400.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m256_120mm",
+    "count": 1
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m1a2_sepv2",
+  "name": "M1A2 SEPv2",
+  "roster_path": "US/US Army（美国陆军）/主战装备/主战坦克/M1A2 SEPv2（约 1 320 辆）",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 9.8,
+   "width": 3.7,
+   "height": 2.4
+  },
+  "mass_kg": 71000.0,
+  "performance": {
+   "max_speed_kmh": 67.0,
+   "range_km": 426.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m256_120mm",
+    "count": 1
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m1a1_sa",
+  "name": "M1A1 SA",
+  "roster_path": "US/US Army（美国陆军）/主战装备/主战坦克/M1A1 SA（约 540 辆）",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 9.8,
+   "width": 3.7,
+   "height": 2.4
+  },
+  "mass_kg": 63000.0,
+  "performance": {
+   "max_speed_kmh": 67.0,
+   "range_km": 465.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m256_120mm",
+    "count": 1
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m1a1_a2_reserve",
+  "name": "M1A1/A2（封存）",
+  "roster_path": "US/US Army（美国陆军）/主战装备/主战坦克/M1A1/A2 封存（1 500 辆以上）",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 9.8,
+   "width": 3.7,
+   "height": 2.4
+  },
+  "mass_kg": 60000.0,
+  "performance": {
+   "max_speed_kmh": 67.0,
+   "range_km": 400.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m256_120mm",
+    "count": 1
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "封存装备，状态/可用性未知",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m2a4",
+  "name": "M2A4",
+  "roster_path": "US/US Army（美国陆军）/主战装备/步兵战车/M2A4（新造，交付中）",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.2,
+   "width": 3.6,
+   "height": 3.0
+  },
+  "mass_kg": 32000.0,
+  "performance": {
+   "max_speed_kmh": 61.0,
+   "range_km": 400.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m242_25mm",
+    "count": 1
+   },
+   {
+    "weapon": "tow_2b",
+    "count": 2
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m2a3",
+  "name": "M2A3",
+  "roster_path": "US/US Army（美国陆军）/主战装备/步兵战车/M2A3",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.2,
+   "width": 3.6,
+   "height": 3.0
+  },
+  "mass_kg": 32000.0,
+  "performance": {
+   "max_speed_kmh": 66.0,
+   "range_km": 400.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m242_25mm",
+    "count": 1
+   },
+   {
+    "weapon": "tow_2b",
+    "count": 2
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m2a2_ods",
+  "name": "M2A2 ODS",
+  "roster_path": "US/US Army（美国陆军）/主战装备/步兵战车/M2A2 ODS",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.2,
+   "width": 3.6,
+   "height": 3.0
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 66.0,
+   "range_km": 400.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m242_25mm",
+    "count": 1
+   },
+   {
+    "weapon": "tow_2b",
+    "count": 2
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m3a2_a3",
+  "name": "M3A2/A3",
+  "roster_path": "US/US Army（美国陆军）/主战装备/装甲侦察车/M3A2/A3 约 1 745 辆",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 7.2,
+   "width": 3.6,
+   "height": 3.0
+  },
+  "mass_kg": 31000.0,
+  "performance": {
+   "max_speed_kmh": 66.0,
+   "range_km": 480.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m242_25mm",
+    "count": 1
+   },
+   {
+    "weapon": "tow_2b",
+    "count": 2
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m113a3",
+  "name": "M113A3/A4",
+  "roster_path": "US/US Army（美国陆军）/主战装备/装甲输送车/M113A3/A4",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 5.3,
+   "width": 2.7,
+   "height": 2.5
+  },
+  "mass_kg": 12300.0,
+  "performance": {
+   "max_speed_kmh": 67.0,
+   "range_km": 480.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "ampv",
+  "name": "AMPV",
+  "roster_path": "US/US Army（美国陆军）/主战装备/装甲输送车/AMPV（M113 替代型，交付中）",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.0,
+   "width": 3.0,
+   "height": 2.8
+  },
+  "mass_kg": 30000.0,
+  "performance": {
+   "max_speed_kmh": 61.0,
+   "range_km": 400.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "M113 替代型，交付中",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "stryker_m1126",
+  "name": "斯特赖克 M1126",
+  "roster_path": "US/US Army（美国陆军）/主战装备/轮式装甲车/斯特赖克 M1126 装甲运兵车",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.95,
+   "width": 2.72,
+   "height": 2.64
+  },
+  "mass_kg": 17200.0,
+  "performance": {
+   "max_speed_kmh": 96.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m1127",
+  "name": "M1127 侦察车",
+  "roster_path": "US/US Army（美国陆军）/主战装备/轮式装甲车/M1127 侦察车",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.95,
+   "width": 2.72,
+   "height": 2.64
+  },
+  "mass_kg": 16800.0,
+  "performance": {
+   "max_speed_kmh": 96.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m1128",
+  "name": "M1128 MGS",
+  "roster_path": "US/US Army（美国陆军）/主战装备/轮式装甲车/M1128 机动火炮系统（退役中）",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.95,
+   "width": 2.72,
+   "height": 2.64
+  },
+  "mass_kg": 18700.0,
+  "performance": {
+   "max_speed_kmh": 96.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m68_105mm",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "退役中",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m1134",
+  "name": "M1134 反坦克导弹车",
+  "roster_path": "US/US Army（美国陆军）/主战装备/轮式装甲车/M1134 反坦克导弹车（1 133 辆级）",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.95,
+   "width": 2.72,
+   "height": 2.64
+  },
+  "mass_kg": 17000.0,
+  "performance": {
+   "max_speed_kmh": 96.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "tow_2b",
+    "count": 2
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m1135",
+  "name": "M1135 核生化侦察车",
+  "roster_path": "US/US Army（美国陆军）/主战装备/轮式装甲车/M1135 核生化侦察车（234 辆）",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.95,
+   "width": 2.72,
+   "height": 2.64
+  },
+  "mass_kg": 19000.0,
+  "performance": {
+   "max_speed_kmh": 96.0,
+   "range_km": 500.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m109a7",
+  "name": "M109A7 155mm",
+  "roster_path": "US/US Army（美国陆军）/主战装备/自行火炮/M109A7（155mm，交付中）",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 9.7,
+   "width": 3.9,
+   "height": 3.5
+  },
+  "mass_kg": 39700.0,
+  "performance": {
+   "max_speed_kmh": 61.0,
+   "range_km": 300.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m109_155mm",
+    "count": 1
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m109a6",
+  "name": "M109A6 Paladin",
+  "roster_path": "US/US Army（美国陆军）/主战装备/自行火炮/M109A6 Paladin",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 9.7,
+   "width": 3.9,
+   "height": 3.5
+  },
+  "mass_kg": 31600.0,
+  "performance": {
+   "max_speed_kmh": 56.0,
+   "range_km": 300.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m109_155mm",
+    "count": 1
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m777",
+  "name": "M777 155mm",
+  "roster_path": "US/US Army（美国陆军）/主战装备/牵引火炮/M777（155mm）",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 9.4,
+   "width": 2.8,
+   "height": 2.2
+  },
+  "mass_kg": 4200.0,
+  "performance": {
+   "max_speed_kmh": 25.0,
+   "range_km": 300.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m777_155mm",
+    "count": 1
+   }
+  ],
+  "crew": 8,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m119",
+  "name": "M119 105mm",
+  "roster_path": "US/US Army（美国陆军）/主战装备/牵引火炮/M119（105mm）",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.0,
+   "width": 1.8,
+   "height": 2.4
+  },
+  "mass_kg": 2300.0,
+  "performance": {
+   "max_speed_kmh": 30.0,
+   "range_km": 300.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m119_105mm",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m142_himars",
+  "name": "M142 HIMARS",
+  "roster_path": "US/US Army（美国陆军）/主战装备/火箭炮/M142 HIMARS",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.9,
+   "width": 2.8,
+   "height": 3.2
+  },
+  "mass_kg": 16000.0,
+  "performance": {
+   "max_speed_kmh": 85.0,
+   "range_km": 480.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "gmlrs",
+    "count": 6
+   },
+   {
+    "weapon": "atacms",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m270a2",
+  "name": "M270A2",
+  "roster_path": "US/US Army（美国陆军）/主战装备/火箭炮/M270A2",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 6.9,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 25000.0,
+  "performance": {
+   "max_speed_kmh": 64.0,
+   "range_km": 480.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "gmlrs",
+    "count": 12
+   },
+   {
+    "weapon": "atacms",
+    "count": 4
+   },
+   {
+    "weapon": "prsm",
+    "count": 2
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "m120_m121",
+  "name": "M120/M121 120mm 迫击炮",
+  "roster_path": "US/US Army（美国陆军）/主战装备/迫击炮/M120 / M121（120mm）",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 1.8,
+   "width": 1.3,
+   "height": 1.0
+  },
+  "mass_kg": 145.0,
+  "performance": {
+   "max_speed_kmh": 20.0,
+   "range_km": 5.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "m120_120mm",
+    "count": 1
+   }
+  ],
+  "crew": 5,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "patriot_pac3",
+  "name": "爱国者 PAC-3 MSE",
+  "roster_path": "US/US Army（美国陆军）/主战装备/防空装备/爱国者 PAC-3 MSE",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 12.0,
+   "width": 3.0,
+   "height": 3.0
+  },
+  "mass_kg": 20000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 300.0,
+   "deploy_time_s": 300.0
+  },
+  "sensors": [
+   {
+    "sensor": "an_mpq_65",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "patriot_pac3_mse",
+    "count": 12
+   }
+  ],
+  "crew": 30,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "thaad",
+  "name": "萨德 THAAD",
+  "roster_path": "US/US Army（美国陆军）/主战装备/防空装备/萨德 THAAD",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 9.0,
+   "width": 3.0,
+   "height": 4.0
+  },
+  "mass_kg": 25000.0,
+  "performance": {
+   "max_speed_kmh": 60.0,
+   "range_km": 300.0,
+   "deploy_time_s": 300.0
+  },
+  "sensors": [
+   {
+    "sensor": "an_tpy_2",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "thaad_interceptor",
+    "count": 8
+   }
+  ],
+  "crew": 40,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "ifpc",
+  "name": "IFPC 间接火力防护",
+  "roster_path": "US/US Army（美国陆军）/主战装备/防空装备/间接火力防护能力 IFPC",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 6.0,
+   "width": 2.5,
+   "height": 2.5
+  },
+  "mass_kg": 10000.0,
+  "performance": {
+   "max_speed_kmh": 70.0,
+   "range_km": 300.0,
+   "deploy_time_s": 60.0
+  },
+  "sensors": [
+   {
+    "sensor": "an_mpq_64",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "aim_9x",
+    "count": 8
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "stinger_manpads",
+  "name": "毒刺 Stinger",
+  "roster_path": "US/US Army（美国陆军）/主战装备/防空装备/毒刺 Stinger",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 1.5,
+   "width": 0.2,
+   "height": 0.2
+  },
+  "mass_kg": 20.0,
+  "performance": {
+   "max_speed_kmh": 5.0,
+   "range_km": 5.0,
+   "deploy_time_s": 10.0
+  },
+  "sensors": [
+   {
+    "sensor": "ir_stinger",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "stinger",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "avenger",
+  "name": "复仇者 Avenger",
+  "roster_path": "US/US Army（美国陆军）/主战装备/防空装备/复仇者 Avenger（退役中）",
+  "category": "sam",
+  "dimensions_m": {
+   "length": 5.0,
+   "width": 2.4,
+   "height": 2.5
+  },
+  "mass_kg": 4500.0,
+  "performance": {
+   "max_speed_kmh": 100.0,
+   "range_km": 440.0
+  },
+  "sensors": [
+   {
+    "sensor": "ir_stinger",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "stinger",
+    "count": 8
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "退役中",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "javelin_atgm",
+  "name": "标枪 Javelin 反坦克组",
+  "roster_path": "US/US Army（美国陆军）/主战装备/反坦克导弹/标枪 Javelin",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 1.2,
+   "width": 0.3,
+   "height": 0.3
+  },
+  "mass_kg": 22.0,
+  "performance": {
+   "max_speed_kmh": 5.0,
+   "range_km": 5.0
+  },
+  "sensors": [
+   {
+    "sensor": "ir_javelin",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "javelin",
+    "count": 1
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "tow",
+  "name": "陶 TOW 反坦克组",
+  "roster_path": "US/US Army（美国陆军）/主战装备/反坦克导弹/陶 TOW",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 1.5,
+   "width": 0.5,
+   "height": 0.8
+  },
+  "mass_kg": 110.0,
+  "performance": {
+   "max_speed_kmh": 5.0,
+   "range_km": 5.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "tow_2b",
+    "count": 1
+   }
+  ],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "hellfire_team",
+  "name": "地狱火发射组",
+  "roster_path": "US/US Army（美国陆军）/主战装备/反坦克导弹/地狱火 Hellfire",
+  "category": "ground_vehicle",
+  "dimensions_m": {
+   "length": 2.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  "mass_kg": 300.0,
+  "performance": {
+   "max_speed_kmh": 10.0,
+   "range_km": 50.0
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "agm_114_hellfire",
+    "count": 4
+   }
+  ],
+  "crew": 2,
+  "confidence": "placeholder",
+  "source": "公开资料量级估计：尺寸/重量/速度取公开数据量级",
+  "notes": "地面发射形式多样，这里按发射组占位",
+  "datalink": null,
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "ah64e",
+  "name": "AH-64E 阿帕奇",
+  "roster_path": "US/US Army（美国陆军）/主战装备/陆军航空/AH-64E 阿帕奇",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 17.7,
+   "wingspan": 14.6
+  },
+  "mass_kg": {
+   "empty": 5165.0,
+   "max_takeoff": 10433.0
+  },
+  "performance": {
+   "max_speed_mps": 83.0,
+   "ceiling_m": 6100.0,
+   "combat_radius_m": 480000.0,
+   "ferry_range_m": 1900000.0
+  },
+  "signatures": {
+   "rcs_m2": 5.0
+  },
+  "sensors": [
+   {
+    "sensor": "an_apg_78",
+    "count": 1
+   },
+   {
+    "sensor": "an_aaq_30",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "agm_114_hellfire",
+    "count": 16
+   },
+   {
+    "weapon": "m230_30mm",
+    "count": 1
+   },
+   {
+    "weapon": "stinger",
+    "count": 2
+   }
+  ],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/升限/航程取公开数据量级",
+  "notes": "",
+  "datalink": "us_link16",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "uh60m",
+  "name": "UH-60M 黑鹰",
+  "roster_path": "US/US Army（美国陆军）/主战装备/陆军航空/UH-60M 黑鹰",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 15.3,
+   "wingspan": 16.4
+  },
+  "mass_kg": {
+   "empty": 4819.0,
+   "max_takeoff": 9980.0
+  },
+  "performance": {
+   "max_speed_mps": 80.0,
+   "ceiling_m": 5790.0,
+   "combat_radius_m": 590000.0,
+   "ferry_range_m": 2200000.0
+  },
+  "signatures": {
+   "rcs_m2": 5.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/升限/航程取公开数据量级",
+  "notes": "",
+  "datalink": "us_link16",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "ch47f",
+  "name": "CH-47F 支奴干",
+  "roster_path": "US/US Army（美国陆军）/主战装备/陆军航空/CH-47F 支奴干",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 15.3,
+   "wingspan": 18.3
+  },
+  "mass_kg": {
+   "empty": 11148.0,
+   "max_takeoff": 22680.0
+  },
+  "performance": {
+   "max_speed_mps": 87.0,
+   "ceiling_m": 6096.0,
+   "combat_radius_m": 370000.0,
+   "ferry_range_m": 2250000.0
+  },
+  "signatures": {
+   "rcs_m2": 8.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 3,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/升限/航程取公开数据量级",
+  "notes": "",
+  "datalink": "us_link16",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "uh72a",
+  "name": "UH-72A 拉科塔",
+  "roster_path": "US/US Army（美国陆军）/主战装备/陆军航空/UH-72A 拉科塔",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 13.0,
+   "wingspan": 11.0
+  },
+  "mass_kg": {
+   "empty": 1793.0,
+   "max_takeoff": 3585.0
+  },
+  "performance": {
+   "max_speed_mps": 74.0,
+   "ceiling_m": 5500.0,
+   "combat_radius_m": 300000.0,
+   "ferry_range_m": 685000.0
+  },
+  "signatures": {
+   "rcs_m2": 3.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 2,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/升限/航程取公开数据量级",
+  "notes": "",
+  "datalink": "us_link16",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "mh60_sof",
+  "name": "MH-60 特种作战",
+  "roster_path": "US/US Army（美国陆军）/主战装备/陆军航空/MH-60（特种作战）",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 15.3,
+   "wingspan": 16.4
+  },
+  "mass_kg": {
+   "empty": 6300.0,
+   "max_takeoff": 10000.0
+  },
+  "performance": {
+   "max_speed_mps": 73.0,
+   "ceiling_m": 3700.0,
+   "combat_radius_m": 450000.0,
+   "ferry_range_m": 2200000.0
+  },
+  "signatures": {
+   "rcs_m2": 5.0
+  },
+  "sensors": [
+   {
+    "sensor": "an_aaq_30",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "agm_114_hellfire",
+    "count": 2
+   }
+  ],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/升限/航程取公开数据量级",
+  "notes": "",
+  "datalink": "us_link16",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "mq1c",
+  "name": "MQ-1C 灰鹰",
+  "roster_path": "US/US Army（美国陆军）/主战装备/无人机/MQ-1C 灰鹰",
+  "category": "uav",
+  "dimensions_m": {
+   "length": 8.0,
+   "wingspan": 17.0
+  },
+  "mass_kg": {
+   "empty": 1260.0,
+   "max_takeoff": 1633.0
+  },
+  "performance": {
+   "max_speed_mps": 42.0,
+   "ceiling_m": 8800.0,
+   "combat_radius_m": 400000.0,
+   "ferry_range_m": 4000000.0
+  },
+  "signatures": {
+   "rcs_m2": 1.0
+  },
+  "sensors": [
+   {
+    "sensor": "an_apy_8",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "agm_114_hellfire",
+    "count": 4
+   }
+  ],
+  "crew": 0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/升限/航程取公开数据量级",
+  "notes": "",
+  "datalink": "us_link16",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "rq11",
+  "name": "RQ-11 渡鸦",
+  "roster_path": "US/US Army（美国陆军）/主战装备/无人机/RQ-11 渡鸦",
+  "category": "uav",
+  "dimensions_m": {
+   "length": 1.4,
+   "wingspan": 1.4
+  },
+  "mass_kg": {
+   "empty": 1.9,
+   "max_takeoff": 2.0
+  },
+  "performance": {
+   "max_speed_mps": 20.0,
+   "ceiling_m": 457.0,
+   "combat_radius_m": 10000.0,
+   "ferry_range_m": 15000.0
+  },
+  "signatures": {
+   "rcs_m2": 0.1
+  },
+  "sensors": [
+   {
+    "sensor": "eo_ir_uav",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "crew": 0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/升限/航程取公开数据量级",
+  "notes": "",
+  "datalink": "us_link16",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "rq20",
+  "name": "RQ-20 美洲狮",
+  "roster_path": "US/US Army（美国陆军）/主战装备/无人机/RQ-20 美洲狮",
+  "category": "uav",
+  "dimensions_m": {
+   "length": 1.4,
+   "wingspan": 2.8
+  },
+  "mass_kg": {
+   "empty": 6.5,
+   "max_takeoff": 7.0
+  },
+  "performance": {
+   "max_speed_mps": 23.0,
+   "ceiling_m": 1524.0,
+   "combat_radius_m": 20000.0,
+   "ferry_range_m": 20000.0
+  },
+  "signatures": {
+   "rcs_m2": 0.15
+  },
+  "sensors": [
+   {
+    "sensor": "eo_ir_uav",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "crew": 0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/升限/航程取公开数据量级",
+  "notes": "",
+  "datalink": "us_link16",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "switchblade",
+  "name": "Switchblade 巡飞弹",
+  "roster_path": "US/US Army（美国陆军）/主战装备/无人机/弹簧刀 Switchblade 巡飞弹",
+  "category": "uav",
+  "dimensions_m": {
+   "length": 0.6,
+   "wingspan": 0.7
+  },
+  "mass_kg": {
+   "empty": 2.2,
+   "max_takeoff": 2.5
+  },
+  "performance": {
+   "max_speed_mps": 30.0,
+   "ceiling_m": 300.0,
+   "combat_radius_m": 10000.0,
+   "ferry_range_m": 10000.0
+  },
+  "signatures": {
+   "rcs_m2": 0.05
+  },
+  "sensors": [
+   {
+    "sensor": "eo_ir_uav",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "switchblade_300",
+    "count": 1
+   }
+  ],
+  "crew": 0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/升限/航程取公开数据量级",
+  "notes": "",
+  "datalink": "us_link16",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ },
+ {
+  "id": "uh60m_zama",
+  "name": "UH-60M 黑鹰（座间）",
+  "roster_path": "US/US Army（美国陆军）/主战装备/陆军航空/UH-60M 黑鹰",
+  "category": "helicopter",
+  "dimensions_m": {
+   "length": 15.3,
+   "wingspan": 16.4
+  },
+  "mass_kg": {
+   "empty": 4819.0,
+   "max_takeoff": 9980.0
+  },
+  "performance": {
+   "max_speed_mps": 80.0,
+   "ceiling_m": 5790.0,
+   "combat_radius_m": 590000.0,
+   "ferry_range_m": 2200000.0
+  },
+  "signatures": {
+   "rcs_m2": 5.0
+  },
+  "sensors": [],
+  "weapons": [],
+  "crew": 4,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/重量/速度/升限/航程取公开数据量级",
+  "notes": "美国陆军日本航空营；数量按强敌口径估算。",
+  "datalink": "us_link16",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "US"
+ }
+]

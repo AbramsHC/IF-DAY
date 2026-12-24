@@ -1,0 +1,698 @@
+[
+ {
+  "id": "an_spy_6",
+  "name": "AN/SPY-6(V)1 AMDR",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "surface_search",
+   "fire_control"
+  ],
+  "band": "S",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 600000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 400,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": "公开报道：灵敏度约为 SPY-1D 的 2 倍以上；具体范围保密，取 600 km 量级"
+ },
+ {
+  "id": "an_spy_6_v3",
+  "name": "AN/SPY-6(V)3",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "surface_search",
+   "fire_control"
+  ],
+  "band": "S",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 450000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 300,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": "星座级用三面阵版本，量级估计"
+ },
+ {
+  "id": "an_spq_9b",
+  "name": "AN/SPQ-9B",
+  "kind": "radar",
+  "roles": [
+   "surface_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 100000.0,
+  "scan_period_s": 1.0,
+  "track_capacity": 100,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apg_77",
+  "name": "AN/APG-77 AESA",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 1.0,
+  "reference_range_m": 250000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 30,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apg_81",
+  "name": "AN/APG-81 AESA",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "surface_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 1.0,
+  "reference_range_m": 200000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 30,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apg_79",
+  "name": "AN/APG-79 AESA",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "surface_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 1.0,
+  "reference_range_m": 180000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 30,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apg_82",
+  "name": "AN/APG-82(V)1 AESA",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "surface_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 1.0,
+  "reference_range_m": 200000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 30,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apg_63_v3",
+  "name": "AN/APG-63(V)3 AESA",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 1.0,
+  "reference_range_m": 180000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 30,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apg_83",
+  "name": "AN/APG-83 SABR",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "surface_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 1.0,
+  "reference_range_m": 160000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 30,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apy_9",
+  "name": "AN/APY-9",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "surface_search"
+  ],
+  "band": "UHF",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 550000.0,
+  "scan_period_s": 10.0,
+  "track_capacity": 1000,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apy_2",
+  "name": "AN/APY-2",
+  "kind": "radar",
+  "roles": [
+   "air_search"
+  ],
+  "band": "S",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 400000.0,
+  "scan_period_s": 10.0,
+  "track_capacity": 500,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apy_10",
+  "name": "AN/APY-10",
+  "kind": "radar",
+  "roles": [
+   "surface_search",
+   "air_search"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 300000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 200,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_zpy_3",
+  "name": "AN/ZPY-3 MFAS",
+  "kind": "radar",
+  "roles": [
+   "surface_search",
+   "air_search"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 300000.0,
+  "scan_period_s": 3.0,
+  "track_capacity": 200,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_sps_49",
+  "name": "AN/SPS-49",
+  "kind": "radar",
+  "roles": [
+   "air_search"
+  ],
+  "band": "L",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 400000.0,
+  "scan_period_s": 10.0,
+  "track_capacity": 200,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_aps_153",
+  "name": "AN/APS-153",
+  "kind": "radar",
+  "roles": [
+   "surface_search",
+   "air_search"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 80000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 50,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_mpq_65",
+  "name": "AN/MPQ-65",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "fire_control"
+  ],
+  "band": "C",
+  "reference_rcs_m2": 1.0,
+  "reference_range_m": 160000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 20,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_mpq_64",
+  "name": "AN/MPQ-64 Sentinel",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 1.0,
+  "reference_range_m": 40000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 20,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_tpy_2",
+  "name": "AN/TPY-2",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 1.0,
+  "reference_range_m": 700000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 100,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_tpq_53",
+  "name": "AN/TPQ-53",
+  "kind": "radar",
+  "roles": [
+   "surface_search"
+  ],
+  "band": "S",
+  "reference_rcs_m2": 1.0,
+  "reference_range_m": 50000.0,
+  "scan_period_s": 5.0,
+  "track_capacity": 50,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apg_65",
+  "name": "AN/APG-65",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "surface_search",
+   "fire_control"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 3.0,
+  "reference_range_m": 80000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 20,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apg_78",
+  "name": "AN/APG-78 Longbow",
+  "kind": "radar",
+  "roles": [
+   "surface_search",
+   "fire_control"
+  ],
+  "band": "Ka",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 20000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 20,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apy_8",
+  "name": "AN/APY-8 SAR/GMTI",
+  "kind": "radar",
+  "roles": [
+   "surface_search"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 80000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 50,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apq_166",
+  "name": "AN/APQ-166",
+  "kind": "radar",
+  "roles": [
+   "surface_search",
+   "air_search"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 50000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 50,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_apq_181",
+  "name": "AN/APQ-181",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "surface_search"
+  ],
+  "band": "Ku",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 80000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 50,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "e7_mesa",
+  "name": "MESA (E-7)",
+  "kind": "radar",
+  "roles": [
+   "air_search",
+   "surface_search"
+  ],
+  "band": "S",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 550000.0,
+  "scan_period_s": 10.0,
+  "track_capacity": 1000,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "u2_asars",
+  "name": "ASARS-2 (U-2)",
+  "kind": "radar",
+  "roles": [
+   "surface_search"
+  ],
+  "band": "X",
+  "reference_rcs_m2": 5.0,
+  "reference_range_m": 200000.0,
+  "scan_period_s": 3.0,
+  "track_capacity": 50,
+  "min_range_m": 1000.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_sqs_53",
+  "name": "AN/SQS-53 舰壳声呐",
+  "kind": "sonar",
+  "roles": [
+   "asw"
+  ],
+  "reference_target": "submarine",
+  "reference_acoustic_db": 130.0,
+  "reference_range_m": 50000.0,
+  "scan_period_s": 5.0,
+  "track_capacity": 20,
+  "min_range_m": 200.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_sqr_19",
+  "name": "AN/SQR-19 拖曳线列阵",
+  "kind": "sonar",
+  "roles": [
+   "asw"
+  ],
+  "reference_target": "submarine",
+  "reference_acoustic_db": 130.0,
+  "reference_range_m": 120000.0,
+  "scan_period_s": 10.0,
+  "track_capacity": 30,
+  "min_range_m": 200.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_bqq_10",
+  "name": "AN/BQQ-10 艇首声呐",
+  "kind": "sonar",
+  "roles": [
+   "asw"
+  ],
+  "reference_target": "submarine",
+  "reference_acoustic_db": 130.0,
+  "reference_range_m": 100000.0,
+  "scan_period_s": 10.0,
+  "track_capacity": 30,
+  "min_range_m": 200.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_aqs_22",
+  "name": "AN/AQS-22 吊放声呐",
+  "kind": "sonar",
+  "roles": [
+   "asw"
+  ],
+  "reference_target": "submarine",
+  "reference_acoustic_db": 130.0,
+  "reference_range_m": 15000.0,
+  "scan_period_s": 5.0,
+  "track_capacity": 10,
+  "min_range_m": 200.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_aqs_24",
+  "name": "AN/AQS-24 扫雷声呐",
+  "kind": "sonar",
+  "roles": [
+   "asw"
+  ],
+  "reference_target": "submarine",
+  "reference_acoustic_db": 130.0,
+  "reference_range_m": 3000.0,
+  "scan_period_s": 5.0,
+  "track_capacity": 5,
+  "min_range_m": 200.0,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_slq_32",
+  "name": "AN/SLQ-32 电子支援",
+  "kind": "esm",
+  "roles": [
+   "esm",
+   "ecm"
+  ],
+  "reference_range_m": 300000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 200,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": "兼有干扰能力，游戏里拆成 ESM/ECM 两条"
+ },
+ {
+  "id": "an_slq_32_ecm",
+  "name": "AN/SLQ-32 有源干扰",
+  "kind": "ecm",
+  "roles": [
+   "ecm"
+  ],
+  "reference_range_m": 100000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 1,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_alq_218",
+  "name": "AN/ALQ-218 电子支援",
+  "kind": "esm",
+  "roles": [
+   "esm"
+  ],
+  "reference_range_m": 400000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 100,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_alr_94",
+  "name": "AN/ALR-94 电子支援",
+  "kind": "esm",
+  "roles": [
+   "esm"
+  ],
+  "reference_range_m": 300000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 100,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "rc135_esm",
+  "name": "RC-135 信号情报/ESM",
+  "kind": "esm",
+  "roles": [
+   "esm"
+  ],
+  "reference_range_m": 500000.0,
+  "scan_period_s": 2.0,
+  "track_capacity": 100,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "an_aaq_30",
+  "name": "AN/AAQ-30 目标指示系统",
+  "kind": "ir",
+  "roles": [
+   "fire_control"
+  ],
+  "reference_range_m": 10000.0,
+  "scan_period_s": 1.0,
+  "track_capacity": 1,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "mts_b",
+  "name": "MTS-B 光电/红外",
+  "kind": "ir",
+  "roles": [
+   "fire_control"
+  ],
+  "reference_range_m": 20000.0,
+  "scan_period_s": 1.0,
+  "track_capacity": 1,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "eo_ir_uav",
+  "name": "小型光电/红外转塔",
+  "kind": "ir",
+  "roles": [
+   "fire_control"
+  ],
+  "reference_range_m": 8000.0,
+  "scan_period_s": 1.0,
+  "track_capacity": 1,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "ir_stinger",
+  "name": "Stinger 红外导引头",
+  "kind": "ir",
+  "roles": [
+   "fire_control"
+  ],
+  "reference_range_m": 8000.0,
+  "scan_period_s": 1.0,
+  "track_capacity": 1,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ },
+ {
+  "id": "ir_javelin",
+  "name": "Javelin 红外导引头",
+  "kind": "ir",
+  "roles": [
+   "fire_control"
+  ],
+  "reference_range_m": 4000.0,
+  "scan_period_s": 1.0,
+  "track_capacity": 1,
+  "confidence": "estimate",
+  "source": "公开资料量级估计：雷达/声呐性能取公开报道的中数量级，具体保密",
+  "notes": ""
+ }
+]

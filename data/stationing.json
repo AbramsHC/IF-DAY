@@ -1,0 +1,3446 @@
+[
+ {
+  "unit": "cv_002",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": 1
+ },
+ {
+  "unit": "ddg_055_b2",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "j_15t",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "lha_075_b2",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "lpd_071",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "n_haiyang",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "n_radar_346b",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "n_towed_sonar",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "sal_dsrv",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssbn_092",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssbn_094",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssbn_094a",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssbn_096",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssn_093",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssn_093a",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssn_093b",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssp_926",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "z_20f",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "z_9c",
+  "base": "base_sanya",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ffg_054a_b3",
+  "base": "base_navy_shanghai",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "coastal_yj_62",
+  "base": "base_navy_xiamen",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ffg_056a",
+  "base": "base_navy_xiamen",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "missileboat_024",
+  "base": "base_navy_xiamen",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "missileboat_037ii",
+  "base": "base_navy_xiamen",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "msv_529",
+  "base": "base_navy_xiamen",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "spl_904",
+  "base": "base_navy_xiamen",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "spl_904ab",
+  "base": "base_navy_xiamen",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ddg_07",
+  "base": "base_dalian",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssb_032",
+  "base": "base_dalian",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssk_035",
+  "base": "base_dalian",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssk_039",
+  "base": "base_dalian",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "trn_zhenghe",
+  "base": "base_dalian",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ddg_052c",
+  "base": "base_ningbo",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ddg_956e",
+  "base": "base_ningbo",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssk_039c",
+  "base": "base_woody",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "lc_074a",
+  "base": "base_fiery_cross",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "coastal_yj_12b",
+  "base": "base_navy_shantou",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "missileboat_022",
+  "base": "base_navy_shantou",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ffg_053h2",
+  "base": "base_shantou",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ffg_054a_b4",
+  "base": "base_shantou",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "msv_082",
+  "base": "base_shantou",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "coastal_yj_8",
+  "base": "base_navy_wenzhou",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ffg_053h3",
+  "base": "base_navy_wenzhou",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "missileboat_021",
+  "base": "base_navy_wenzhou",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ddg_051b",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ddg_052",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ddg_052b",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ddg_052dl",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ffg_054a_b2",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "hsp_920",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "lcac_726",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "lcac_958",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "lha_075",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "lha_075_b1",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "lsd_072a",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "lsd_072iii",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "n_chaff",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "sal_tug",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "spl_903a",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "spl_908",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssk_039b",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "z_18",
+  "base": "base_zhanjiang",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "lsm_073a",
+  "base": "base_mischief",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "cv_003",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": 1
+ },
+ {
+  "unit": "ddg_052d",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ddg_055_b1",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ffg_054a",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ffg_054a_b1",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ffg_054b",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "hsp_peace",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "j_15d",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "j_35",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "kj_600",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "lha_076",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "msv_082ii",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "n_all_force_dl",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "n_esm",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "n_hull_sonar",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "n_radar_346",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "n_yaogan",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "spl_903",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssk_039a",
+  "base": "base_zhoushan",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssk_033",
+  "base": "base_navy_huludao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "coastal_hy_2",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "cv_001",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": 1
+ },
+ {
+  "unit": "ddg_051",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ddg_051c",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ddg_055",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ffg_65",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "j_15",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ka_28",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "lsd_072",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "n_cec",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "n_combat_system",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "n_ecm",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "n_radar_346a",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "spl_901",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssk_kilo",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "ssn_091",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "trn_qijiguang",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "z_9d",
+  "base": "base_qingdao",
+  "service": "PLA Navy",
+  "count": null
+ },
+ {
+  "unit": "af_jy27a",
+  "base": "base_radar_sanya",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_radar_mobile",
+  "base": "base_radar_sanya",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "sam_hq12",
+  "base": "base_sam_shanghai",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_command_post",
+  "base": "base_command_east",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_datalink",
+  "base": "base_command_central",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "sam_s400",
+  "base": "base_sam_beijing",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_satcom",
+  "base": "base_command_north",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j8b",
+  "base": "base_af_nanjing",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "sam_hq9",
+  "base": "base_sam_nanjing",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j7",
+  "base": "base_af_nanning",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j7e",
+  "base": "base_af_nanning",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_weather_radar",
+  "base": "base_radar_xiamen",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "sam_hq2",
+  "base": "base_sam_dalian",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j5",
+  "base": "base_af_taiyuan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j6",
+  "base": "base_af_taiyuan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "jj6",
+  "base": "base_af_taiyuan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "y5",
+  "base": "base_af_taiyuan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "y7",
+  "base": "base_af_taiyuan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_aviation_supply",
+  "base": "base_anqing",
+  "service": "PLA Air Force",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：10th Bomber Division / H-6K；H-6N 当前驻桂林；H-5/H-6/H-6G/轰油-6/J-8F/无侦-5 置 0；保留高新、直-8K 与保障分队。"
+ },
+ {
+  "unit": "af_runway_repair",
+  "base": "base_anqing",
+  "service": "PLA Air Force",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：10th Bomber Division / H-6K；H-6N 当前驻桂林；H-5/H-6/H-6G/轰油-6/J-8F/无侦-5 置 0；保留高新、直-8K 与保障分队。"
+ },
+ {
+  "unit": "gaoxin",
+  "base": "base_anqing",
+  "service": "PLA Air Force",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：10th Bomber Division / H-6K；H-6N 当前驻桂林；H-5/H-6/H-6G/轰油-6/J-8F/无侦-5 置 0；保留高新、直-8K 与保障分队。"
+ },
+ {
+  "unit": "h5",
+  "base": "base_anqing",
+  "service": "PLA Air Force",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：10th Bomber Division / H-6K；H-6N 当前驻桂林；H-5/H-6/H-6G/轰油-6/J-8F/无侦-5 置 0；保留高新、直-8K 与保障分队。"
+ },
+ {
+  "unit": "h6",
+  "base": "base_anqing",
+  "service": "PLA Air Force",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：10th Bomber Division / H-6K；H-6N 当前驻桂林；H-5/H-6/H-6G/轰油-6/J-8F/无侦-5 置 0；保留高新、直-8K 与保障分队。"
+ },
+ {
+  "unit": "h6g",
+  "base": "base_anqing",
+  "service": "PLA Air Force",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：10th Bomber Division / H-6K；H-6N 当前驻桂林；H-5/H-6/H-6G/轰油-6/J-8F/无侦-5 置 0；保留高新、直-8K 与保障分队。"
+ },
+ {
+  "unit": "h6k",
+  "base": "base_anqing",
+  "service": "PLA Air Force",
+  "count": 32,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：10th Bomber Division / H-6K；H-6N 当前驻桂林；H-5/H-6/H-6G/轰油-6/J-8F/无侦-5 置 0；保留高新、直-8K 与保障分队。"
+ },
+ {
+  "unit": "hy6",
+  "base": "base_anqing",
+  "service": "PLA Air Force",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：10th Bomber Division / H-6K；H-6N 当前驻桂林；H-5/H-6/H-6G/轰油-6/J-8F/无侦-5 置 0；保留高新、直-8K 与保障分队。"
+ },
+ {
+  "unit": "j8f",
+  "base": "base_anqing",
+  "service": "PLA Air Force",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：10th Bomber Division / H-6K；H-6N 当前驻桂林；H-5/H-6/H-6G/轰油-6/J-8F/无侦-5 置 0；保留高新、直-8K 与保障分队。"
+ },
+ {
+  "unit": "wz5",
+  "base": "base_anqing",
+  "service": "PLA Air Force",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：10th Bomber Division / H-6K；H-6N 当前驻桂林；H-5/H-6/H-6G/轰油-6/J-8F/无侦-5 置 0；保留高新、直-8K 与保障分队。"
+ },
+ {
+  "unit": "z8k",
+  "base": "base_anqing",
+  "service": "PLA Air Force",
+  "count": 2,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：10th Bomber Division / H-6K；H-6N 当前驻桂林；H-5/H-6/H-6G/轰油-6/J-8F/无侦-5 置 0；保留高新、直-8K 与保障分队。"
+ },
+ {
+  "unit": "j8",
+  "base": "base_af_guangzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "sam_hq22",
+  "base": "base_sam_guangzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j7g",
+  "base": "base_af_hangzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "h6n",
+  "base": "base_guilin",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "mi171",
+  "base": "base_guilin",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "q5",
+  "base": "base_guilin",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "su30mkk",
+  "base": "base_guilin",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "wz7",
+  "base": "base_guilin",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "wz8",
+  "base": "base_guilin",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "y9_ew",
+  "base": "base_guilin",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "y9g",
+  "base": "base_guilin",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j10a",
+  "base": "base_af_wuhan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j10s",
+  "base": "base_af_wuhan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "y20_base",
+  "base": "base_af_wuhan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "y20a",
+  "base": "base_af_wuhan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "y8",
+  "base": "base_af_wuhan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "yy20",
+  "base": "base_af_wuhan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "zbd03",
+  "base": "base_af_wuhan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "sam_hq6a",
+  "base": "base_sam_wuhan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_ylc2v",
+  "base": "base_radar_woody",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "gj2",
+  "base": "base_shantou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "jh7a",
+  "base": "base_shantou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "jh7aii",
+  "base": "base_shantou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j11b",
+  "base": "base_af_shenyang",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j11bs",
+  "base": "base_af_shenyang",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "jj10",
+  "base": "base_af_shenyang",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "kj2000",
+  "base": "base_cangzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j11bg",
+  "base": "base_af_jinan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "jj9",
+  "base": "base_af_jinan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_weather_sat",
+  "base": "base_radar_haikou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_ground_esm",
+  "base": "base_radar_zhanjiang",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_sar_helo",
+  "base": "base_fuzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j10c",
+  "base": "base_fuzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j35a",
+  "base": "base_fuzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "sam_hq9b",
+  "base": "base_sam_fuzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_radar_fixed",
+  "base": "base_radar_fuzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_ylc8b",
+  "base": "base_radar_fuzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_ground_jam",
+  "base": "base_radar_zhoushan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "af_airfield_service",
+  "base": "base_wuhu",
+  "service": "PLA Air Force",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：9th Fighter Brigade / J-20A；J-20S、攻击-11、无侦-10 尚未确认驻芜湖，置 0；场务/发动机/伞救保障保留。"
+ },
+ {
+  "unit": "af_engine_repair",
+  "base": "base_wuhu",
+  "service": "PLA Air Force",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：9th Fighter Brigade / J-20A；J-20S、攻击-11、无侦-10 尚未确认驻芜湖，置 0；场务/发动机/伞救保障保留。"
+ },
+ {
+  "unit": "af_para_rescue",
+  "base": "base_wuhu",
+  "service": "PLA Air Force",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：9th Fighter Brigade / J-20A；J-20S、攻击-11、无侦-10 尚未确认驻芜湖，置 0；场务/发动机/伞救保障保留。"
+ },
+ {
+  "unit": "gj11",
+  "base": "base_wuhu",
+  "service": "PLA Air Force",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：9th Fighter Brigade / J-20A；J-20S、攻击-11、无侦-10 尚未确认驻芜湖，置 0；场务/发动机/伞救保障保留。"
+ },
+ {
+  "unit": "j20_late",
+  "base": "base_wuhu",
+  "service": "PLA Air Force",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：9th Fighter Brigade / J-20A；J-20S、攻击-11、无侦-10 尚未确认驻芜湖，置 0；场务/发动机/伞救保障保留。"
+ },
+ {
+  "unit": "j20a_wuhu",
+  "base": "base_wuhu",
+  "service": "PLA Air Force",
+  "count": 32,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：9th Fighter Brigade / J-20A；J-20S、攻击-11、无侦-10 尚未确认驻芜湖，置 0；场务/发动机/伞救保障保留。"
+ },
+ {
+  "unit": "j20s",
+  "base": "base_wuhu",
+  "service": "PLA Air Force",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：9th Fighter Brigade / J-20A；J-20S、攻击-11、无侦-10 尚未确认驻芜湖，置 0；场务/发动机/伞救保障保留。"
+ },
+ {
+  "unit": "wz10",
+  "base": "base_wuhu",
+  "service": "PLA Air Force",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：9th Fighter Brigade / J-20A；J-20S、攻击-11、无侦-10 尚未确认驻芜湖，置 0；场务/发动机/伞救保障保留。"
+ },
+ {
+  "unit": "z20_af",
+  "base": "base_wuhu",
+  "service": "PLA Air Force",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：9th Fighter Brigade / J-20A；J-20S、攻击-11、无侦-10 尚未确认驻芜湖，置 0；场务/发动机/伞救保障保留。"
+ },
+ {
+  "unit": "jh7",
+  "base": "base_af_xian",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "sam_s300",
+  "base": "base_sam_xian",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j16",
+  "base": "base_suixi",
+  "service": "PLA Air Force",
+  "count": 32,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：6th Air Brigade / J-16；苏-35SK 按全部 24 架驻遂溪估算；J-16D 按 8 架电子战型估算；重复的 j16d_ew 置 0。"
+ },
+ {
+  "unit": "j16d",
+  "base": "base_suixi",
+  "service": "PLA Air Force",
+  "count": 8,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：6th Air Brigade / J-16；苏-35SK 按全部 24 架驻遂溪估算；J-16D 按 8 架电子战型估算；重复的 j16d_ew 置 0。"
+ },
+ {
+  "unit": "j16d_ew",
+  "base": "base_suixi",
+  "service": "PLA Air Force",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：6th Air Brigade / J-16；苏-35SK 按全部 24 架驻遂溪估算；J-16D 按 8 架电子战型估算；重复的 j16d_ew 置 0。"
+ },
+ {
+  "unit": "su35sk",
+  "base": "base_suixi",
+  "service": "PLA Air Force",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：6th Air Brigade / J-16；苏-35SK 按全部 24 架驻遂溪估算；J-16D 按 8 架电子战型估算；重复的 j16d_ew 置 0。"
+ },
+ {
+  "unit": "airborne_assault",
+  "base": "base_af_zhengzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "il76",
+  "base": "base_af_zhengzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "jj7",
+  "base": "base_af_zhengzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "kj200",
+  "base": "base_af_zhengzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "y9",
+  "base": "base_af_zhengzhou",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "cj6",
+  "base": "base_af_changchun",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j11a",
+  "base": "base_af_changchun",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "jj8",
+  "base": "base_af_changchun",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j10b",
+  "base": "base_af_changsha",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "h6j",
+  "base": "base_lingshui",
+  "service": "PLA Air Force",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：南海方向海军航空兵基地；H-6J 24、KJ-500 8、KJ-500A 4；兵种元数据仍按现有 PLA Air Force 归类。"
+ },
+ {
+  "unit": "kj500",
+  "base": "base_lingshui",
+  "service": "PLA Air Force",
+  "count": 8,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：南海方向海军航空兵基地；H-6J 24、KJ-500 8、KJ-500A 4；兵种元数据仍按现有 PLA Air Force 归类。"
+ },
+ {
+  "unit": "kj500a",
+  "base": "base_lingshui",
+  "service": "PLA Air Force",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：南海方向海军航空兵基地；H-6J 24、KJ-500 8、KJ-500A 4；兵种元数据仍按现有 PLA Air Force 归类。"
+ },
+ {
+  "unit": "j20_early",
+  "base": "base_anshan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "j20a",
+  "base": "base_anshan",
+  "service": "PLA Air Force",
+  "count": null
+ },
+ {
+  "unit": "a_cuas_gun",
+  "base": "base_sam_shanghai",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_hq16b",
+  "base": "base_sam_shanghai",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_bn_datalink",
+  "base": "base_command_east",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_bde_c2",
+  "base": "base_command_central",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_hf_radio",
+  "base": "base_command_beijing",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_hq17",
+  "base": "base_sam_beijing",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_hq17a",
+  "base": "base_sam_nanjing",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_sat_terminal",
+  "base": "base_command_south",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_vhf_radio",
+  "base": "base_command_south",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_hq2",
+  "base": "base_sam_dalian",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_ambulance",
+  "base": "base_depot_guangzhou",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_bulldozer",
+  "base": "base_depot_guangzhou",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_pontoon",
+  "base": "base_depot_guangzhou",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_hq7b",
+  "base": "base_sam_guangzhou",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_df11a",
+  "base": "base_depot_wuhan",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_excavator",
+  "base": "base_depot_wuhan",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_field_kitchen",
+  "base": "base_depot_wuhan",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_fuel_truck",
+  "base": "base_depot_wuhan",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_hq61",
+  "base": "base_sam_wuhan",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_pgz09",
+  "base": "base_sam_wuhan",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_armor_recovery",
+  "base": "base_depot_shenyang",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_tank_tractor",
+  "base": "base_depot_shenyang",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_hq16a",
+  "base": "base_sam_fuzhou",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_04a",
+  "base": "base_army_71",
+  "service": "PLA Army",
+  "count": 168,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第71集团军（东部战区，徐州）；99A/96B/04A 重装合成、PHL-191/PLZ-07 炮兵、HQ-17 防空、Z-10/GJ-2；DF-11A 转封存。"
+ },
+ {
+  "unit": "a_96b",
+  "base": "base_army_71",
+  "service": "PLA Army",
+  "count": 84,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第71集团军（东部战区，徐州）；99A/96B/04A 重装合成、PHL-191/PLZ-07 炮兵、HQ-17 防空、Z-10/GJ-2；DF-11A 转封存。"
+ },
+ {
+  "unit": "a_99a_71",
+  "base": "base_army_71",
+  "service": "PLA Army",
+  "count": 56,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第71集团军（东部战区，徐州）；99A/96B/04A 重装合成、PHL-191/PLZ-07 炮兵、HQ-17 防空、Z-10/GJ-2；DF-11A 转封存。"
+ },
+ {
+  "unit": "a_comm_jammer",
+  "base": "base_army_71",
+  "service": "PLA Army",
+  "count": 8,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第71集团军（东部战区，徐州）；99A/96B/04A 重装合成、PHL-191/PLZ-07 炮兵、HQ-17 防空、Z-10/GJ-2；DF-11A 转封存。"
+ },
+ {
+  "unit": "a_gj2",
+  "base": "base_army_71",
+  "service": "PLA Army",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第71集团军（东部战区，徐州）；99A/96B/04A 重装合成、PHL-191/PLZ-07 炮兵、HQ-17 防空、Z-10/GJ-2；DF-11A 转封存。"
+ },
+ {
+  "unit": "a_hq17_71",
+  "base": "base_army_71",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第71集团军（东部战区，徐州）；99A/96B/04A 重装合成、PHL-191/PLZ-07 炮兵、HQ-17 防空、Z-10/GJ-2；DF-11A 转封存。"
+ },
+ {
+  "unit": "a_phl191_370",
+  "base": "base_army_71",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第71集团军（东部战区，徐州）；99A/96B/04A 重装合成、PHL-191/PLZ-07 炮兵、HQ-17 防空、Z-10/GJ-2；DF-11A 转封存。"
+ },
+ {
+  "unit": "a_phl191_750_71",
+  "base": "base_army_71",
+  "service": "PLA Army",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第71集团军（东部战区，徐州）；99A/96B/04A 重装合成、PHL-191/PLZ-07 炮兵、HQ-17 防空、Z-10/GJ-2；DF-11A 转封存。"
+ },
+ {
+  "unit": "a_plz07",
+  "base": "base_army_71",
+  "service": "PLA Army",
+  "count": 36,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第71集团军（东部战区，徐州）；99A/96B/04A 重装合成、PHL-191/PLZ-07 炮兵、HQ-17 防空、Z-10/GJ-2；DF-11A 转封存。"
+ },
+ {
+  "unit": "a_z10",
+  "base": "base_army_71",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第71集团军（东部战区，徐州）；99A/96B/04A 重装合成、PHL-191/PLZ-07 炮兵、HQ-17 防空、Z-10/GJ-2；DF-11A 转封存。"
+ },
+ {
+  "unit": "a_04",
+  "base": "base_army_72",
+  "service": "PLA Army",
+  "count": 168
+ },
+ {
+  "unit": "a_96a",
+  "base": "base_army_72",
+  "service": "PLA Army",
+  "count": 84
+ },
+ {
+  "unit": "a_ch4",
+  "base": "base_army_72",
+  "service": "PLA Army",
+  "count": 12
+ },
+ {
+  "unit": "a_df15b",
+  "base": "base_army_72",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_phl191_750",
+  "base": "base_army_72",
+  "service": "PLA Army",
+  "count": 12
+ },
+ {
+  "unit": "a_plz89",
+  "base": "base_army_72",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_radar_jammer",
+  "base": "base_army_72",
+  "service": "PLA Army",
+  "count": 8
+ },
+ {
+  "unit": "a_z10a",
+  "base": "base_army_72",
+  "service": "PLA Army",
+  "count": 24
+ },
+ {
+  "unit": "a_62",
+  "base": "base_army_73",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_63",
+  "base": "base_army_73",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_96",
+  "base": "base_army_73",
+  "service": "PLA Army",
+  "count": 84
+ },
+ {
+  "unit": "a_ch5",
+  "base": "base_army_73",
+  "service": "PLA Army",
+  "count": 12
+ },
+ {
+  "unit": "a_cuas_radar",
+  "base": "base_army_73",
+  "service": "PLA Army",
+  "count": 8
+ },
+ {
+  "unit": "a_df16",
+  "base": "base_army_73",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_phl03",
+  "base": "base_army_73",
+  "service": "PLA Army",
+  "count": 24
+ },
+ {
+  "unit": "a_pll09",
+  "base": "base_army_73",
+  "service": "PLA Army",
+  "count": 36
+ },
+ {
+  "unit": "a_z19",
+  "base": "base_army_73",
+  "service": "PLA Army",
+  "count": 24
+ },
+ {
+  "unit": "a_15",
+  "base": "base_army_74",
+  "service": "PLA Army",
+  "count": 84
+ },
+ {
+  "unit": "a_92",
+  "base": "base_army_74",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_bzk005",
+  "base": "base_army_74",
+  "service": "PLA Army",
+  "count": 12
+ },
+ {
+  "unit": "a_cuas_jammer",
+  "base": "base_army_74",
+  "service": "PLA Army",
+  "count": 8
+ },
+ {
+  "unit": "a_df16a",
+  "base": "base_army_74",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_pcl181",
+  "base": "base_army_74",
+  "service": "PLA Army",
+  "count": 36
+ },
+ {
+  "unit": "a_phl11",
+  "base": "base_army_74",
+  "service": "PLA Army",
+  "count": 24
+ },
+ {
+  "unit": "a_z20",
+  "base": "base_army_74",
+  "service": "PLA Army",
+  "count": 12
+ },
+ {
+  "unit": "a_04a_75",
+  "base": "base_army_75",
+  "service": "PLA Army",
+  "count": 112,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第75集团军（南部战区，昆明）；15/96B/04A/08 合成、PCL-181/PHL-191 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_08_75",
+  "base": "base_army_75",
+  "service": "PLA Army",
+  "count": 168,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第75集团军（南部战区，昆明）；15/96B/04A/08 合成、PCL-181/PHL-191 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_15_75",
+  "base": "base_army_75",
+  "service": "PLA Army",
+  "count": 84,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第75集团军（南部战区，昆明）；15/96B/04A/08 合成、PCL-181/PHL-191 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_96b_75",
+  "base": "base_army_75",
+  "service": "PLA Army",
+  "count": 56,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第75集团军（南部战区，昆明）；15/96B/04A/08 合成、PCL-181/PHL-191 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_gj2_75",
+  "base": "base_army_75",
+  "service": "PLA Army",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第75集团军（南部战区，昆明）；15/96B/04A/08 合成、PCL-181/PHL-191 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_hq17_75",
+  "base": "base_army_75",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第75集团军（南部战区，昆明）；15/96B/04A/08 合成、PCL-181/PHL-191 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_pcl181_75",
+  "base": "base_army_75",
+  "service": "PLA Army",
+  "count": 36,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第75集团军（南部战区，昆明）；15/96B/04A/08 合成、PCL-181/PHL-191 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_phl191_750_75",
+  "base": "base_army_75",
+  "service": "PLA Army",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第75集团军（南部战区，昆明）；15/96B/04A/08 合成、PCL-181/PHL-191 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_z10_75",
+  "base": "base_army_75",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第75集团军（南部战区，昆明）；15/96B/04A/08 合成、PCL-181/PHL-191 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_z20_75",
+  "base": "base_army_75",
+  "service": "PLA Army",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第75集团军（南部战区，昆明）；15/96B/04A/08 合成、PCL-181/PHL-191 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_04a_76",
+  "base": "base_army_76",
+  "service": "PLA Army",
+  "count": 112,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第76集团军（西部战区，西宁）；15/96B/04A 合成、PCL-181/PHL-191/PLZ-07 炮兵、HQ-17、Z-10/Z-20、BZK-005。"
+ },
+ {
+  "unit": "a_15_76",
+  "base": "base_army_76",
+  "service": "PLA Army",
+  "count": 84,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第76集团军（西部战区，西宁）；15/96B/04A 合成、PCL-181/PHL-191/PLZ-07 炮兵、HQ-17、Z-10/Z-20、BZK-005。"
+ },
+ {
+  "unit": "a_96b_76",
+  "base": "base_army_76",
+  "service": "PLA Army",
+  "count": 84,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第76集团军（西部战区，西宁）；15/96B/04A 合成、PCL-181/PHL-191/PLZ-07 炮兵、HQ-17、Z-10/Z-20、BZK-005。"
+ },
+ {
+  "unit": "a_bzk005_76",
+  "base": "base_army_76",
+  "service": "PLA Army",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第76集团军（西部战区，西宁）；15/96B/04A 合成、PCL-181/PHL-191/PLZ-07 炮兵、HQ-17、Z-10/Z-20、BZK-005。"
+ },
+ {
+  "unit": "a_hq17_76",
+  "base": "base_army_76",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第76集团军（西部战区，西宁）；15/96B/04A 合成、PCL-181/PHL-191/PLZ-07 炮兵、HQ-17、Z-10/Z-20、BZK-005。"
+ },
+ {
+  "unit": "a_pcl181_76",
+  "base": "base_army_76",
+  "service": "PLA Army",
+  "count": 36,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第76集团军（西部战区，西宁）；15/96B/04A 合成、PCL-181/PHL-191/PLZ-07 炮兵、HQ-17、Z-10/Z-20、BZK-005。"
+ },
+ {
+  "unit": "a_phl191_750_76",
+  "base": "base_army_76",
+  "service": "PLA Army",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第76集团军（西部战区，西宁）；15/96B/04A 合成、PCL-181/PHL-191/PLZ-07 炮兵、HQ-17、Z-10/Z-20、BZK-005。"
+ },
+ {
+  "unit": "a_plz07_76",
+  "base": "base_army_76",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第76集团军（西部战区，西宁）；15/96B/04A 合成、PCL-181/PHL-191/PLZ-07 炮兵、HQ-17、Z-10/Z-20、BZK-005。"
+ },
+ {
+  "unit": "a_z10_76",
+  "base": "base_army_76",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第76集团军（西部战区，西宁）；15/96B/04A 合成、PCL-181/PHL-191/PLZ-07 炮兵、HQ-17、Z-10/Z-20、BZK-005。"
+ },
+ {
+  "unit": "a_z20_76",
+  "base": "base_army_76",
+  "service": "PLA Army",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第76集团军（西部战区，西宁）；15/96B/04A 合成、PCL-181/PHL-191/PLZ-07 炮兵、HQ-17、Z-10/Z-20、BZK-005。"
+ },
+ {
+  "unit": "a_04a_77",
+  "base": "base_army_77",
+  "service": "PLA Army",
+  "count": 168,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第77集团军（西部战区，成都）；99A/96A/04A 合成、PHL-191/PLZ-05A 炮兵、HQ-17、Z-10A/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_96a_77",
+  "base": "base_army_77",
+  "service": "PLA Army",
+  "count": 84,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第77集团军（西部战区，成都）；99A/96A/04A 合成、PHL-191/PLZ-05A 炮兵、HQ-17、Z-10A/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_99a_77",
+  "base": "base_army_77",
+  "service": "PLA Army",
+  "count": 56,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第77集团军（西部战区，成都）；99A/96A/04A 合成、PHL-191/PLZ-05A 炮兵、HQ-17、Z-10A/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_gj2_77",
+  "base": "base_army_77",
+  "service": "PLA Army",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第77集团军（西部战区，成都）；99A/96A/04A 合成、PHL-191/PLZ-05A 炮兵、HQ-17、Z-10A/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_hq17_77",
+  "base": "base_army_77",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第77集团军（西部战区，成都）；99A/96A/04A 合成、PHL-191/PLZ-05A 炮兵、HQ-17、Z-10A/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_phl191_370_77",
+  "base": "base_army_77",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第77集团军（西部战区，成都）；99A/96A/04A 合成、PHL-191/PLZ-05A 炮兵、HQ-17、Z-10A/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_phl191_750_77",
+  "base": "base_army_77",
+  "service": "PLA Army",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第77集团军（西部战区，成都）；99A/96A/04A 合成、PHL-191/PLZ-05A 炮兵、HQ-17、Z-10A/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_plz05a_77",
+  "base": "base_army_77",
+  "service": "PLA Army",
+  "count": 36,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第77集团军（西部战区，成都）；99A/96A/04A 合成、PHL-191/PLZ-05A 炮兵、HQ-17、Z-10A/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_z10a_77",
+  "base": "base_army_77",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第77集团军（西部战区，成都）；99A/96A/04A 合成、PHL-191/PLZ-05A 炮兵、HQ-17、Z-10A/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_z20_77",
+  "base": "base_army_77",
+  "service": "PLA Army",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第77集团军（西部战区，成都）；99A/96A/04A 合成、PHL-191/PLZ-05A 炮兵、HQ-17、Z-10A/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_04a_78",
+  "base": "base_army_78",
+  "service": "PLA Army",
+  "count": 168,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第78集团军（北部战区，哈尔滨）；99A/96B/04A/08 合成、PHL-191/PCL-181/PLZ-05A 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_08_78",
+  "base": "base_army_78",
+  "service": "PLA Army",
+  "count": 112,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第78集团军（北部战区，哈尔滨）；99A/96B/04A/08 合成、PHL-191/PCL-181/PLZ-05A 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_96b_78",
+  "base": "base_army_78",
+  "service": "PLA Army",
+  "count": 84,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第78集团军（北部战区，哈尔滨）；99A/96B/04A/08 合成、PHL-191/PCL-181/PLZ-05A 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_99a_78",
+  "base": "base_army_78",
+  "service": "PLA Army",
+  "count": 84,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第78集团军（北部战区，哈尔滨）；99A/96B/04A/08 合成、PHL-191/PCL-181/PLZ-05A 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_gj2_78",
+  "base": "base_army_78",
+  "service": "PLA Army",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第78集团军（北部战区，哈尔滨）；99A/96B/04A/08 合成、PHL-191/PCL-181/PLZ-05A 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_hq17_78",
+  "base": "base_army_78",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第78集团军（北部战区，哈尔滨）；99A/96B/04A/08 合成、PHL-191/PCL-181/PLZ-05A 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_pcl181_78",
+  "base": "base_army_78",
+  "service": "PLA Army",
+  "count": 36,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第78集团军（北部战区，哈尔滨）；99A/96B/04A/08 合成、PHL-191/PCL-181/PLZ-05A 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_phl191_370_78",
+  "base": "base_army_78",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第78集团军（北部战区，哈尔滨）；99A/96B/04A/08 合成、PHL-191/PCL-181/PLZ-05A 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_plz05a_78",
+  "base": "base_army_78",
+  "service": "PLA Army",
+  "count": 36,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第78集团军（北部战区，哈尔滨）；99A/96B/04A/08 合成、PHL-191/PCL-181/PLZ-05A 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_z10_78",
+  "base": "base_army_78",
+  "service": "PLA Army",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第78集团军（北部战区，哈尔滨）；99A/96B/04A/08 合成、PHL-191/PCL-181/PLZ-05A 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_z20_78",
+  "base": "base_army_78",
+  "service": "PLA Army",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第78集团军（北部战区，哈尔滨）；99A/96B/04A/08 合成、PHL-191/PCL-181/PLZ-05A 炮兵、HQ-17、Z-10/Z-20、GJ-2。"
+ },
+ {
+  "unit": "a_100",
+  "base": "base_army_79",
+  "service": "PLA Army",
+  "count": 84
+ },
+ {
+  "unit": "a_79",
+  "base": "base_army_79",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_89ifv",
+  "base": "base_army_79",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_df11",
+  "base": "base_army_79",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_hj73",
+  "base": "base_army_79",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_z8g",
+  "base": "base_army_79",
+  "service": "PLA Army",
+  "count": 12
+ },
+ {
+  "unit": "a_59_130",
+  "base": "base_army_80",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_81_122_rocket",
+  "base": "base_army_80",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_86",
+  "base": "base_army_80",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_88",
+  "base": "base_army_80",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_hj8",
+  "base": "base_army_80",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_pll05",
+  "base": "base_army_80",
+  "service": "PLA Army",
+  "count": 36
+ },
+ {
+  "unit": "a_z8l",
+  "base": "base_army_80",
+  "service": "PLA Army",
+  "count": 12
+ },
+ {
+  "unit": "a_54_122",
+  "base": "base_army_81",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_63_107_rocket",
+  "base": "base_army_81",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_89apc",
+  "base": "base_army_81",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_99",
+  "base": "base_army_81",
+  "service": "PLA Army",
+  "count": 56
+ },
+ {
+  "unit": "a_99a",
+  "base": "base_army_81",
+  "service": "PLA Army",
+  "count": 56
+ },
+ {
+  "unit": "a_hj10",
+  "base": "base_army_81",
+  "service": "PLA Army",
+  "count": 24
+ },
+ {
+  "unit": "a_plz05a",
+  "base": "base_army_81",
+  "service": "PLA Army",
+  "count": 36
+ },
+ {
+  "unit": "a_z9wz",
+  "base": "base_army_81",
+  "service": "PLA Army",
+  "count": 12
+ },
+ {
+  "unit": "a_83_122",
+  "base": "base_army_82",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_99a2",
+  "base": "base_army_82",
+  "service": "PLA Army",
+  "count": 56
+ },
+ {
+  "unit": "a_99b",
+  "base": "base_army_82",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_hj12",
+  "base": "base_army_82",
+  "service": "PLA Army",
+  "count": 24
+ },
+ {
+  "unit": "a_mi171",
+  "base": "base_army_82",
+  "service": "PLA Army",
+  "count": 12
+ },
+ {
+  "unit": "a_plz05",
+  "base": "base_army_82",
+  "service": "PLA Army",
+  "count": 36
+ },
+ {
+  "unit": "a_08",
+  "base": "base_army_83",
+  "service": "PLA Army",
+  "count": 168
+ },
+ {
+  "unit": "a_59",
+  "base": "base_army_83",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_63apc",
+  "base": "base_army_83",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_66_152",
+  "base": "base_army_83",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_69",
+  "base": "base_army_83",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_89_122_rocket",
+  "base": "base_army_83",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_hj9",
+  "base": "base_army_83",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_mi8",
+  "base": "base_army_83",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_plz83",
+  "base": "base_army_83",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_z5",
+  "base": "base_army_83",
+  "service": "PLA Army",
+  "count": 0
+ },
+ {
+  "unit": "a_pgz95",
+  "base": "base_sam_xian",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_bridge_layer",
+  "base": "base_depot_zhengzhou",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "a_tactical_truck",
+  "base": "base_depot_zhengzhou",
+  "service": "PLA Army",
+  "count": 1
+ },
+ {
+  "unit": "rf_command_post",
+  "base": "base_command_beijing",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_cj10",
+  "base": "base_rf_61",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df15b",
+  "base": "base_rf_61",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df16",
+  "base": "base_rf_61",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df17",
+  "base": "base_rf_61",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df21d",
+  "base": "base_rf_61",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df26",
+  "base": "base_rf_61",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_road_mobile",
+  "base": "base_rf_61",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_ttc",
+  "base": "base_rf_61",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_cj100",
+  "base": "base_rf_63",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_cj10a",
+  "base": "base_rf_63",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df11a",
+  "base": "base_rf_63",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df16a",
+  "base": "base_rf_63",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df21",
+  "base": "base_rf_63",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df21c",
+  "base": "base_rf_63",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df26b",
+  "base": "base_rf_63",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_tel",
+  "base": "base_rf_63",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df31ag",
+  "base": "base_rf_65",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df41",
+  "base": "base_rf_65",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_loader",
+  "base": "base_rf_65",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_cj20",
+  "base": "base_rf_66",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_command_net",
+  "base": "base_rf_66",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_conv_warhead",
+  "base": "base_rf_66",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df11",
+  "base": "base_rf_66",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df15",
+  "base": "base_rf_66",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df31",
+  "base": "base_rf_66",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df31a",
+  "base": "base_rf_66",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df5",
+  "base": "base_rf_66",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df5a",
+  "base": "base_rf_66",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df5b",
+  "base": "base_rf_66",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df5c",
+  "base": "base_rf_66",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_rail_mobile",
+  "base": "base_rf_66",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df2",
+  "base": "base_rf_67",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df3",
+  "base": "base_rf_67",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_df4",
+  "base": "base_rf_67",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_nuke_storage",
+  "base": "base_rf_67",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "rf_silo",
+  "base": "base_rf_67",
+  "service": "PLA Rocket Force",
+  "count": null
+ },
+ {
+  "unit": "cvn78",
+  "base": "base_guam_naval",
+  "service": "USN",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：Submarine Squadron 15 的攻击核潜艇、潜艇支援舰；航母/两栖舰/战略核潜艇不驻阿普拉港。"
+ },
+ {
+  "unit": "ddg_flight3",
+  "base": "base_guam_naval",
+  "service": "USN",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：Submarine Squadron 15 的攻击核潜艇、潜艇支援舰；航母/两栖舰/战略核潜艇不驻阿普拉港。"
+ },
+ {
+  "unit": "lcs_independence",
+  "base": "base_guam_naval",
+  "service": "USN",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：Submarine Squadron 15 的攻击核潜艇、潜艇支援舰；航母/两栖舰/战略核潜艇不驻阿普拉港。"
+ },
+ {
+  "unit": "lpd17",
+  "base": "base_guam_naval",
+  "service": "USN",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：Submarine Squadron 15 的攻击核潜艇、潜艇支援舰；航母/两栖舰/战略核潜艇不驻阿普拉港。"
+ },
+ {
+  "unit": "lsd41",
+  "base": "base_guam_naval",
+  "service": "USN",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：Submarine Squadron 15 的攻击核潜艇、潜艇支援舰；航母/两栖舰/战略核潜艇不驻阿普拉港。"
+ },
+ {
+  "unit": "ssbn726",
+  "base": "base_guam_naval",
+  "service": "USN",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：Submarine Squadron 15 的攻击核潜艇、潜艇支援舰；航母/两栖舰/战略核潜艇不驻阿普拉港。"
+ },
+ {
+  "unit": "ssgn726",
+  "base": "base_guam_naval",
+  "service": "USN",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：Submarine Squadron 15 的攻击核潜艇、潜艇支援舰；航母/两栖舰/战略核潜艇不驻阿普拉港。"
+ },
+ {
+  "unit": "ssn21",
+  "base": "base_guam_naval",
+  "service": "USN",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：Submarine Squadron 15 的攻击核潜艇、潜艇支援舰；航母/两栖舰/战略核潜艇不驻阿普拉港。"
+ },
+ {
+  "unit": "ssn688",
+  "base": "base_guam_naval",
+  "service": "USN",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：Submarine Squadron 15 的攻击核潜艇、潜艇支援舰；航母/两栖舰/战略核潜艇不驻阿普拉港。"
+ },
+ {
+  "unit": "ssn774",
+  "base": "base_guam_naval",
+  "service": "USN",
+  "count": 2,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：Submarine Squadron 15 的攻击核潜艇、潜艇支援舰；航母/两栖舰/战略核潜艇不驻阿普拉港。"
+ },
+ {
+  "unit": "ssn774_b3",
+  "base": "base_guam_naval",
+  "service": "USN",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：Submarine Squadron 15 的攻击核潜艇、潜艇支援舰；航母/两栖舰/战略核潜艇不驻阿普拉港。"
+ },
+ {
+  "unit": "sub_tender_land",
+  "base": "base_guam_naval",
+  "service": "USN",
+  "count": 2,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：Submarine Squadron 15 的攻击核潜艇、潜艇支援舰；航母/两栖舰/战略核潜艇不驻阿普拉港。"
+ },
+ {
+  "unit": "cmv22b",
+  "base": "base_iwakuni",
+  "service": "USN",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：CVW-5 舰载机联队与USMC 岩国航空站单位；数量按高档估算。"
+ },
+ {
+  "unit": "e2d",
+  "base": "base_iwakuni",
+  "service": "USN",
+  "count": 5,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：CVW-5 舰载机联队与USMC 岩国航空站单位；数量按高档估算。"
+ },
+ {
+  "unit": "ea18g",
+  "base": "base_iwakuni",
+  "service": "USN",
+  "count": 6,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：CVW-5 舰载机联队与USMC 岩国航空站单位；数量按高档估算。"
+ },
+ {
+  "unit": "f18e",
+  "base": "base_iwakuni",
+  "service": "USN",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：CVW-5 舰载机联队与USMC 岩国航空站单位；数量按高档估算。"
+ },
+ {
+  "unit": "f35c",
+  "base": "base_iwakuni",
+  "service": "USN",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：CVW-5 舰载机联队与USMC 岩国航空站单位；数量按高档估算。"
+ },
+ {
+  "unit": "mh60r",
+  "base": "base_iwakuni",
+  "service": "USN",
+  "count": 6,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：CVW-5 舰载机联队与USMC 岩国航空站单位；数量按高档估算。"
+ },
+ {
+  "unit": "mh60s_iwakuni",
+  "base": "base_iwakuni",
+  "service": "USN",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：CVW-5 舰载机联队与USMC 岩国航空站单位；数量按高档估算。"
+ },
+ {
+  "unit": "mq4c",
+  "base": "base_kadena",
+  "service": "USN",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：18th Wing / 909 ARS / 961 AACS、82nd RS、353rd SOW、33rd RQS、USN 前沿与轮换单位；F-15EX 首批于 2026-11 到达，轮换数量按高档估算。"
+ },
+ {
+  "unit": "p8a",
+  "base": "base_kadena",
+  "service": "USN",
+  "count": 6,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：18th Wing / 909 ARS / 961 AACS、82nd RS、353rd SOW、33rd RQS、USN 前沿与轮换单位；F-15EX 首批于 2026-11 到达，轮换数量按高档估算。"
+ },
+ {
+  "unit": "ddg_flight2a",
+  "base": "base_sasebo",
+  "service": "USN",
+  "count": 2,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：佐世保两栖舰艇、扫雷舰艇与直升机分队；LHA/LPD/LSD 数量按高档估算。"
+ },
+ {
+  "unit": "lha6",
+  "base": "base_sasebo",
+  "service": "USN",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：佐世保两栖舰艇、扫雷舰艇与直升机分队；LHA/LPD/LSD 数量按高档估算。"
+ },
+ {
+  "unit": "lhd1",
+  "base": "base_sasebo",
+  "service": "USN",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：佐世保两栖舰艇、扫雷舰艇与直升机分队；LHA/LPD/LSD 数量按高档估算。"
+ },
+ {
+  "unit": "lpd17_sasebo",
+  "base": "base_sasebo",
+  "service": "USN",
+  "count": 2,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：佐世保两栖舰艇、扫雷舰艇与直升机分队；LHA/LPD/LSD 数量按高档估算。"
+ },
+ {
+  "unit": "lsd41_sasebo",
+  "base": "base_sasebo",
+  "service": "USN",
+  "count": 2,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：佐世保两栖舰艇、扫雷舰艇与直升机分队；LHA/LPD/LSD 数量按高档估算。"
+ },
+ {
+  "unit": "mcm_avenger",
+  "base": "base_sasebo",
+  "service": "USN",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：佐世保两栖舰艇、扫雷舰艇与直升机分队；LHA/LPD/LSD 数量按高档估算。"
+ },
+ {
+  "unit": "mh53e",
+  "base": "base_sasebo",
+  "service": "USN",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：佐世保两栖舰艇、扫雷舰艇与直升机分队；LHA/LPD/LSD 数量按高档估算。"
+ },
+ {
+  "unit": "mh60s",
+  "base": "base_sasebo",
+  "service": "USN",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：佐世保两栖舰艇、扫雷舰艇与直升机分队；LHA/LPD/LSD 数量按高档估算。"
+ },
+ {
+  "unit": "ffg62",
+  "base": "base_subic",
+  "service": "USN",
+  "count": null
+ },
+ {
+  "unit": "lcs_freedom",
+  "base": "base_white_beach",
+  "service": "USN",
+  "count": null
+ },
+ {
+  "unit": "cg47",
+  "base": "base_yokosuka",
+  "service": "USN",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第7舰队/第5航母打击群、DESRON 15 与横须贺母港舰艇；舰载机联队按实际驻岩国处理。"
+ },
+ {
+  "unit": "cvn68",
+  "base": "base_yokosuka",
+  "service": "USN",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第7舰队/第5航母打击群、DESRON 15 与横须贺母港舰艇；舰载机联队按实际驻岩国处理。"
+ },
+ {
+  "unit": "ddg1000",
+  "base": "base_yokosuka",
+  "service": "USN",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第7舰队/第5航母打击群、DESRON 15 与横须贺母港舰艇；舰载机联队按实际驻岩国处理。"
+ },
+ {
+  "unit": "ddg_flight1",
+  "base": "base_yokosuka",
+  "service": "USN",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第7舰队/第5航母打击群、DESRON 15 与横须贺母港舰艇；舰载机联队按实际驻岩国处理。"
+ },
+ {
+  "unit": "ddg_flight2a_yokosuka",
+  "base": "base_yokosuka",
+  "service": "USN",
+  "count": 10,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：第7舰队/第5航母打击群、DESRON 15 与横须贺母港舰艇；舰载机联队按实际驻岩国处理。"
+ },
+ {
+  "unit": "b1b",
+  "base": "base_andersen",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：36th Wing、Bomber Task Force 轮换、KC-135 加油分遣、THAAD 与运输机前沿存在；B-21/民兵 III/哨兵不驻安德森。"
+ },
+ {
+  "unit": "b21",
+  "base": "base_andersen",
+  "service": "USAF",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：36th Wing、Bomber Task Force 轮换、KC-135 加油分遣、THAAD 与运输机前沿存在；B-21/民兵 III/哨兵不驻安德森。"
+ },
+ {
+  "unit": "b2a",
+  "base": "base_andersen",
+  "service": "USAF",
+  "count": 2,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：36th Wing、Bomber Task Force 轮换、KC-135 加油分遣、THAAD 与运输机前沿存在；B-21/民兵 III/哨兵不驻安德森。"
+ },
+ {
+  "unit": "b52h",
+  "base": "base_andersen",
+  "service": "USAF",
+  "count": 6,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：36th Wing、Bomber Task Force 轮换、KC-135 加油分遣、THAAD 与运输机前沿存在；B-21/民兵 III/哨兵不驻安德森。"
+ },
+ {
+  "unit": "c17a",
+  "base": "base_andersen",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：36th Wing、Bomber Task Force 轮换、KC-135 加油分遣、THAAD 与运输机前沿存在；B-21/民兵 III/哨兵不驻安德森。"
+ },
+ {
+  "unit": "c5m",
+  "base": "base_andersen",
+  "service": "USAF",
+  "count": 2,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：36th Wing、Bomber Task Force 轮换、KC-135 加油分遣、THAAD 与运输机前沿存在；B-21/民兵 III/哨兵不驻安德森。"
+ },
+ {
+  "unit": "kc135rt_andersen",
+  "base": "base_andersen",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：36th Wing、Bomber Task Force 轮换、KC-135 加油分遣、THAAD 与运输机前沿存在；B-21/民兵 III/哨兵不驻安德森。"
+ },
+ {
+  "unit": "minuteman3",
+  "base": "base_andersen",
+  "service": "USAF",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：36th Wing、Bomber Task Force 轮换、KC-135 加油分遣、THAAD 与运输机前沿存在；B-21/民兵 III/哨兵不驻安德森。"
+ },
+ {
+  "unit": "sentinel",
+  "base": "base_andersen",
+  "service": "USAF",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：36th Wing、Bomber Task Force 轮换、KC-135 加油分遣、THAAD 与运输机前沿存在；B-21/民兵 III/哨兵不驻安德森。"
+ },
+ {
+  "unit": "c12j_zama",
+  "base": "base_camp_zama",
+  "service": "USAF",
+  "count": 2,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：US Army Japan/I Corps (Forward)、U.S. Army Aviation Battalion Japan 的 UH-60M/UH-72A 及运营支援 C-12J；装甲/炮兵/中程无人机不驻座间。"
+ },
+ {
+  "unit": "c130j_clark",
+  "base": "base_clark",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：克拉克轮换/演习前沿存在：MQ-9、Cope Thunder 的 F-22A、Balikatan 的 C-130J、KC-135/C-17 支援分遣。"
+ },
+ {
+  "unit": "c17a_clark",
+  "base": "base_clark",
+  "service": "USAF",
+  "count": 2,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：克拉克轮换/演习前沿存在：MQ-9、Cope Thunder 的 F-22A、Balikatan 的 C-130J、KC-135/C-17 支援分遣。"
+ },
+ {
+  "unit": "f22a_clark",
+  "base": "base_clark",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：克拉克轮换/演习前沿存在：MQ-9、Cope Thunder 的 F-22A、Balikatan 的 C-130J、KC-135/C-17 支援分遣。"
+ },
+ {
+  "unit": "kc135rt_clark",
+  "base": "base_clark",
+  "service": "USAF",
+  "count": 2,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：克拉克轮换/演习前沿存在：MQ-9、Cope Thunder 的 F-22A、Balikatan 的 C-130J、KC-135/C-17 支援分遣。"
+ },
+ {
+  "unit": "mq9",
+  "base": "base_clark",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：克拉克轮换/演习前沿存在：MQ-9、Cope Thunder 的 F-22A、Balikatan 的 C-130J、KC-135/C-17 支援分遣。"
+ },
+ {
+  "unit": "ac130j",
+  "base": "base_kadena",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：18th Wing / 909 ARS / 961 AACS、82nd RS、353rd SOW、33rd RQS、USN 前沿与轮换单位；F-15EX 首批于 2026-11 到达，轮换数量按高档估算。"
+ },
+ {
+  "unit": "e3",
+  "base": "base_kadena",
+  "service": "USAF",
+  "count": 5,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：18th Wing / 909 ARS / 961 AACS、82nd RS、353rd SOW、33rd RQS、USN 前沿与轮换单位；F-15EX 首批于 2026-11 到达，轮换数量按高档估算。"
+ },
+ {
+  "unit": "e7",
+  "base": "base_kadena",
+  "service": "USAF",
+  "count": 2,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：18th Wing / 909 ARS / 961 AACS、82nd RS、353rd SOW、33rd RQS、USN 前沿与轮换单位；F-15EX 首批于 2026-11 到达，轮换数量按高档估算。"
+ },
+ {
+  "unit": "f15e_kadena",
+  "base": "base_kadena",
+  "service": "USAF",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：18th Wing / 909 ARS / 961 AACS、82nd RS、353rd SOW、33rd RQS、USN 前沿与轮换单位；F-15EX 首批于 2026-11 到达，轮换数量按高档估算。"
+ },
+ {
+  "unit": "f15ex",
+  "base": "base_kadena",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：18th Wing / 909 ARS / 961 AACS、82nd RS、353rd SOW、33rd RQS、USN 前沿与轮换单位；F-15EX 首批于 2026-11 到达，轮换数量按高档估算。"
+ },
+ {
+  "unit": "f16cd_kadena",
+  "base": "base_kadena",
+  "service": "USAF",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：18th Wing / 909 ARS / 961 AACS、82nd RS、353rd SOW、33rd RQS、USN 前沿与轮换单位；F-15EX 首批于 2026-11 到达，轮换数量按高档估算。"
+ },
+ {
+  "unit": "f22a",
+  "base": "base_kadena",
+  "service": "USAF",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：18th Wing / 909 ARS / 961 AACS、82nd RS、353rd SOW、33rd RQS、USN 前沿与轮换单位；F-15EX 首批于 2026-11 到达，轮换数量按高档估算。"
+ },
+ {
+  "unit": "f35a",
+  "base": "base_kadena",
+  "service": "USAF",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：18th Wing / 909 ARS / 961 AACS、82nd RS、353rd SOW、33rd RQS、USN 前沿与轮换单位；F-15EX 首批于 2026-11 到达，轮换数量按高档估算。"
+ },
+ {
+  "unit": "hh60w",
+  "base": "base_kadena",
+  "service": "USAF",
+  "count": 8,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：18th Wing / 909 ARS / 961 AACS、82nd RS、353rd SOW、33rd RQS、USN 前沿与轮换单位；F-15EX 首批于 2026-11 到达，轮换数量按高档估算。"
+ },
+ {
+  "unit": "kc135rt",
+  "base": "base_kadena",
+  "service": "USAF",
+  "count": 18,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：18th Wing / 909 ARS / 961 AACS、82nd RS、353rd SOW、33rd RQS、USN 前沿与轮换单位；F-15EX 首批于 2026-11 到达，轮换数量按高档估算。"
+ },
+ {
+  "unit": "rc135",
+  "base": "base_kadena",
+  "service": "USAF",
+  "count": 5,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：18th Wing / 909 ARS / 961 AACS、82nd RS、353rd SOW、33rd RQS、USN 前沿与轮换单位；F-15EX 首批于 2026-11 到达，轮换数量按高档估算。"
+ },
+ {
+  "unit": "f16cd",
+  "base": "base_kunsan",
+  "service": "USAF",
+  "count": 900
+ },
+ {
+  "unit": "f15cd",
+  "base": "base_misawa",
+  "service": "USAF",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：35th Fighter Wing 常驻 F-35A；2026-03 首批永久部署，按满编约 48 架估算；F-15C/D 已不在三泽。"
+ },
+ {
+  "unit": "f35a_misawa",
+  "base": "base_misawa",
+  "service": "USAF",
+  "count": 48,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：35th Fighter Wing 常驻 F-35A；2026-03 首批永久部署，按满编约 48 架估算；F-15C/D 已不在三泽。"
+ },
+ {
+  "unit": "f15e",
+  "base": "base_osan",
+  "service": "USAF",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：51st Fighter Wing F-16、5th RS U-2、F-15E 轮换、IFPC；T-38C/T-7A 暂不列为奥斯安常驻。"
+ },
+ {
+  "unit": "f16cd_osan",
+  "base": "base_osan",
+  "service": "USAF",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：51st Fighter Wing F-16、5th RS U-2、F-15E 轮换、IFPC；T-38C/T-7A 暂不列为奥斯安常驻。"
+ },
+ {
+  "unit": "t38c",
+  "base": "base_osan",
+  "service": "USAF",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：51st Fighter Wing F-16、5th RS U-2、F-15E 轮换、IFPC；T-38C/T-7A 暂不列为奥斯安常驻。"
+ },
+ {
+  "unit": "t7a",
+  "base": "base_osan",
+  "service": "USAF",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：51st Fighter Wing F-16、5th RS U-2、F-15E 轮换、IFPC；T-38C/T-7A 暂不列为奥斯安常驻。"
+ },
+ {
+  "unit": "u2",
+  "base": "base_osan",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：51st Fighter Wing F-16、5th RS U-2、F-15E 轮换、IFPC；T-38C/T-7A 暂不列为奥斯安常驻。"
+ },
+ {
+  "unit": "c12j",
+  "base": "base_yokota",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：374th Airlift Wing、459th AS、21st SOS、4th RS；C-130J/CV-22B/C-12J/RQ-4 按高档估算。"
+ },
+ {
+  "unit": "c130j",
+  "base": "base_yokota",
+  "service": "USAF",
+  "count": 16,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：374th Airlift Wing、459th AS、21st SOS、4th RS；C-130J/CV-22B/C-12J/RQ-4 按高档估算。"
+ },
+ {
+  "unit": "cv22b",
+  "base": "base_yokota",
+  "service": "USAF",
+  "count": 8,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：374th Airlift Wing、459th AS、21st SOS、4th RS；C-130J/CV-22B/C-12J/RQ-4 按高档估算。"
+ },
+ {
+  "unit": "kc46a",
+  "base": "base_yokota",
+  "service": "USAF",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：374th Airlift Wing、459th AS、21st SOS、4th RS；C-130J/CV-22B/C-12J/RQ-4 按高档估算。"
+ },
+ {
+  "unit": "mc130j",
+  "base": "base_yokota",
+  "service": "USAF",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：374th Airlift Wing、459th AS、21st SOS、4th RS；C-130J/CV-22B/C-12J/RQ-4 按高档估算。"
+ },
+ {
+  "unit": "rq4",
+  "base": "base_yokota",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：374th Airlift Wing、459th AS、21st SOS、4th RS；C-130J/CV-22B/C-12J/RQ-4 按高档估算。"
+ },
+ {
+  "unit": "t6a",
+  "base": "base_yokota",
+  "service": "USAF",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：374th Airlift Wing、459th AS、21st SOS、4th RS；C-130J/CV-22B/C-12J/RQ-4 按高档估算。"
+ },
+ {
+  "unit": "himars_usmc",
+  "base": "base_camp_blaz",
+  "service": "USMC",
+  "count": null
+ },
+ {
+  "unit": "m120_usmc",
+  "base": "base_camp_blaz",
+  "service": "USMC",
+  "count": null
+ },
+ {
+  "unit": "m777_usmc",
+  "base": "base_camp_blaz",
+  "service": "USMC",
+  "count": null
+ },
+ {
+  "unit": "aav7",
+  "base": "base_camp_butler",
+  "service": "USMC",
+  "count": null
+ },
+ {
+  "unit": "acv",
+  "base": "base_camp_butler",
+  "service": "USMC",
+  "count": null
+ },
+ {
+  "unit": "javelin_usmc",
+  "base": "base_camp_butler",
+  "service": "USMC",
+  "count": null
+ },
+ {
+  "unit": "lav25",
+  "base": "base_camp_butler",
+  "service": "USMC",
+  "count": null
+ },
+ {
+  "unit": "ah1z",
+  "base": "base_futenma",
+  "service": "USMC",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：1st MAW/MAG-36 的 MV-22B、CH-53E、AH-1Z/UH-1Y 与 VMU-3 MQ-9A；F-35C/AV-8B/CH-53K 不驻普天间。"
+ },
+ {
+  "unit": "av8b",
+  "base": "base_futenma",
+  "service": "USMC",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：1st MAW/MAG-36 的 MV-22B、CH-53E、AH-1Z/UH-1Y 与 VMU-3 MQ-9A；F-35C/AV-8B/CH-53K 不驻普天间。"
+ },
+ {
+  "unit": "ch53e",
+  "base": "base_futenma",
+  "service": "USMC",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：1st MAW/MAG-36 的 MV-22B、CH-53E、AH-1Z/UH-1Y 与 VMU-3 MQ-9A；F-35C/AV-8B/CH-53K 不驻普天间。"
+ },
+ {
+  "unit": "ch53k",
+  "base": "base_futenma",
+  "service": "USMC",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：1st MAW/MAG-36 的 MV-22B、CH-53E、AH-1Z/UH-1Y 与 VMU-3 MQ-9A；F-35C/AV-8B/CH-53K 不驻普天间。"
+ },
+ {
+  "unit": "f35c_usmc",
+  "base": "base_futenma",
+  "service": "USMC",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：1st MAW/MAG-36 的 MV-22B、CH-53E、AH-1Z/UH-1Y 与 VMU-3 MQ-9A；F-35C/AV-8B/CH-53K 不驻普天间。"
+ },
+ {
+  "unit": "mq9a",
+  "base": "base_futenma",
+  "service": "USMC",
+  "count": 8,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：1st MAW/MAG-36 的 MV-22B、CH-53E、AH-1Z/UH-1Y 与 VMU-3 MQ-9A；F-35C/AV-8B/CH-53K 不驻普天间。"
+ },
+ {
+  "unit": "mv22b",
+  "base": "base_futenma",
+  "service": "USMC",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：1st MAW/MAG-36 的 MV-22B、CH-53E、AH-1Z/UH-1Y 与 VMU-3 MQ-9A；F-35C/AV-8B/CH-53K 不驻普天间。"
+ },
+ {
+  "unit": "uh1y",
+  "base": "base_futenma",
+  "service": "USMC",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：1st MAW/MAG-36 的 MV-22B、CH-53E、AH-1Z/UH-1Y 与 VMU-3 MQ-9A；F-35C/AV-8B/CH-53K 不驻普天间。"
+ },
+ {
+  "unit": "f35b",
+  "base": "base_iwakuni",
+  "service": "USMC",
+  "count": 16,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：CVW-5 舰载机联队与USMC 岩国航空站单位；数量按高档估算。"
+ },
+ {
+  "unit": "kc130j_usmc",
+  "base": "base_iwakuni",
+  "service": "USMC",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：CVW-5 舰载机联队与USMC 岩国航空站单位；数量按高档估算。"
+ },
+ {
+  "unit": "thaad",
+  "base": "base_andersen",
+  "service": "USA",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：36th Wing、Bomber Task Force 轮换、KC-135 加油分遣、THAAD 与运输机前沿存在；B-21/民兵 III/哨兵不驻安德森。"
+ },
+ {
+  "unit": "ah64e",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "ch47f",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "hellfire_team",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "javelin_atgm",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m109a6",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m109a7",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 18,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m1127",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 30,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m1128",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m1134",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 27,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m1135",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m113a3",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 30,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m119",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 18,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m120_m121",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 18,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m142_himars",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 18,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m1a1_sa",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m1a2_sepv3",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 58,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m270a2",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 18,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m2a2_ods",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m2a4",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 87,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "m777",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 18,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "mh60_sof",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "mq1c",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "rq11",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 18,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "rq20",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 18,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "stinger_manpads",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "stryker_m1126",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 100,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "tow",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "uh60m",
+  "base": "base_camp_humphreys",
+  "service": "USA",
+  "count": 30,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：8th Army/2nd Infantry Division、2nd Combat Aviation Brigade、rotational ABCT 与 210th Field Artillery Brigade；除现役 M1A2/M2A4/M109A7/M270A2/HIMARS 外，旧型装备置 0。"
+ },
+ {
+  "unit": "ampv",
+  "base": "base_camp_zama",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：US Army Japan/I Corps (Forward)、U.S. Army Aviation Battalion Japan 的 UH-60M/UH-72A 及运营支援 C-12J；装甲/炮兵/中程无人机不驻座间。"
+ },
+ {
+  "unit": "avenger",
+  "base": "base_camp_zama",
+  "service": "USA",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：US Army Japan/I Corps (Forward)、U.S. Army Aviation Battalion Japan 的 UH-60M/UH-72A 及运营支援 C-12J；装甲/炮兵/中程无人机不驻座间。"
+ },
+ {
+  "unit": "m1a1_a2_reserve",
+  "base": "base_camp_zama",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：US Army Japan/I Corps (Forward)、U.S. Army Aviation Battalion Japan 的 UH-60M/UH-72A 及运营支援 C-12J；装甲/炮兵/中程无人机不驻座间。"
+ },
+ {
+  "unit": "m1a2_sepv2",
+  "base": "base_camp_zama",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：US Army Japan/I Corps (Forward)、U.S. Army Aviation Battalion Japan 的 UH-60M/UH-72A 及运营支援 C-12J；装甲/炮兵/中程无人机不驻座间。"
+ },
+ {
+  "unit": "m2a3",
+  "base": "base_camp_zama",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：US Army Japan/I Corps (Forward)、U.S. Army Aviation Battalion Japan 的 UH-60M/UH-72A 及运营支援 C-12J；装甲/炮兵/中程无人机不驻座间。"
+ },
+ {
+  "unit": "m3a2_a3",
+  "base": "base_camp_zama",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：US Army Japan/I Corps (Forward)、U.S. Army Aviation Battalion Japan 的 UH-60M/UH-72A 及运营支援 C-12J；装甲/炮兵/中程无人机不驻座间。"
+ },
+ {
+  "unit": "switchblade",
+  "base": "base_camp_zama",
+  "service": "USA",
+  "count": 0,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：US Army Japan/I Corps (Forward)、U.S. Army Aviation Battalion Japan 的 UH-60M/UH-72A 及运营支援 C-12J；装甲/炮兵/中程无人机不驻座间。"
+ },
+ {
+  "unit": "uh60m_zama",
+  "base": "base_camp_zama",
+  "service": "USA",
+  "count": 8,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：US Army Japan/I Corps (Forward)、U.S. Army Aviation Battalion Japan 的 UH-60M/UH-72A 及运营支援 C-12J；装甲/炮兵/中程无人机不驻座间。"
+ },
+ {
+  "unit": "uh72a",
+  "base": "base_camp_zama",
+  "service": "USA",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：US Army Japan/I Corps (Forward)、U.S. Army Aviation Battalion Japan 的 UH-60M/UH-72A 及运营支援 C-12J；装甲/炮兵/中程无人机不驻座间。"
+ },
+ {
+  "unit": "ifpc",
+  "base": "base_osan",
+  "service": "USA",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算（2026-12，强敌口径）：51st Fighter Wing F-16、5th RS U-2、F-15E 轮换、IFPC；T-38C/T-7A 暂不列为奥斯安常驻。"
+ },
+ {
+  "unit": "patriot_pac3",
+  "base": "base_usfk_hq",
+  "service": "USA",
+  "count": null
+ }
+]

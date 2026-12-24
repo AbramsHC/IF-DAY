@@ -1,0 +1,549 @@
+[
+ {
+  "id": "spl_901",
+  "name": "901型综合补给舰",
+  "roster_path": "CN/PLA Navy/保障装备/综合补给舰/901型",
+  "category": "auxiliary_supply",
+  "dimensions_m": {
+   "length": 240.0,
+   "beam": 31.0,
+   "draft": 10.5
+  },
+  "displacement_kg": 45000000.0,
+  "performance": {
+   "max_speed_mps": 12.9,
+   "cruise_speed_mps": 9.3,
+   "range_m": 18500000.0,
+   "crew": 200
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [
+   {
+    "sensor": "type_382",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "大型综合补给舰",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "spl_903",
+  "name": "903型综合补给舰",
+  "roster_path": "CN/PLA Navy/保障装备/综合补给舰/903型",
+  "category": "auxiliary_supply",
+  "dimensions_m": {
+   "length": 178.5,
+   "beam": 24.8,
+   "draft": 8.7
+  },
+  "displacement_kg": 23000000.0,
+  "performance": {
+   "max_speed_mps": 9.8,
+   "cruise_speed_mps": 8.2,
+   "range_m": 18500000.0,
+   "crew": 130
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [
+   {
+    "sensor": "type_382",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "spl_903a",
+  "name": "903A型综合补给舰",
+  "roster_path": "CN/PLA Navy/保障装备/综合补给舰/903A型",
+  "category": "auxiliary_supply",
+  "dimensions_m": {
+   "length": 178.5,
+   "beam": 24.8,
+   "draft": 8.7
+  },
+  "displacement_kg": 23000000.0,
+  "performance": {
+   "max_speed_mps": 9.8,
+   "cruise_speed_mps": 8.2,
+   "range_m": 18500000.0,
+   "crew": 130
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [
+   {
+    "sensor": "type_382",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "spl_904",
+  "name": "904型补给舰",
+  "roster_path": "CN/PLA Navy/保障装备/综合补给舰/904型",
+  "category": "auxiliary_supply",
+  "dimensions_m": {
+   "length": 90.0,
+   "beam": 14.0,
+   "draft": 5.0
+  },
+  "displacement_kg": 2500000.0,
+  "performance": {
+   "max_speed_mps": 9.3,
+   "cruise_speed_mps": 7.7,
+   "range_m": 5500000.0,
+   "crew": 60
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "spl_904ab",
+  "name": "904A/904B型补给舰",
+  "roster_path": "CN/PLA Navy/保障装备/综合补给舰/904A/904B型",
+  "category": "auxiliary_supply",
+  "dimensions_m": {
+   "length": 135.0,
+   "beam": 18.0,
+   "draft": 7.0
+  },
+  "displacement_kg": 15000000.0,
+  "performance": {
+   "max_speed_mps": 9.3,
+   "cruise_speed_mps": 7.7,
+   "range_m": 9000000.0,
+   "crew": 100
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "spl_908",
+  "name": "908型综合补给舰",
+  "roster_path": "CN/PLA Navy/保障装备/综合补给舰/908型",
+  "category": "auxiliary_supply",
+  "dimensions_m": {
+   "length": 188.0,
+   "beam": 25.0,
+   "draft": 9.0
+  },
+  "displacement_kg": 37000000.0,
+  "performance": {
+   "max_speed_mps": 8.2,
+   "cruise_speed_mps": 7.2,
+   "range_m": 22000000.0,
+   "crew": 130
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [
+   {
+    "sensor": "type_382",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "hsp_peace",
+  "name": "和平方舟医院船",
+  "roster_path": "CN/PLA Navy/保障装备/医院船/和平方舟",
+  "category": "hospital",
+  "dimensions_m": {
+   "length": 178.0,
+   "beam": 24.0,
+   "draft": 9.0
+  },
+  "displacement_kg": 14000000.0,
+  "performance": {
+   "max_speed_mps": 9.3,
+   "cruise_speed_mps": 7.7,
+   "range_m": 10000000.0,
+   "crew": 100
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "医院船，无武装",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "hsp_920",
+  "name": "920型医院船",
+  "roster_path": "CN/PLA Navy/保障装备/医院船/920型",
+  "category": "hospital",
+  "dimensions_m": {
+   "length": 178.0,
+   "beam": 24.0,
+   "draft": 9.0
+  },
+  "displacement_kg": 14000000.0,
+  "performance": {
+   "max_speed_mps": 9.3,
+   "cruise_speed_mps": 7.7,
+   "range_m": 10000000.0,
+   "crew": 100
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "医院船，无武装",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "sal_tug",
+  "name": "大马力远洋拖船",
+  "roster_path": "CN/PLA Navy/保障装备/救捞船/大马力远洋拖船",
+  "category": "salvage",
+  "dimensions_m": {
+   "length": 90.0,
+   "beam": 14.0,
+   "draft": 6.0
+  },
+  "displacement_kg": 6000000.0,
+  "performance": {
+   "max_speed_mps": 9.3,
+   "cruise_speed_mps": 7.7,
+   "range_m": 11000000.0,
+   "crew": 50
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "sal_dsrv",
+  "name": "深潜救生艇",
+  "roster_path": "CN/PLA Navy/保障装备/救捞船/深潜救生艇",
+  "category": "salvage",
+  "dimensions_m": {
+   "length": 13.0,
+   "beam": 3.5,
+   "draft": 4.0
+  },
+  "displacement_kg": 30000.0,
+  "performance": {
+   "max_speed_mps": 1.5,
+   "cruise_speed_mps": 1.0,
+   "range_m": 50000.0,
+   "crew": 4
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "深潜救生艇，小排水量无武装",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "ssp_926",
+  "name": "926型潜艇支援舰",
+  "roster_path": "CN/PLA Navy/保障装备/潜艇支援舰/926型",
+  "category": "submarine_support",
+  "dimensions_m": {
+   "length": 156.0,
+   "beam": 23.0,
+   "draft": 7.5
+  },
+  "displacement_kg": 9500000.0,
+  "performance": {
+   "max_speed_mps": 9.3,
+   "cruise_speed_mps": 7.7,
+   "range_m": 9000000.0,
+   "crew": 100
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "msv_082ii",
+  "name": "082II型扫雷舰",
+  "roster_path": "CN/PLA Navy/保障装备/扫雷舰/082II型",
+  "category": "minesweeper",
+  "dimensions_m": {
+   "length": 55.0,
+   "beam": 9.5,
+   "draft": 2.5
+  },
+  "displacement_kg": 700000.0,
+  "performance": {
+   "max_speed_mps": 7.2,
+   "cruise_speed_mps": 5.7,
+   "range_m": 3000000.0,
+   "crew": 30
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [
+   {
+    "sensor": "sonar_hull_navy",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "msv_529",
+  "name": "529型扫雷舰",
+  "roster_path": "CN/PLA Navy/保障装备/扫雷舰/529型",
+  "category": "minesweeper",
+  "dimensions_m": {
+   "length": 44.0,
+   "beam": 8.0,
+   "draft": 2.4
+  },
+  "displacement_kg": 400000.0,
+  "performance": {
+   "max_speed_mps": 7.2,
+   "cruise_speed_mps": 5.7,
+   "range_m": 2500000.0,
+   "crew": 25
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [
+   {
+    "sensor": "sonar_hull_navy",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "msv_082",
+  "name": "082型扫雷舰",
+  "roster_path": "CN/PLA Navy/保障装备/扫雷舰/082型",
+  "category": "minesweeper",
+  "dimensions_m": {
+   "length": 55.0,
+   "beam": 9.5,
+   "draft": 2.5
+  },
+  "displacement_kg": 600000.0,
+  "performance": {
+   "max_speed_mps": 7.2,
+   "cruise_speed_mps": 5.7,
+   "range_m": 3000000.0,
+   "crew": 30
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [
+   {
+    "sensor": "sonar_hull_navy",
+    "count": 1
+   }
+  ],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_aux_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "trn_zhenghe",
+  "name": "郑和舰",
+  "roster_path": "CN/PLA Navy/保障装备/训练舰/郑和舰",
+  "category": "training",
+  "dimensions_m": {
+   "length": 132.0,
+   "beam": 17.0,
+   "draft": 6.0
+  },
+  "displacement_kg": 6000000.0,
+  "performance": {
+   "max_speed_mps": 9.3,
+   "cruise_speed_mps": 7.7,
+   "range_m": 9000000.0,
+   "crew": 200
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_navy_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "trn_qijiguang",
+  "name": "戚继光舰",
+  "roster_path": "CN/PLA Navy/保障装备/训练舰/戚继光舰",
+  "category": "training",
+  "dimensions_m": {
+   "length": 163.0,
+   "beam": 22.0,
+   "draft": 8.0
+  },
+  "displacement_kg": 9000000.0,
+  "performance": {
+   "max_speed_mps": 9.3,
+   "cruise_speed_mps": 7.7,
+   "range_m": 10000000.0,
+   "crew": 200
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [],
+  "weapons": [],
+  "confidence": "estimate",
+  "source": "公开资料量级估计：尺寸/排水量/航速/航程取公开数据量级",
+  "notes": "",
+  "datalink": "cn_navy_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ }
+]

@@ -1,0 +1,468 @@
+[
+ {
+  "id": "ddg_055_b1",
+  "name": "055型（第一批）",
+  "roster_path": "CN/PLA Navy/主战装备/驱逐舰/055型/第一批",
+  "category": "destroyer",
+  "dimensions_m": {
+   "length": 180.0,
+   "beam": 20.0,
+   "draft": 6.6
+  },
+  "displacement_kg": 12500000.0,
+  "performance": {
+   "max_speed_mps": 15.4,
+   "cruise_speed_mps": 10.3,
+   "range_m": 9300000.0,
+   "crew": 300
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [
+   {
+    "sensor": "type_346b",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_9b",
+    "count": 48,
+    "launcher": "vls"
+   },
+   {
+    "weapon": "yj_18",
+    "count": 32,
+    "launcher": "vls"
+   },
+   {
+    "weapon": "yu_8",
+    "count": 16,
+    "launcher": "vls"
+   },
+   {
+    "weapon": "h_pj_45",
+    "count": 1,
+    "launcher": "gun"
+   },
+   {
+    "weapon": "hhq_10",
+    "count": 24,
+    "launcher": "hhq10"
+   },
+   {
+    "weapon": "h_pj_11",
+    "count": 1,
+    "launcher": "ciws"
+   }
+  ],
+  "vls_cells": 112,
+  "confidence": "estimate",
+  "source": "公开资料：满载 1.2–1.3 万 t，长 180 m，112 单元垂发",
+  "notes": "垂发装载为典型混装（防空/反舰/反潜），非唯一配置；批次细分占位",
+  "datalink": "cn_cec",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "ddg_055_b2",
+  "name": "055型（第二批）",
+  "roster_path": "CN/PLA Navy/主战装备/驱逐舰/055型/第二批",
+  "category": "destroyer",
+  "dimensions_m": {
+   "length": 180.0,
+   "beam": 20.0,
+   "draft": 6.6
+  },
+  "displacement_kg": 12500000.0,
+  "performance": {
+   "max_speed_mps": 15.4,
+   "cruise_speed_mps": 10.3,
+   "range_m": 9300000.0,
+   "crew": 300
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [
+   {
+    "sensor": "type_346b",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_9b",
+    "count": 48,
+    "launcher": "vls"
+   },
+   {
+    "weapon": "yj_18",
+    "count": 32,
+    "launcher": "vls"
+   },
+   {
+    "weapon": "yu_8",
+    "count": 16,
+    "launcher": "vls"
+   },
+   {
+    "weapon": "h_pj_45",
+    "count": 1,
+    "launcher": "gun"
+   },
+   {
+    "weapon": "hhq_10",
+    "count": 24,
+    "launcher": "hhq10"
+   },
+   {
+    "weapon": "h_pj_11",
+    "count": 1,
+    "launcher": "ciws"
+   }
+  ],
+  "vls_cells": 112,
+  "confidence": "estimate",
+  "source": "公开资料：满载 1.2–1.3 万 t，长 180 m，112 单元垂发",
+  "notes": "垂发装载为典型混装（防空/反舰/反潜），非唯一配置；批次细分占位",
+  "datalink": "cn_cec",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "ffg_054a_b1",
+  "name": "054A型（第一批）",
+  "roster_path": "CN/PLA Navy/主战装备/护卫舰/054A型/第一批",
+  "category": "frigate",
+  "dimensions_m": {
+   "length": 134.1,
+   "beam": 16.0,
+   "draft": 5.0
+  },
+  "displacement_kg": 4050000.0,
+  "performance": {
+   "max_speed_mps": 13.9,
+   "cruise_speed_mps": 10.3,
+   "range_m": 7408000.0,
+   "crew": 190
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [
+   {
+    "sensor": "type_382",
+    "count": 1
+   },
+   {
+    "sensor": "sonar_hull_navy",
+    "count": 1
+   },
+   {
+    "sensor": "sonar_towed_navy",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_16",
+    "count": 32,
+    "launcher": "vls"
+   },
+   {
+    "weapon": "yj_83",
+    "count": 8,
+    "launcher": "canister"
+   }
+  ],
+  "vls_cells": 32,
+  "confidence": "estimate",
+  "source": "公开资料：满载约 4050 t，长 134.1 m，32 单元垂发",
+  "notes": "护卫舰支队主力，反潜配置较全；批次细分占位",
+  "datalink": "cn_navy_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "ffg_054a_b2",
+  "name": "054A型（第二批）",
+  "roster_path": "CN/PLA Navy/主战装备/护卫舰/054A型/第二批",
+  "category": "frigate",
+  "dimensions_m": {
+   "length": 134.1,
+   "beam": 16.0,
+   "draft": 5.0
+  },
+  "displacement_kg": 4050000.0,
+  "performance": {
+   "max_speed_mps": 13.9,
+   "cruise_speed_mps": 10.3,
+   "range_m": 7408000.0,
+   "crew": 190
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [
+   {
+    "sensor": "type_382",
+    "count": 1
+   },
+   {
+    "sensor": "sonar_hull_navy",
+    "count": 1
+   },
+   {
+    "sensor": "sonar_towed_navy",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_16",
+    "count": 32,
+    "launcher": "vls"
+   },
+   {
+    "weapon": "yj_83",
+    "count": 8,
+    "launcher": "canister"
+   }
+  ],
+  "vls_cells": 32,
+  "confidence": "estimate",
+  "source": "公开资料：满载约 4050 t，长 134.1 m，32 单元垂发",
+  "notes": "护卫舰支队主力，反潜配置较全；批次细分占位",
+  "datalink": "cn_navy_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "ffg_054a_b3",
+  "name": "054A型（第三批）",
+  "roster_path": "CN/PLA Navy/主战装备/护卫舰/054A型/第三批",
+  "category": "frigate",
+  "dimensions_m": {
+   "length": 134.1,
+   "beam": 16.0,
+   "draft": 5.0
+  },
+  "displacement_kg": 4050000.0,
+  "performance": {
+   "max_speed_mps": 13.9,
+   "cruise_speed_mps": 10.3,
+   "range_m": 7408000.0,
+   "crew": 190
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [
+   {
+    "sensor": "type_382",
+    "count": 1
+   },
+   {
+    "sensor": "sonar_hull_navy",
+    "count": 1
+   },
+   {
+    "sensor": "sonar_towed_navy",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_16",
+    "count": 32,
+    "launcher": "vls"
+   },
+   {
+    "weapon": "yj_83",
+    "count": 8,
+    "launcher": "canister"
+   }
+  ],
+  "vls_cells": 32,
+  "confidence": "estimate",
+  "source": "公开资料：满载约 4050 t，长 134.1 m，32 单元垂发",
+  "notes": "护卫舰支队主力，反潜配置较全；批次细分占位",
+  "datalink": "cn_navy_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "ffg_054a_b4",
+  "name": "054A型（第四批）",
+  "roster_path": "CN/PLA Navy/主战装备/护卫舰/054A型/第四批",
+  "category": "frigate",
+  "dimensions_m": {
+   "length": 134.1,
+   "beam": 16.0,
+   "draft": 5.0
+  },
+  "displacement_kg": 4050000.0,
+  "performance": {
+   "max_speed_mps": 13.9,
+   "cruise_speed_mps": 10.3,
+   "range_m": 7408000.0,
+   "crew": 190
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [
+   {
+    "sensor": "type_382",
+    "count": 1
+   },
+   {
+    "sensor": "sonar_hull_navy",
+    "count": 1
+   },
+   {
+    "sensor": "sonar_towed_navy",
+    "count": 1
+   }
+  ],
+  "weapons": [
+   {
+    "weapon": "hhq_16",
+    "count": 32,
+    "launcher": "vls"
+   },
+   {
+    "weapon": "yj_83",
+    "count": 8,
+    "launcher": "canister"
+   }
+  ],
+  "vls_cells": 32,
+  "confidence": "estimate",
+  "source": "公开资料：满载约 4050 t，长 134.1 m，32 单元垂发",
+  "notes": "护卫舰支队主力，反潜配置较全；批次细分占位",
+  "datalink": "cn_navy_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "lha_075_b1",
+  "name": "075型（首批）",
+  "roster_path": "CN/PLA Navy/主战装备/两栖舰/075型两栖攻击舰/首批",
+  "category": "amphibious",
+  "dimensions_m": {
+   "length": 237.0,
+   "beam": 36.0,
+   "draft": 8.1
+  },
+  "displacement_kg": 40000000.0,
+  "performance": {
+   "max_speed_mps": 11.8,
+   "cruise_speed_mps": 9.3,
+   "range_m": 8000000.0,
+   "crew": 1200
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "hhq_10",
+    "count": 2,
+    "launcher": "hhq10"
+   },
+   {
+    "weapon": "h_pj_11",
+    "count": 2,
+    "launcher": "ciws"
+   }
+  ],
+  "air_wing": {
+   "fighters": 0,
+   "aew": 0,
+   "helicopters": 30,
+   "note": "直升机/两栖装备"
+  },
+  "vls_cells": 0,
+  "confidence": "estimate",
+  "source": "公开资料估计：满载 4 万 t，长 237 m",
+  "notes": "舰载雷达公开信息少，先留空；批次细分占位",
+  "datalink": "cn_navy_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ },
+ {
+  "id": "lha_075_b2",
+  "name": "075型（后续批次）",
+  "roster_path": "CN/PLA Navy/主战装备/两栖舰/075型两栖攻击舰/后续批次",
+  "category": "amphibious",
+  "dimensions_m": {
+   "length": 237.0,
+   "beam": 36.0,
+   "draft": 8.1
+  },
+  "displacement_kg": 40000000.0,
+  "performance": {
+   "max_speed_mps": 11.8,
+   "cruise_speed_mps": 9.3,
+   "range_m": 8000000.0,
+   "crew": 1200
+  },
+  "signatures": {
+   "rcs_m2": null,
+   "acoustic_db": null
+  },
+  "sensors": [],
+  "weapons": [
+   {
+    "weapon": "hhq_10",
+    "count": 2,
+    "launcher": "hhq10"
+   },
+   {
+    "weapon": "h_pj_11",
+    "count": 2,
+    "launcher": "ciws"
+   }
+  ],
+  "air_wing": {
+   "fighters": 0,
+   "aew": 0,
+   "helicopters": 30,
+   "note": "直升机/两栖装备"
+  },
+  "vls_cells": 0,
+  "confidence": "estimate",
+  "source": "公开资料估计：满载 4 万 t，长 237 m",
+  "notes": "舰载雷达公开信息少，先留空；批次细分占位",
+  "datalink": "cn_navy_dl",
+  "silent": false,
+  "state": "idle",
+  "script": null,
+  "nation": "CN"
+ }
+]

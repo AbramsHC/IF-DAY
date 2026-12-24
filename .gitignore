@@ -1,0 +1,27 @@
+# Python / local caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Build artifacts and local toolchains
+build/
+dist/
+.android_toolchain/
+*.spec
+
+# Runtime data
+cache/
+saves/
+online.json
+update_state.json
+*.part
+server/*.db
+server/*.db-*
+server/data/
+docs/笔记本服务端部署.md
+
+# Private screenshots / local notes
+docs/screenshots/
+docs/私有/

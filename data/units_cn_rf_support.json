@@ -1,0 +1,292 @@
+[
+  {
+    "id": "rf_command_post",
+    "name": "战略指挥所",
+    "roster_path": "CN/PLA Rocket Force/配套/指挥控制/战略指挥所",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 20.0,
+      "width": 10.0,
+      "height": 8.0
+    },
+    "mass_kg": 50000.0,
+    "performance": {
+      "max_speed_kmh": 0.0,
+      "range_km": 0.0
+    },
+    "sensors": [],
+    "weapons": [],
+    "crew": 30,
+    "confidence": "estimate",
+    "source": "公开资料：编制/装备数量级；具体型号与性能未公开，条目为站点/分队占位",
+    "notes": "",
+    "datalink": "cn_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "CN"
+  },
+  {
+    "id": "rf_command_net",
+    "name": "指挥通信网节点",
+    "roster_path": "CN/PLA Rocket Force/配套/指挥控制/指挥通信网",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 8.0,
+      "width": 3.0,
+      "height": 3.0
+    },
+    "mass_kg": 10000.0,
+    "performance": {
+      "max_speed_kmh": 40.0,
+      "range_km": 200.0
+    },
+    "sensors": [],
+    "weapons": [],
+    "crew": 6,
+    "confidence": "estimate",
+    "source": "公开资料：编制/装备数量级；具体型号与性能未公开，条目为站点/分队占位",
+    "notes": "",
+    "datalink": "cn_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "CN"
+  },
+  {
+    "id": "rf_silo",
+    "name": "井基发射阵地",
+    "roster_path": "CN/PLA Rocket Force/配套/发射阵地/井基阵地",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 30.0,
+      "width": 10.0,
+      "height": 5.0
+    },
+    "mass_kg": 100000.0,
+    "performance": {
+      "max_speed_kmh": 0.0,
+      "range_km": 0.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "df_4",
+        "count": 1
+      }
+    ],
+    "crew": 10,
+    "confidence": "estimate",
+    "source": "公开资料：编制/装备数量级；具体型号与性能未公开，条目为站点/分队占位",
+    "notes": "发射井（站点占位）；井基发射阵地挂载 DF-4 ×1（占位）",
+    "datalink": "cn_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "CN"
+  },
+  {
+    "id": "rf_road_mobile",
+    "name": "公路机动发射单元",
+    "roster_path": "CN/PLA Rocket Force/配套/发射阵地/公路机动",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 15.0,
+      "width": 3.0,
+      "height": 3.0
+    },
+    "mass_kg": 40000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "df_26",
+        "count": 1
+      }
+    ],
+    "crew": 4,
+    "confidence": "estimate",
+    "source": "公开资料：编制/装备数量级；具体型号与性能未公开，条目为站点/分队占位",
+    "notes": "公路机动发射单元挂载 DF-26 ×1（占位）",
+    "datalink": "cn_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "CN"
+  },
+  {
+    "id": "rf_rail_mobile",
+    "name": "铁路机动发射单元",
+    "roster_path": "CN/PLA Rocket Force/配套/发射阵地/铁路机动",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 20.0,
+      "width": 3.5,
+      "height": 4.0
+    },
+    "mass_kg": 80000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "df_31",
+        "count": 1
+      }
+    ],
+    "crew": 6,
+    "confidence": "estimate",
+    "source": "公开资料：编制/装备数量级；具体型号与性能未公开，条目为站点/分队占位",
+    "notes": "铁路机动（占位）；铁路机动发射单元挂载 DF-31 ×1（占位）",
+    "datalink": "cn_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "CN"
+  },
+  {
+    "id": "rf_tel",
+    "name": "运输起竖发射车 (TEL)",
+    "roster_path": "CN/PLA Rocket Force/配套/装填运输/运输起竖发射车",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 18.0,
+      "width": 3.0,
+      "height": 3.0
+    },
+    "mass_kg": 45000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "df_16a",
+        "count": 1
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料：编制/装备数量级；具体型号与性能未公开，条目为站点/分队占位",
+    "notes": "运输起竖发射车挂载 DF-16A ×1（占位）",
+    "datalink": "cn_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "CN"
+  },
+  {
+    "id": "rf_loader",
+    "name": "导弹装填车",
+    "roster_path": "CN/PLA Rocket Force/配套/装填运输/装填车",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 15.0,
+      "width": 3.0,
+      "height": 3.0
+    },
+    "mass_kg": 40000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料：编制/装备数量级；具体型号与性能未公开，条目为站点/分队占位",
+    "notes": "",
+    "datalink": "cn_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "CN"
+  },
+  {
+    "id": "rf_nuke_storage",
+    "name": "核弹头储存设施",
+    "roster_path": "CN/PLA Rocket Force/配套/核常兼备保障体系/核弹头储存",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 30.0,
+      "width": 15.0,
+      "height": 8.0
+    },
+    "mass_kg": 50000.0,
+    "performance": {
+      "max_speed_kmh": 0.0,
+      "range_km": 0.0
+    },
+    "sensors": [],
+    "weapons": [],
+    "crew": 20,
+    "confidence": "estimate",
+    "source": "公开资料：编制/装备数量级；具体型号与性能未公开，条目为站点/分队占位",
+    "notes": "核弹头储存（站点占位）",
+    "datalink": "cn_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "CN"
+  },
+  {
+    "id": "rf_conv_warhead",
+    "name": "常规弹头储存设施",
+    "roster_path": "CN/PLA Rocket Force/配套/核常兼备保障体系/常规弹头",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 20.0,
+      "width": 10.0,
+      "height": 6.0
+    },
+    "mass_kg": 30000.0,
+    "performance": {
+      "max_speed_kmh": 0.0,
+      "range_km": 0.0
+    },
+    "sensors": [],
+    "weapons": [],
+    "crew": 10,
+    "confidence": "estimate",
+    "source": "公开资料：编制/装备数量级；具体型号与性能未公开，条目为站点/分队占位",
+    "notes": "",
+    "datalink": "cn_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "CN"
+  },
+  {
+    "id": "rf_ttc",
+    "name": "测控与气象保障站",
+    "roster_path": "CN/PLA Rocket Force/配套/核常兼备保障体系/测控与气象保障",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 8.0,
+      "width": 3.0,
+      "height": 3.0
+    },
+    "mass_kg": 10000.0,
+    "performance": {
+      "max_speed_kmh": 40.0,
+      "range_km": 300.0
+    },
+    "sensors": [],
+    "weapons": [],
+    "crew": 6,
+    "confidence": "estimate",
+    "source": "公开资料：编制/装备数量级；具体型号与性能未公开，条目为站点/分队占位",
+    "notes": "",
+    "datalink": "cn_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "CN"
+  }
+]
