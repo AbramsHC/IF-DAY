@@ -25,7 +25,7 @@ from app.runtime_paths import USER_ROOT
 
 class OnlineUIMixin:
     ALLOWED_UNIT_FIELDS = frozenset({
-        "script", "state", "standby", "silent", "emcon", "emcon_inherit",
+        "script", "script_rules", "state", "standby", "silent", "emcon", "emcon_inherit",
         "wcs", "roe", "wra", "speed_mps", "heading_deg", "home_base", "mission",
     })
     ALLOWED_BASE_FIELDS = frozenset({"emcon", "wcs", "roe", "wra", "silent"})

@@ -22,7 +22,7 @@ from PySide6.QtWidgets import (QMainWindow, QDockWidget, QListWidget,
 
 from app.tile_map import TileMapView
 from app.overview_map import OverviewMap
-from sim import geo, behavior, detect, engagement
+from sim import geo, behavior, detect, engagement, scripting
 from sim import infra, coastline, aircombat
 from sim.domains import target_domain, weapon_domains, domains_label
 from sim import base as basemod
@@ -298,6 +298,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
                                         "sub": "free", "land": "free"})
                 inst.setdefault("roe", "free")
                 inst.setdefault("wra", engagement.default_wra())
+                inst.setdefault("script_rules", [])
                 deployed.append(inst)
         for i, inst in enumerate(deployed):
             inst["uid"] = f"{inst.get('id')}#{i}"
@@ -477,7 +478,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
                      "-", "出动", "待命", "弹仓/装填...", "加油", "快速转向",
                      "选择新基地...", "坚守位置",
                      "-", "静默（EMCON）", "编队...", "驻扎基地...",
-                     "交战规则（ROE）...", "-", "指派任务...", "取消任务"],
+                     "交战规则（ROE）...", "控制脚本...", "-", "指派任务...", "取消任务"],
             "起飞/出港": [],
             "作战区域": ["绘制作战区域...", "调派单位至作战区域...",
                         "-", "删除作战区域..."],
@@ -592,6 +593,8 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
                     act.triggered.connect(self._open_add_ref_point)
                 elif it == "删除全部参考点":
                     act.triggered.connect(self._clear_ref_points)
+                elif it == "控制脚本...":
+                    act.triggered.connect(self._open_control_script_dialog)
                 elif it == "编队...":
                     act.triggered.connect(self._open_group_dialog)
                 elif it == "驻扎基地...":
@@ -1638,6 +1641,9 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
             if m is not None:
                 mission_txt = (f"<span style='color:#7d8894'>任务</span>  "
                                f"{m.get('name')}<br>")
+        rule_count = len(u.get("script_rules") or [])
+        rule_txt = (f"<span style='color:#7d8894'>控制脚本</span>  "
+                    f"{rule_count} 条<br>" if rule_count else "")
         return (
             f"<div style='line-height:150%'>"
             f"<b style='font-size:13px'>{u.get('name')}</b>  "
@@ -1647,6 +1653,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
             f"<span style='color:#7d8894'>母基地</span>  {hb_txt}<br>"
             f"{oob_txt}"
             f"{mission_txt}"
+            f"{rule_txt}"
             f"<span style='color:#7d8894'>数据链</span>  {u.get('datalink') or '无'}<br>"
             f"<span style='color:#7d8894'>性能</span>  {perf_text}<br>"
             f"<span style='color:#7d8894'>签名</span>  {sig_text}<br>"
@@ -2687,6 +2694,8 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
                 continue
             if self._auto_withdraw_if_needed(u):
                 changed = True
+            elif self._process_script_rules(u):
+                changed = True
             if self._is_group_follower(u):
                 # 非组长编队成员不执行独立脚本，由队形跟随逻辑统一带动。
                 continue
@@ -3368,6 +3377,174 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
             units=[u])
         return True
 
+    def _unit_target_ids(self, u):
+        ids = {u.get("uid")}
+        group = self._group_of(u)
+        if group:
+            ids.update(group.get("members") or [])
+        return ids
+
+    def _unit_under_attack(self, u):
+        ids = self._unit_target_ids(u)
+        for p in getattr(self, "projectiles", None) or []:
+            if p.get("target_uid") in ids and not p.get("intercepted"):
+                return True
+        return False
+
+    def _unit_ammo_fraction(self, u):
+        try:
+            max_by_id = self._max_weapon_counts(u)
+        except (AttributeError, TypeError, ValueError):
+            max_by_id = {}
+        if not max_by_id:
+            return 1.0
+        total_max = sum(max(0, int(n or 0)) for n in max_by_id.values())
+        if total_max <= 0:
+            return 1.0
+        total_now = 0
+        for w in u.get("weapons") or []:
+            wid = w.get("weapon")
+            limit = int(max_by_id.get(wid, 0) or 0)
+            if limit <= 0:
+                continue
+            try:
+                count = int(w.get("count", 0) or 0)
+            except (TypeError, ValueError):
+                count = 0
+            total_now += max(0, min(count, limit))
+        return max(0.0, min(1.0, total_now / total_max))
+
+    def _nearest_hostile_contact_km(self, u):
+        best = None
+        for c in self._contacts_for(u):
+            if c.get("dead") or c.get("is_base") or not c.get("detected"):
+                continue
+            if not c.get("hostile"):
+                continue
+            d = math.hypot(c["pos"][0] - u["pos"][0],
+                           c["pos"][1] - u["pos"][1])
+            if best is None or d < best:
+                best = d
+        return None if best is None else best / 1000.0
+
+    def _script_rule_context(self, u, rules):
+        needed = set()
+        for rule in rules:
+            when = rule.get("when") if isinstance(rule, dict) else None
+            if isinstance(when, dict):
+                needed.update(when.keys())
+        context = {"sim_seconds": float(getattr(self, "sim_seconds", 0.0) or 0.0)}
+        if "fuel_below_pct" in needed:
+            fuel = u.get("fuel")
+            context["fuel_pct"] = (None if fuel is None
+                                   else max(0.0, min(1.0, float(fuel))) * 100.0)
+        if "ammo_below_pct" in needed:
+            context["ammo_pct"] = self._unit_ammo_fraction(u) * 100.0
+        if "damage_above_pct" in needed:
+            try:
+                damage = float(u.get("damage", 0.0) or 0.0)
+            except (TypeError, ValueError):
+                damage = 0.0
+            systems = u.get("systems")
+            if systems is not None:
+                try:
+                    damage = max(damage, 1.0 - float(systems))
+                except (TypeError, ValueError):
+                    pass
+            context["damage_pct"] = max(0.0, min(1.0, damage)) * 100.0
+        if "under_attack" in needed:
+            context["under_attack"] = self._unit_under_attack(u)
+        if "contact_within_km" in needed:
+            context["hostile_contact_km"] = self._nearest_hostile_contact_km(u)
+        return context
+
+    def _apply_script_rule_action(self, u, rule):
+        action = rule.get("action") if isinstance(rule, dict) else None
+        action = action if isinstance(action, dict) else {}
+        typ = action.get("type")
+        if typ == "emcon":
+            em = u.setdefault("emcon", {"radar": "active", "sonar": "active",
+                                        "oecm": "active"})
+            for key in ("radar", "sonar", "oecm"):
+                value = action.get(key)
+                if value in ("active", "passive"):
+                    em[key] = value
+            self._log(f"{u.get('name')}：控制脚本设置 EMCON "
+                      f"雷达 {em.get('radar')} / 声呐 {em.get('sonar')} / "
+                      f"OECM {em.get('oecm')}", units=[u])
+            if hasattr(self, "map_view"):
+                self.map_view.update()
+            return True
+        if typ == "rtb":
+            home = self._home_xy(u)
+            if not home:
+                self._log(f"{u.get('name')}：控制脚本要求返航，但没有母基地",
+                          units=[u])
+                return False
+            orders = [{"mode": "rtb", "home": home,
+                       "speed_mps": self._default_speed(u)}]
+        elif typ == "hold":
+            orders = [{"mode": "hold"}]
+        elif typ == "auto_engage":
+            orders = [{"mode": "auto_engage",
+                       "max_range_m": self._best_weapon_range(u),
+                       "cooldown_s": 5.0}]
+        elif typ == "patrol":
+            try:
+                radius_km = max(1.0, float(action.get("radius_km", 30.0)))
+            except (TypeError, ValueError):
+                radius_km = 30.0
+            orders = [{"mode": "patrol", "center": list(u["pos"]),
+                       "radius_m": radius_km * 1000.0, "direction": 1.0,
+                       "speed_mps": self._default_speed(u),
+                       "max_range_m": self._best_weapon_range(u),
+                       "cooldown_s": 5.0}]
+        else:
+            self._log(f"{u.get('name')}：控制脚本动作无法执行（{typ or '未知'}）",
+                      units=[u])
+            return False
+        if self._is_group_follower(u):
+            self._detach_group_member(u)
+        self._set_unit_script(u, orders, force=True)
+        return True
+
+    def _process_script_rules(self, u):
+        rules = u.get("script_rules")
+        if not isinstance(rules, list) or not rules:
+            return False
+        context = self._script_rule_context(u, rules)
+        for rule in rules:
+            if not isinstance(rule, dict):
+                continue
+            if not rule.get("enabled", True):
+                rule["active"] = False
+                continue
+            if rule.get("once", True) and rule.get("fired"):
+                continue
+            if not scripting.conditions_match(rule.get("when"), context):
+                rule["active"] = False
+                continue
+            if rule.get("active"):
+                continue
+            applied = self._apply_script_rule_action(u, rule)
+            if applied:
+                if rule.get("once", True):
+                    rule["fired"] = True
+                else:
+                    rule["active"] = True
+                self._log(
+                    f"{u.get('name')}：控制脚本「{rule.get('name') or '未命名'}」触发",
+                    units=[u])
+                self._refresh_info()
+                return True
+            # 动作执行失败也标记，避免每帧重复刷日志。
+            if rule.get("once", True):
+                rule["fired"] = True
+            else:
+                rule["active"] = True
+            return False
+        return False
+
     def _auto_rtb_if_out_of_ammo(self, shooter):
         if not self._unit_ammo_exhausted(shooter):
             return False
@@ -3827,8 +4004,9 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
         lon = float(b["lon"])
         return list(geo.to_xy(lat, lon, self.ref_lat, self.ref_lon))
 
-    def _set_unit_script(self, u: dict, orders: list, mission_id=None):
-        if u is not None and not self._online_can_control(u):
+    def _set_unit_script(self, u: dict, orders: list, mission_id=None,
+                         force=False):
+        if u is not None and not force and not self._online_can_control(u):
             self._log("联机房间：只能操作己方单位", units=[u])
             return
         if u.get("standby") and orders and orders[0].get("mode") != "hold":
@@ -4676,6 +4854,267 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
                   units=[u])
         self._refresh_info()
 
+    def _open_control_script_dialog(self):
+        u = self.selected_unit
+        if u is None:
+            self._log("控制脚本：请先选中一个单位")
+            return
+        if not self._online_can_control(u):
+            self._log("联机房间：只能操作己方单位")
+            return
+        rules = u.setdefault("script_rules", [])
+        if not isinstance(rules, list):
+            rules = []
+            u["script_rules"] = rules
+        dlg = QDialog(self)
+        dlg.setWindowTitle(f"载具控制脚本 · Unit Control Scripts — {u.get('name', '')}")
+        dlg.resize(820, 560)
+        lay = QVBoxLayout(dlg)
+        tip = QLabel(
+            "条件全部满足时执行动作。每 tick 最多触发一条新规则；"
+            "规则按列表从上到下检查；可设“只触发一次”或重复触发。")
+        tip.setWordWrap(True)
+        lay.addWidget(tip)
+        lst = QListWidget()
+        lst.setFont(QFont("Microsoft YaHei UI", 9))
+        lay.addWidget(lst, 1)
+
+        def refresh(select=None):
+            lst.blockSignals(True)
+            lst.clear()
+            for rule in rules:
+                it = QListWidgetItem(scripting.rule_summary(rule))
+                state = ""
+                if rule.get("once", True) and rule.get("fired"):
+                    state = " [已触发]"
+                elif rule.get("active"):
+                    state = " [生效中]"
+                it.setText(it.text() + state)
+                lst.addItem(it)
+            lst.blockSignals(False)
+            if rules and select is not None:
+                lst.setCurrentRow(max(0, min(select, len(rules) - 1)))
+
+        def current_row():
+            return lst.currentRow()
+
+        def add_rule():
+            rule = self._edit_control_script_rule(u)
+            if rule is None:
+                return
+            rules.append(rule)
+            refresh(len(rules) - 1)
+
+        def edit_rule():
+            row = current_row()
+            if row < 0 or row >= len(rules):
+                return
+            rule = self._edit_control_script_rule(u, rules[row])
+            if rule is None:
+                return
+            rules[row] = rule
+            refresh(row)
+
+        def delete_rule():
+            row = current_row()
+            if row < 0 or row >= len(rules):
+                return
+            if QMessageBox.question(
+                    dlg, "删除控制规则",
+                    f"删除规则「{rules[row].get('name') or '未命名'}」？") != QMessageBox.Yes:
+                return
+            rules.pop(row)
+            refresh(min(row, len(rules) - 1))
+
+        def move_rule(delta):
+            row = current_row()
+            other = row + delta
+            if row < 0 or other < 0 or other >= len(rules):
+                return
+            rules[row], rules[other] = rules[other], rules[row]
+            refresh(other)
+
+        lst.itemDoubleClicked.connect(lambda _item: edit_rule())
+        row = QHBoxLayout()
+        for text, fn in (("新增", add_rule), ("编辑", edit_rule),
+                         ("删除", delete_rule), ("上移", lambda: move_rule(-1)),
+                         ("下移", lambda: move_rule(1))):
+            b = QPushButton(text)
+            b.clicked.connect(lambda checked=False, f=fn: f())
+            row.addWidget(b)
+        row.addStretch(1)
+        b_close = QPushButton("关闭")
+        b_close.clicked.connect(dlg.reject)
+        row.addWidget(b_close)
+        lay.addLayout(row)
+        refresh()
+        dlg.exec()
+        self._refresh_info()
+
+    def _edit_control_script_rule(self, u, rule=None):
+        rule = rule if isinstance(rule, dict) else {}
+        when = rule.get("when") if isinstance(rule.get("when"), dict) else {}
+        action = rule.get("action") if isinstance(rule.get("action"), dict) else {}
+        dlg = QDialog(self)
+        dlg.setWindowTitle("编辑控制规则" if rule else "新增控制规则")
+        dlg.resize(560, 680)
+        outer = QVBoxLayout(dlg)
+        scroll = QScrollArea()
+        scroll.setWidgetResizable(True)
+        body = QWidget()
+        form = QFormLayout(body)
+        scroll.setWidget(body)
+        outer.addWidget(scroll, 1)
+
+        def int_or(value, default):
+            try:
+                return int(float(value))
+            except (TypeError, ValueError):
+                return default
+
+        name_edit = QLineEdit(str(rule.get("name") or ""))
+        name_edit.setPlaceholderText("如：低油返航 / 发现敌机自动交战")
+        form.addRow("名称", name_edit)
+        enabled_cb = QCheckBox("启用")
+        enabled_cb.setChecked(bool(rule.get("enabled", True)))
+        once_cb = QCheckBox("只触发一次")
+        once_cb.setChecked(bool(rule.get("once", True)))
+        form.addRow(enabled_cb, once_cb)
+        form.addRow(QLabel("<b>条件（全部满足）</b>"))
+
+        fuel_cb = QCheckBox("燃油低于")
+        fuel_spin = QSpinBox()
+        fuel_spin.setRange(0, 100)
+        fuel_spin.setSuffix("%")
+        fuel_spin.setValue(int_or(when.get("fuel_below_pct"), 20))
+        fuel_cb.setChecked("fuel_below_pct" in when)
+        form.addRow(fuel_cb, fuel_spin)
+        ammo_cb = QCheckBox("弹药低于")
+        ammo_spin = QSpinBox()
+        ammo_spin.setRange(0, 100)
+        ammo_spin.setSuffix("%")
+        ammo_spin.setValue(int_or(when.get("ammo_below_pct"), 20))
+        ammo_cb.setChecked("ammo_below_pct" in when)
+        form.addRow(ammo_cb, ammo_spin)
+        dmg_cb = QCheckBox("损伤高于")
+        dmg_spin = QSpinBox()
+        dmg_spin.setRange(0, 100)
+        dmg_spin.setSuffix("%")
+        dmg_spin.setValue(int_or(when.get("damage_above_pct"), 75))
+        dmg_cb.setChecked("damage_above_pct" in when)
+        form.addRow(dmg_cb, dmg_spin)
+        attack_cb = QCheckBox("正在受到攻击")
+        attack_cb.setChecked(bool(when.get("under_attack", False)))
+        form.addRow(attack_cb)
+        contact_cb = QCheckBox("发现敌对接触且距离 ≤")
+        contact_spin = QSpinBox()
+        contact_spin.setRange(1, 2000)
+        contact_spin.setSuffix(" km")
+        contact_spin.setValue(int_or(when.get("contact_within_km"), 300))
+        contact_cb.setChecked("contact_within_km" in when)
+        form.addRow(contact_cb, contact_spin)
+        time_cb = QCheckBox("想定时间 ≥")
+        time_spin = QSpinBox()
+        time_spin.setRange(1, 1440)
+        time_spin.setSuffix(" 分钟")
+        time_spin.setValue(int_or(when.get("time_after_min"), 30))
+        time_cb.setChecked("time_after_min" in when)
+        form.addRow(time_cb, time_spin)
+        for cb, spin in ((fuel_cb, fuel_spin), (ammo_cb, ammo_spin),
+                         (dmg_cb, dmg_spin), (contact_cb, contact_spin),
+                         (time_cb, time_spin)):
+            spin.setEnabled(cb.isChecked())
+            cb.toggled.connect(spin.setEnabled)
+
+        form.addRow(QLabel("<b>动作</b>"))
+        action_combo = QComboBox()
+        for label, typ in (("自动返航", "rtb"), ("原地待命", "hold"),
+                           ("自动交战", "auto_engage"),
+                           ("当前点巡逻", "patrol"),
+                           ("设置 EMCON", "emcon")):
+            action_combo.addItem(label, typ)
+        idx = action_combo.findData(action.get("type") or "auto_engage")
+        if idx >= 0:
+            action_combo.setCurrentIndex(idx)
+        form.addRow("动作", action_combo)
+        patrol_spin = QSpinBox()
+        patrol_spin.setRange(1, 1000)
+        patrol_spin.setSuffix(" km")
+        try:
+            patrol_spin.setValue(int(action.get("radius_km", 30)))
+        except (TypeError, ValueError):
+            patrol_spin.setValue(30)
+        form.addRow("巡逻半径", patrol_spin)
+        emcon_controls = {}
+        for key, label in (("radar", "雷达"), ("sonar", "声呐"),
+                           ("oecm", "OECM")):
+            cb = QComboBox()
+            if key == "oecm":
+                cb.addItem("开机", "active")
+                cb.addItem("关机", "passive")
+            else:
+                cb.addItem("主动", "active")
+                cb.addItem("被动", "passive")
+            idx = cb.findData(action.get(key, "active"))
+            if idx >= 0:
+                cb.setCurrentIndex(idx)
+            form.addRow(f"EMCON {label}", cb)
+            emcon_controls[key] = cb
+
+        def sync_action_fields():
+            typ = action_combo.currentData()
+            patrol_spin.setEnabled(typ == "patrol")
+            for cb in emcon_controls.values():
+                cb.setEnabled(typ == "emcon")
+
+        action_combo.currentIndexChanged.connect(sync_action_fields)
+        sync_action_fields()
+
+        buttons = QDialogButtonBox(QDialogButtonBox.Ok | QDialogButtonBox.Cancel)
+
+        def accept_rule():
+            if not any(cb.isChecked() for cb in (
+                    fuel_cb, ammo_cb, dmg_cb, attack_cb,
+                    contact_cb, time_cb)):
+                QMessageBox.warning(dlg, "控制规则", "至少选择一个触发条件。")
+                return
+            dlg.accept()
+
+        buttons.accepted.connect(accept_rule)
+        buttons.rejected.connect(dlg.reject)
+        outer.addWidget(buttons)
+        if dlg.exec() != QDialog.Accepted:
+            return None
+        when_out = {}
+        if fuel_cb.isChecked():
+            when_out["fuel_below_pct"] = int(fuel_spin.value())
+        if ammo_cb.isChecked():
+            when_out["ammo_below_pct"] = int(ammo_spin.value())
+        if dmg_cb.isChecked():
+            when_out["damage_above_pct"] = int(dmg_spin.value())
+        if attack_cb.isChecked():
+            when_out["under_attack"] = True
+        if contact_cb.isChecked():
+            when_out["contact_within_km"] = int(contact_spin.value())
+        if time_cb.isChecked():
+            when_out["time_after_min"] = int(time_spin.value())
+        typ = action_combo.currentData()
+        action_out = {"type": typ}
+        if typ == "patrol":
+            action_out["radius_km"] = float(patrol_spin.value())
+        elif typ == "emcon":
+            for key, cb in emcon_controls.items():
+                action_out[key] = cb.currentData()
+        return {
+            "name": name_edit.text().strip() or "未命名规则",
+            "enabled": enabled_cb.isChecked(),
+            "once": once_cb.isChecked(),
+            "when": when_out,
+            "action": action_out,
+            "fired": False,
+            "active": False,
+        }
+
     def _open_unit_log_window(self):
         obj = self._window_target()
         if obj is None:
@@ -4855,6 +5294,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
                                 "sub": "free", "land": "free"})
         inst.setdefault("roe", "free")
         inst.setdefault("wra", engagement.default_wra())
+        inst.setdefault("script_rules", [])
         inst["uid"] = f"{inst.get('id')}#{len(self.deployed_units)}"
         return inst
 
