@@ -72,11 +72,29 @@ def target_height_m(target: dict) -> float:
     return float(alt) if alt is not None else 0.0
 
 
+def _emcon_allows(unit: dict, kind: str) -> bool:
+    """当前 EMCON/静默状态是否允许这种传感器工作。
+
+    IF DAY 的传感器数据还没有统一的“主动/被动”字段，因此这里做最小但明确的约束：
+    - 雷达：只有主动且未静默时探测；被动雷达不发射，不能发现目标。
+    - 声呐：静默时关闭；被动声呐仍可监听，不因被动模式被禁用。
+    - ESM/红外：被动接收，保持可用。
+    """
+    if kind in ("radar", "sonar") and unit.get("silent"):
+        return False
+    if kind == "radar":
+        emcon = unit.get("emcon") or {}
+        return str(emcon.get("radar", "active") or "active") != "passive"
+    return True
+
+
 def sensor_detects(unit: dict, target: dict, ring: dict, distance_m: float) -> bool:
     """unit 的这个传感器能否在 distance_m 处发现 target。"""
     kind = ring.get("kind")
     ref = float(ring.get("range_m", 0.0))
     if ref <= 0.0 or distance_m > ref:
+        return False
+    if not _emcon_allows(unit, kind):
         return False
     if kind == "radar":
         eff = effective_radar_range_m(ref, antenna_height_m(unit),

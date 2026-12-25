@@ -25,22 +25,15 @@ tick(unit, dt, contacts=()) 返回事件列表：
 
 from __future__ import annotations
 
-import json
 import math
-import pathlib
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-DATA = ROOT / "data"
+from sim import engagement
 
 ARRIVE_M = 1500.0
 
 
 def _load_weapons():
-    out = {}
-    for p in sorted(DATA.glob("weapons*.json")):
-        for w in json.loads(p.read_text(encoding="utf-8")):
-            out[w["id"]] = w
-    return out
+    return engagement.weapon_catalog()
 
 
 def _dist(a, b):
@@ -77,13 +70,6 @@ SHIP_CATS = {"carrier", "cruiser", "destroyer", "frigate", "corvette",
              "missile_boat", "amphibious", "submarine", "auxiliary_supply",
              "hospital", "salvage", "submarine_support", "minesweeper",
              "training"}
-_WEAPON_KINDS = {
-    "air": ["aam", "sam"],
-    "sub": ["torpedo", "asroc"],
-    "ship": ["asm", "cruise_missile", "sam"],
-    "ground": ["atgm", "bomb", "gun", "rocket", "cruise_missile", "sam"],
-    "unknown": [],
-}
 
 # 自动攻击（auto_engage / patrol / follow / 自动防空）对同一目标的最大攻击次数。
 # 一次“批次”最多 4 发；打满后优先把剩余自动攻击弹药分配给下一个目标。
@@ -123,30 +109,19 @@ def record_auto_attack(unit, target_id):
     counts[tid] = int(counts.get(tid, 0) or 0) + 1
 
 
-def _target_domain(cat):
-    if cat in AIR_CATS:
-        return "air"
-    if cat == "submarine":
-        return "sub"
-    if cat in SHIP_CATS:
-        return "ship"
-    if cat in ("sam", "ground_vehicle", "coastal_battery"):
-        return "ground"
-    return "unknown"
-
-
 def _auto_engage_step(unit, contacts, max_range, sc, dt, cooldown_s, events,
                       target_categories=None):
-    """对最近的可探测敌对接触开火（供 auto_engage / patrol / follow 共用）。
+    """自动交战：按 ROE/WCS/武器包线选目标并开火（供 patrol/auto_engage/follow 共用）。
 
-    target_categories 非空时只对指定类别的接触开火（例如反潜只打潜艇）。
-    武器选择优先匹配目标域（air/sub/ship/ground），不匹配则退到任意在射程内的武器。
+    目标顺序：明确敌对优先于不明目标，再按距离；批次进行中优先保持当前目标。
+    找不到“目标 + 可用武器”的组合时不跨域兜底，避免用对地弹打飞机之类的错误。
     """
     if sc.get("cooldown_s", 0.0) > 0.0:
         sc["cooldown_s"] = max(0.0, sc["cooldown_s"] - dt)
         return
+
     def usable(c):
-        if not c.get("hostile", False) or c.get("dead", False):
+        if c is None or c.get("dead") or c.get("is_base"):
             return False
         if c.get("detected", True) is False:
             return False
@@ -154,56 +129,49 @@ def _auto_engage_step(unit, contacts, max_range, sc, dt, cooldown_s, events,
             return False
         if not auto_attack_allowed(unit, c.get("id")):
             return False
+        if not engagement.engage_allowed(unit, c):
+            return False
         return _dist(unit["pos"], c["pos"]) <= max_range
 
     # 一个目标累计打满一批（4 发）后，优先切换到下一个目标。
     # 在批次进行中锁定当前目标，避免因为另一个目标更近而半途转移。
     best = None
     best_d = 1e18
+    chosen = None
     batch_id = sc.get("auto_batch_target")
     if batch_id:
         for c in contacts:
-            if c.get("id") == batch_id and usable(c):
-                best = c
-                best_d = _dist(unit["pos"], c["pos"])
-                break
-    if best is None:
-        sc.pop("auto_batch_target", None)
-        for c in contacts:
-            if not usable(c):
+            if c.get("id") != batch_id or not usable(c):
                 continue
             d = _dist(unit["pos"], c["pos"])
-            if d < best_d:
+            chosen = engagement.choose_weapon(unit, c, d)
+            if chosen is not None:
                 best, best_d = c, d
+            break
+        if best is None:
+            sc.pop("auto_batch_target", None)
+
     if best is None:
+        candidates = [c for c in contacts if usable(c)]
+        candidates.sort(key=lambda c: (
+            engagement.target_priority_rank(c),
+            _dist(unit["pos"], c["pos"]),
+        ))
+        for c in candidates:
+            d = _dist(unit["pos"], c["pos"])
+            chosen = engagement.choose_weapon(unit, c, d)
+            if chosen is not None:
+                best, best_d = c, d
+                break
+    if best is None or chosen is None:
+        sc.pop("auto_batch_target", None)
         return
+
     sc["auto_batch_target"] = best.get("id")
     unit["target"] = best.get("id")
     dx = best["pos"][0] - unit["pos"][0]
     dy = best["pos"][1] - unit["pos"][1]
     unit["heading_deg"] = math.degrees(math.atan2(dx, dy)) % 360.0
-    preferred = _WEAPON_KINDS.get(_target_domain(best.get("category", "")), [])
-    weapons = unit.get("weapons", [])
-    wdata = _load_weapons()
-    chosen = None
-    fallback = None
-    for w in weapons:
-        wid = w.get("weapon")
-        if not wid or int(w.get("count", 0)) <= 0:
-            continue
-        wd = wdata.get(wid)
-        if not wd or best_d > float(wd.get("range_max_m", 0.0)):
-            continue
-        if wd.get("kind") in preferred:
-            chosen = (wid, wd)
-            break
-        if fallback is None:
-            fallback = (wid, wd)
-    if chosen is None:
-        chosen = fallback
-    if chosen is None:
-        sc.pop("auto_batch_target", None)
-        return
     events.append({"type": "fire", "unit": unit.get("uid") or unit.get("id"),
                    "weapon": chosen[0], "target": best.get("id"),
                    "range_m": best_d, "auto": True})

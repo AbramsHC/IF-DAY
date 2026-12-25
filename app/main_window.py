@@ -22,7 +22,7 @@ from PySide6.QtWidgets import (QMainWindow, QDockWidget, QListWidget,
 
 from app.tile_map import TileMapView
 from app.overview_map import OverviewMap
-from sim import geo, behavior, detect
+from sim import geo, behavior, detect, engagement
 from sim import infra, coastline, aircombat
 from sim.domains import target_domain, weapon_domains, domains_label
 from sim import base as basemod
@@ -2605,17 +2605,20 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
             d = geo.haversine_m(float(unit["lat"]), float(unit["lon"]),
                                 float(o["lat"]), float(o["lon"]))
             mark = getattr(self, "contact_marks", {}).get(o.get("uid"))
-            if mark == "hostile":
-                hostile = True
-            elif mark in ("friendly", "unknown"):
-                hostile = False
+            if mark in ("hostile", "friendly", "unknown"):
+                classification = mark
             else:
-                hostile = o.get("nation") != unit.get("nation")
+                classification = ("hostile" if o.get("nation") != unit.get("nation")
+                                  else "friendly")
+            hostile = classification == "hostile"
             out.append({
                 "id": o.get("uid"),
                 "pos": o["pos"],
                 "category": o.get("category", ""),
                 "hostile": hostile,
+                "classification": classification,
+                "alt_m": o.get("alt_m"),
+                "speed_mps": o.get("speed_mps"),
                 "dead": o.get("state") in ("dead", "disabled"),
                 "detected": detect.unit_detects(
                     unit, o, unit.get("_sensor_rings", []), d),
@@ -2625,12 +2628,12 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
             if b.get("nation") == unit.get("nation"):
                 continue
             mark = getattr(self, "contact_marks", {}).get(b.get("id"))
-            if mark == "hostile":
-                hostile = True
-            elif mark in ("friendly", "unknown"):
-                hostile = False
+            if mark in ("hostile", "friendly", "unknown"):
+                classification = mark
             else:
-                hostile = b.get("nation") != unit.get("nation")
+                classification = ("hostile" if b.get("nation") != unit.get("nation")
+                                  else "friendly")
+            hostile = classification == "hostile"
             bx, by = geo.to_xy(float(b.get("lat", 0.0)), float(b.get("lon", 0.0)),
                                self.ref_lat, self.ref_lon)
             out.append({
@@ -2638,6 +2641,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
                 "pos": [bx, by],
                 "category": "base",
                 "hostile": hostile,
+                "classification": classification,
                 "dead": b.get("state") in ("dead", "disabled"),
                 "detected": False,
                 "is_base": True,
@@ -2645,17 +2649,17 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
             for st in b.get("subtargets") or []:
                 sid = st.get("id")
                 smark = getattr(self, "contact_marks", {}).get(sid)
-                if smark == "hostile":
-                    shostile = True
-                elif smark in ("friendly", "unknown"):
-                    shostile = False
+                if smark in ("hostile", "friendly", "unknown"):
+                    sclassification = smark
                 else:
-                    shostile = hostile
+                    sclassification = classification
+                shostile = sclassification == "hostile"
                 out.append({
                     "id": sid,
                     "pos": st.get("pos") or [bx, by],
                     "category": "facility",
                     "hostile": shostile,
+                    "classification": sclassification,
                     "dead": st.get("state") in ("dead", "disabled"),
                     "detected": False,
                     "is_base": True,
@@ -2669,6 +2673,8 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
         for u in self.deployed_units:
             if u.get("standby"):
                 continue
+            if self._auto_withdraw_if_needed(u):
+                changed = True
             if self._is_group_follower(u):
                 # 非组长编队成员不执行独立脚本，由队形跟随逻辑统一带动。
                 continue
@@ -3288,19 +3294,12 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
         return fired
 
     def _unit_ammo_exhausted(self, u) -> bool:
-        """仅空中载具：所有挂载武器都打空时视为弹药耗尽。"""
-        if u is None or u.get("category") not in basemod.AIR_CATS:
+        """空中/水面载具：所有挂载武器都打空时视为弹药耗尽。"""
+        if u is None:
             return False
-        weapons = u.get("weapons") or []
-        if not weapons:
+        if u.get("category") not in (basemod.AIR_CATS | basemod.SHIP_CATS):
             return False
-        for w in weapons:
-            try:
-                if int(w.get("count", 0) or 0) > 0:
-                    return False
-            except (TypeError, ValueError):
-                continue
-        return True
+        return engagement.ammo_exhausted(u)
 
     def _detach_group_member(self, u):
         """把弹药耗尽、准备返航的组员从编队中移出，避免被队形带回。"""
@@ -3317,6 +3316,45 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
             self._refresh_group_list()
         if hasattr(self, "_refresh_info"):
             self._refresh_info()
+
+    def _auto_withdraw_if_needed(self, u):
+        """低燃油/重损时自动脱离当前脚本并返航（空中/水面载具）。"""
+        if u is None or u.get("standby"):
+            return False
+        if u.get("state") in ("dead", "disabled"):
+            return False
+        if u.get("category") not in (basemod.AIR_CATS | basemod.SHIP_CATS):
+            return False
+        if not u.get("script"):
+            return False
+        if not self._online_can_control(u):
+            return False
+        reason = engagement.withdraw_reason(u)
+        if not reason:
+            return False
+        sc = u.get("script") or {}
+        orders = sc.get("orders") or []
+        idx = int(sc.get("index", 0) or 0)
+        if u.get("state") == "rtb" or (
+                idx < len(orders)
+                and isinstance(orders[idx], dict)
+                and orders[idx].get("mode") == "rtb"):
+            return False
+        home = self._home_xy(u)
+        if not home:
+            return False
+        if self._is_group_follower(u):
+            self._detach_group_member(u)
+        self._set_unit_script(
+            u, [{"mode": "rtb", "home": home,
+                 "speed_mps": self._default_speed(u)}])
+        text = "燃油低" if reason == "low_fuel" else "损伤严重"
+        base = self._base_by_id(u.get("home_base"))
+        self._log(
+            f"{u.get('name')}：{text}，自动脱离返航"
+            + (f" → {base.get('name')}" if base else ""),
+            units=[u])
+        return True
 
     def _auto_rtb_if_out_of_ammo(self, shooter):
         if not self._unit_ammo_exhausted(shooter):
