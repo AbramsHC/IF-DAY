@@ -21,7 +21,7 @@ from PySide6.QtWidgets import (QCheckBox, QComboBox, QDialog, QDialogButtonBox,
                                QListWidgetItem, QPushButton, QTextEdit,
                                QTreeWidget, QTreeWidgetItem, QVBoxLayout)
 
-from sim import geo, detect
+from sim import geo, detect, engagement
 
 CONTACT_LABEL = {"friendly": "友方", "hostile": "敌方", "unknown": "不明"}
 CONTACT_COLOR = {"friendly": "#8fc76b", "hostile": "#d17e7e",
@@ -199,7 +199,7 @@ class DataUIMixin:
                 f"对潜 {DOCTRINE_LABEL.get(viewer_wcs.get('sub'), viewer_wcs.get('sub', '—'))} · "
                 f"对陆 {DOCTRINE_LABEL.get(viewer_wcs.get('land'), viewer_wcs.get('land', '—'))}　"
                 f"ROE {DOCTRINE_LABEL.get(roe, roe or '—')}　"
-                f"WRA：继承单位 WCS/ROE<br>"
+                f"WRA {engagement.wra_summary(viewer)}<br>"
                 f"接触 {len(rows)} 个（敌 {counts['hostile']} / 友 {counts['friendly']} / 不明 {counts['unknown']}）"
                 f"　过滤：{flt_txt}　（BDI = 方位/距离/识别）"
                 f"　双击敌方接触：全部武器打击")

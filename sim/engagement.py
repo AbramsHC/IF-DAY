@@ -27,7 +27,13 @@ AUTO_RTB_FUEL_BELOW = 0.20
 AUTO_RTB_DAMAGE_AT_OR_ABOVE = 0.75
 
 _WCS_BY_DOMAIN = {"air": "air", "ship": "surface", "sub": "sub", "ground": "land"}
+_HUMAN_DOMAIN = {"air": "对空", "surface": "对海", "sub": "对潜", "land": "对陆"}
 _WEAPON_CATALOG = None
+
+# WRA-lite 的默认值。高级 CMO WRA 的不可逃逸区、目标防御值等暂不实现。
+DEFAULT_WRA_MAX_RANGE_PCT = 1.0
+DEFAULT_WRA_SALVO = 4
+DEFAULT_WRA_MAX_SALVO = 8
 
 
 def weapon_catalog():
@@ -40,6 +46,58 @@ def weapon_catalog():
                 out[w["id"]] = w
         _WEAPON_CATALOG = out
     return _WEAPON_CATALOG
+
+
+def default_wra():
+    """返回一个全新的默认 WRA-lite 字典。"""
+    return {
+        key: {
+            "max_range_pct": DEFAULT_WRA_MAX_RANGE_PCT,
+            "salvo": DEFAULT_WRA_SALVO,
+        }
+        for key in ("air", "surface", "sub", "land")
+    }
+
+
+def _wra_value(unit, key):
+    raw = (unit or {}).get("wra") or {}
+    cfg = raw.get(key) if isinstance(raw, dict) else None
+    if not isinstance(cfg, dict):
+        cfg = {}
+    try:
+        pct = float(cfg.get("max_range_pct", DEFAULT_WRA_MAX_RANGE_PCT))
+    except (TypeError, ValueError):
+        pct = DEFAULT_WRA_MAX_RANGE_PCT
+    try:
+        salvo = int(cfg.get("salvo", DEFAULT_WRA_SALVO))
+    except (TypeError, ValueError):
+        salvo = DEFAULT_WRA_SALVO
+    return {
+        "max_range_pct": max(0.1, min(1.0, pct)),
+        "salvo": max(1, min(DEFAULT_WRA_MAX_SALVO, salvo)),
+    }
+
+
+def wra_for(unit, contact):
+    """按目标域取单位 WRA-lite 配置。当前为 unit 级，默认 100% / 4 发。"""
+    key = _WCS_BY_DOMAIN.get(domains.target_domain(
+        contact or {}, is_base=bool((contact or {}).get("is_base"))))
+    if key is None:
+        return {
+            "max_range_pct": DEFAULT_WRA_MAX_RANGE_PCT,
+            "salvo": DEFAULT_WRA_SALVO,
+        }
+    return _wra_value(unit, key)
+
+
+def wra_summary(unit):
+    """供界面显示的一行 WRA 概要。"""
+    parts = []
+    for key in ("air", "surface", "sub", "land"):
+        cfg = _wra_value(unit, key)
+        parts.append(
+            f"{_HUMAN_DOMAIN[key]} {int(cfg['max_range_pct'] * 100)}%/{cfg['salvo']}发")
+    return " · ".join(parts)
 
 
 def contact_classification(contact):
@@ -55,9 +113,20 @@ def contact_classification(contact):
     return "hostile" if (contact or {}).get("hostile") else "friendly"
 
 
-def target_priority_rank(contact):
-    """自动攻击的粗优先级：先打明确敌对，再打不明目标。"""
-    return 0 if contact_classification(contact) == "hostile" else 1
+def target_priority_rank(contact, priority_target=None):
+    """自动攻击的粗优先级。
+
+    0 显式优先目标 / 1 正在攻击我方的单位 / 2 明确敌对 / 3 不明。
+    不明目标仍需通过 engage_allowed 的 free/free 检查。
+    """
+    cid = (contact or {}).get("id")
+    if priority_target is not None and str(cid) == str(priority_target):
+        return 0
+    if (contact or {}).get("threat"):
+        return 1
+    if contact_classification(contact) == "hostile":
+        return 2
+    return 3
 
 
 def wcs_for_contact(unit, contact):
@@ -116,6 +185,7 @@ def weapon_can_engage(unit, contact, distance_m, wid, wd):
     distance = float(distance_m or 0.0)
     rmin = float(wd.get("range_min_m", 0.0) or 0.0)
     rmax = float(wd.get("range_max_m", 0.0) or 0.0)
+    rmax *= float(wra_for(unit, contact).get("max_range_pct", 1.0))
     if distance < rmin or distance > rmax:
         return False
 

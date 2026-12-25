@@ -7,7 +7,14 @@ import unittest
 from sim import behavior, detect, engagement
 
 
-def _unit(*, roe="free", wcs=None, weapons=None):
+def _unit(*, roe="free", wcs=None, weapons=None, wra=None, priority_target=None):
+    order = {
+        "mode": "auto_engage",
+        "max_range_m": 250000.0,
+        "cooldown_s": 0.0,
+    }
+    if priority_target:
+        order["priority_target"] = priority_target
     return {
         "id": "u1",
         "uid": "u1",
@@ -18,29 +25,24 @@ def _unit(*, roe="free", wcs=None, weapons=None):
         "fuel": 1.0,
         "damage": 0.0,
         "weapons": weapons or [{"weapon": "pl_15", "count": 4}],
-        "script": {
-            "orders": [{
-                "mode": "auto_engage",
-                "max_range_m": 250000.0,
-                "cooldown_s": 0.0,
-            }],
-            "index": 0,
-        },
+        "script": {"orders": [order], "index": 0},
         "roe": roe,
         "wcs": wcs or {
             "air": "free", "surface": "free", "sub": "free", "land": "free"
         },
+        "wra": wra or engagement.default_wra(),
     }
 
 
 def _contact(*, category="fighter", distance=50000.0,
-             classification="hostile", contact_id="c1"):
+             classification="hostile", contact_id="c1", threat=False):
     return {
         "id": contact_id,
         "pos": [distance, 0.0],
         "category": category,
         "classification": classification,
         "hostile": classification == "hostile",
+        "threat": threat,
         "dead": False,
         "detected": True,
         "alt_m": 8000.0,
@@ -126,6 +128,57 @@ class AutoEngagementTests(unittest.TestCase):
         events = behavior.tick(unit, 1.0, contacts)
         self.assertTrue(events and events[0]["type"] == "fire")
         self.assertEqual(events[0]["target"], "c2")
+
+    def test_wra_max_range_pct_limits_auto_fire(self):
+        wra = engagement.default_wra()
+        wra["air"]["max_range_pct"] = 0.5
+        unit = _unit(wra=wra)
+        events = behavior.tick(unit, 1.0, [_contact(distance=150000.0)])
+        self.assertEqual(events, [])
+
+        unit = _unit(wra=wra)
+        events = behavior.tick(unit, 1.0, [_contact(distance=50000.0)])
+        self.assertTrue(events and events[0]["type"] == "fire")
+
+    def test_wra_salvo_limits_shots_per_target(self):
+        wra = engagement.default_wra()
+        wra["air"]["salvo"] = 2
+        unit = _unit(wra=wra)
+        contact = _contact()
+        self.assertTrue(behavior.tick(unit, 1.0, [contact]))
+        self.assertTrue(behavior.tick(unit, 1.0, [contact]))
+        self.assertEqual(behavior.tick(unit, 1.0, [contact]), [])
+
+    def test_threat_target_is_prioritized(self):
+        unit = _unit()
+        contacts = [
+            _contact(contact_id="c1", distance=10000.0),
+            _contact(contact_id="c2", distance=50000.0, threat=True),
+        ]
+        events = behavior.tick(unit, 1.0, contacts)
+        self.assertTrue(events and events[0]["type"] == "fire")
+        self.assertEqual(events[0]["target"], "c2")
+
+    def test_explicit_priority_target_is_prioritized(self):
+        unit = _unit(priority_target="c2")
+        contacts = [
+            _contact(contact_id="c1", distance=10000.0),
+            _contact(contact_id="c2", distance=50000.0),
+        ]
+        events = behavior.tick(unit, 1.0, contacts)
+        self.assertTrue(events and events[0]["type"] == "fire")
+        self.assertEqual(events[0]["target"], "c2")
+
+    def test_target_priority_rank_order(self):
+        self.assertEqual(
+            engagement.target_priority_rank({"id": "a", "threat": True}), 1)
+        self.assertEqual(
+            engagement.target_priority_rank({"id": "a", "hostile": True}), 2)
+        self.assertEqual(
+            engagement.target_priority_rank({"id": "a", "classification": "unknown"}), 3)
+        self.assertEqual(
+            engagement.target_priority_rank(
+                {"id": "a", "hostile": True}, priority_target="a"), 0)
 
 
 class DetectionTests(unittest.TestCase):

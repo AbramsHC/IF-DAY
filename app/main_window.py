@@ -297,6 +297,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
                 inst.setdefault("wcs", {"air": "free", "surface": "free",
                                         "sub": "free", "land": "free"})
                 inst.setdefault("roe", "free")
+                inst.setdefault("wra", engagement.default_wra())
                 deployed.append(inst)
         for i, inst in enumerate(deployed):
             inst["uid"] = f"{inst.get('id')}#{i}"
@@ -386,6 +387,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
             b.setdefault("wcs", {"air": "free", "surface": "free",
                                  "sub": "free", "land": "free"})
             b.setdefault("roe", "free")
+            b.setdefault("wra", engagement.default_wra())
             if "subtargets" not in b:
                 b["subtargets"] = self._make_base_subtargets(b)
                 continue
@@ -2599,6 +2601,15 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
 
     def _contacts_for(self, unit: dict) -> list:
         out = []
+        target_ids = {unit.get("uid")}
+        group = self._group_of(unit)
+        if group:
+            target_ids.update(group.get("members") or [])
+        threat_ids = {
+            p.get("shooter_uid")
+            for p in (getattr(self, "projectiles", None) or [])
+            if p.get("target_uid") in target_ids and not p.get("intercepted")
+        }
         for o in self.deployed_units:
             if o is unit or o.get("standby"):
                 continue
@@ -2619,6 +2630,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
                 "classification": classification,
                 "alt_m": o.get("alt_m"),
                 "speed_mps": o.get("speed_mps"),
+                "threat": o.get("uid") in threat_ids,
                 "dead": o.get("state") in ("dead", "disabled"),
                 "detected": detect.unit_detects(
                     unit, o, unit.get("_sensor_rings", []), d),
@@ -3253,7 +3265,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
                 if not self._ad_is_hostile(system, t):
                     continue
                 target_id = t.get("uid") or t.get("id")
-                if not behavior.auto_attack_allowed(system, target_id):
+                if not behavior.auto_attack_allowed(system, target_id, t):
                     continue
                 d = geo.haversine_m(
                     float(system.get("lat", 0.0)),
@@ -4620,6 +4632,31 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
         if idx >= 0:
             roe_cb.setCurrentIndex(idx)
         form.addRow("开火规则 ROE", roe_cb)
+        form.addRow(QLabel("<b>WRA · 自动交战</b>"))
+        wra = u.get("wra") if isinstance(u.get("wra"), dict) else engagement.default_wra()
+        wra_pcts = {}
+        wra_salvos = {}
+        for key, label in (("air", "对空"), ("surface", "对海"),
+                           ("sub", "对潜"), ("land", "对陆")):
+            cfg = wra.get(key) if isinstance(wra.get(key), dict) else {}
+            pct = QSpinBox()
+            pct.setRange(10, 100)
+            pct.setSuffix("%")
+            try:
+                pct.setValue(int(round(float(cfg.get("max_range_pct", 1.0)) * 100)))
+            except (TypeError, ValueError):
+                pct.setValue(100)
+            salvo = QSpinBox()
+            salvo.setRange(1, engagement.DEFAULT_WRA_MAX_SALVO)
+            salvo.setSuffix(" 发")
+            try:
+                salvo.setValue(int(cfg.get("salvo", 4)))
+            except (TypeError, ValueError):
+                salvo.setValue(4)
+            wra_pcts[key] = pct
+            wra_salvos[key] = salvo
+            form.addRow(f"WRA {label} 最大射程", pct)
+            form.addRow(f"WRA {label} 每目标自动发数", salvo)
         buttons = QDialogButtonBox(QDialogButtonBox.Ok | QDialogButtonBox.Cancel)
         buttons.accepted.connect(dlg.accept)
         buttons.rejected.connect(dlg.reject)
@@ -4628,7 +4665,15 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
             return
         u["wcs"] = {k: cb.currentData() for k, cb in combos.items()}
         u["roe"] = roe_cb.currentData()
-        self._log(f"{u.get('name')}：条令已更新（ROE {roe_cb.currentText()}）", units=[u])
+        u["wra"] = {
+            key: {
+                "max_range_pct": wra_pcts[key].value() / 100.0,
+                "salvo": wra_salvos[key].value(),
+            }
+            for key in ("air", "surface", "sub", "land")
+        }
+        self._log(f"{u.get('name')}：条令与 WRA 已更新（ROE {roe_cb.currentText()}）",
+                  units=[u])
         self._refresh_info()
 
     def _open_unit_log_window(self):
@@ -4809,6 +4854,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
         inst.setdefault("wcs", {"air": "free", "surface": "free",
                                 "sub": "free", "land": "free"})
         inst.setdefault("roe", "free")
+        inst.setdefault("wra", engagement.default_wra())
         inst["uid"] = f"{inst.get('id')}#{len(self.deployed_units)}"
         return inst
 

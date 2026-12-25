@@ -79,8 +79,17 @@ AUTO_ATTACK_LIMIT_AIR = AUTO_ATTACK_BATCH_SIZE
 AUTO_ATTACK_LIMIT_SURFACE_GROUND = AUTO_ATTACK_BATCH_SIZE
 
 
-def auto_attack_limit(unit):
-    """单个自动攻击目标可承受的自动攻击批次上限（每批最多 4 发）。"""
+def auto_attack_limit(unit, target=None):
+    """单个自动攻击目标的自动攻击批次上限。
+
+    默认每目标 4 发；WRA-lite 的 salvo 可按目标域覆盖。
+    """
+    if target is not None:
+        try:
+            return int(engagement.wra_for(unit, target).get(
+                "salvo", AUTO_ATTACK_BATCH_SIZE))
+        except (TypeError, ValueError):
+            pass
     return AUTO_ATTACK_BATCH_SIZE
 
 
@@ -94,11 +103,12 @@ def auto_attack_counts(unit):
     return counts
 
 
-def auto_attack_allowed(unit, target_id):
+def auto_attack_allowed(unit, target_id, target=None):
     if not target_id:
         return True
     counts = auto_attack_counts(unit)
-    return int(counts.get(str(target_id), 0) or 0) < auto_attack_limit(unit)
+    return (int(counts.get(str(target_id), 0) or 0)
+            < auto_attack_limit(unit, target))
 
 
 def record_auto_attack(unit, target_id):
@@ -110,11 +120,11 @@ def record_auto_attack(unit, target_id):
 
 
 def _auto_engage_step(unit, contacts, max_range, sc, dt, cooldown_s, events,
-                      target_categories=None):
+                      target_categories=None, priority_target=None):
     """自动交战：按 ROE/WCS/武器包线选目标并开火（供 patrol/auto_engage/follow 共用）。
 
-    目标顺序：明确敌对优先于不明目标，再按距离；批次进行中优先保持当前目标。
-    找不到“目标 + 可用武器”的组合时不跨域兜底，避免用对地弹打飞机之类的错误。
+    目标顺序：显式优先目标 > 正在攻击我方的单位 > 明确敌对 > 不明，再按距离。
+    批次进行中优先保持当前目标；找不到“目标 + 可用武器”的组合时不跨域兜底。
     """
     if sc.get("cooldown_s", 0.0) > 0.0:
         sc["cooldown_s"] = max(0.0, sc["cooldown_s"] - dt)
@@ -127,7 +137,7 @@ def _auto_engage_step(unit, contacts, max_range, sc, dt, cooldown_s, events,
             return False
         if target_categories and c.get("category") not in target_categories:
             return False
-        if not auto_attack_allowed(unit, c.get("id")):
+        if not auto_attack_allowed(unit, c.get("id"), c):
             return False
         if not engagement.engage_allowed(unit, c):
             return False
@@ -154,7 +164,7 @@ def _auto_engage_step(unit, contacts, max_range, sc, dt, cooldown_s, events,
     if best is None:
         candidates = [c for c in contacts if usable(c)]
         candidates.sort(key=lambda c: (
-            engagement.target_priority_rank(c),
+            engagement.target_priority_rank(c, priority_target),
             _dist(unit["pos"], c["pos"]),
         ))
         for c in candidates:
@@ -176,7 +186,7 @@ def _auto_engage_step(unit, contacts, max_range, sc, dt, cooldown_s, events,
                    "weapon": chosen[0], "target": best.get("id"),
                    "range_m": best_d, "auto": True})
     record_auto_attack(unit, best.get("id"))
-    if not auto_attack_allowed(unit, best.get("id")):
+    if not auto_attack_allowed(unit, best.get("id"), best):
         sc.pop("auto_batch_target", None)
     sc["cooldown_s"] = float(cooldown_s)
 
@@ -226,7 +236,9 @@ def tick(unit, dt, contacts=()):
                               float(order.get("max_range_m", 100000.0)),
                               sc, dt, float(order.get("cooldown_s", 5.0)),
                               events,
-                              target_categories=order.get("target_categories"))
+                              target_categories=order.get("target_categories"),
+                              priority_target=(order.get("priority_target")
+                                               or order.get("target")))
         return events
 
     if mode in ("orbit", "patrol"):
@@ -257,7 +269,9 @@ def tick(unit, dt, contacts=()):
                               float(order.get("max_range_m", 100000.0)),
                               sc, dt, float(order.get("cooldown_s", 5.0)),
                               events,
-                              target_categories=order.get("target_categories"))
+                              target_categories=order.get("target_categories"),
+                              priority_target=(order.get("priority_target")
+                                               or order.get("target")))
         return events
 
     if mode == "follow":
@@ -282,7 +296,9 @@ def tick(unit, dt, contacts=()):
                           float(order.get("max_range_m", 100000.0)),
                           sc, dt, float(order.get("cooldown_s", 5.0)),
                           events,
-                          target_categories=order.get("target_categories"))
+                          target_categories=order.get("target_categories"),
+                          priority_target=(order.get("priority_target")
+                                           or order.get("target")))
         return events
 
     if mode == "auto_engage":
@@ -292,7 +308,9 @@ def tick(unit, dt, contacts=()):
                           sc, dt,
                           cooldown_s=float(order.get("cooldown_s", 5.0)),
                           events=events,
-                          target_categories=order.get("target_categories"))
+                          target_categories=order.get("target_categories"),
+                          priority_target=(order.get("priority_target")
+                                           or order.get("target")))
         return events
 
     if mode == "attack":
@@ -308,7 +326,7 @@ def tick(unit, dt, contacts=()):
             events.append({"type": "order_complete", "mode": mode})
             _advance(unit)
             return events
-        if auto_limit and not auto_attack_allowed(unit, tid):
+        if auto_limit and not auto_attack_allowed(unit, tid, target):
             events.append({"type": "order_complete", "mode": mode})
             _advance(unit)
             return events
@@ -357,7 +375,7 @@ def tick(unit, dt, contacts=()):
         count = int(order.get("count", 1))
         if auto_limit:
             used = int(auto_attack_counts(unit).get(str(tid), 0) or 0)
-            count = min(count, max(0, auto_attack_limit(unit) - used))
+            count = min(count, max(0, auto_attack_limit(unit, target) - used))
             if count <= 0:
                 events.append({"type": "order_complete", "mode": mode})
                 _advance(unit)
