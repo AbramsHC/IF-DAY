@@ -6,13 +6,14 @@
 
 ## 下载
 
-**最新版 v2.1.8**：[Windows 单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY.exe) · [Windows 完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY-2.1.8-win64.zip) · [Android APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY-android-arm64.apk) · [使用说明](docs/使用说明.md) · [宣传视频方案](docs/宣传视频.md) · [更新日志](CHANGELOG.md)
+**最新版 v2.1.11**：[Windows 单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY.exe) · [Windows 完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY-2.1.11-win64.zip) · [Android APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY-android-arm64.apk) · [使用说明](docs/使用说明.md) · [宣传视频方案](docs/宣传视频.md) · [更新日志](CHANGELOG.md)
 
-### 全部版本（1.1.0–2.1.8）
+### 全部版本（1.1.0–2.1.11）
 
 | 版本 | 日期 | Windows | Android |
 | --- | --- | --- | --- |
-| **[v2.1.8（最新）](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.8)** | 2026-12-24 | [单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY.exe) · [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY-2.1.8-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY-android-arm64.apk) |
+| **[v2.1.11（最新）](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.11)** | 2026-12-25 | [单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY.exe) · [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY-2.1.11-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY-android-arm64.apk) |
+| [v2.1.8](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.8) | 2026-12-24 | [单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY.exe) · [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY-2.1.8-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY-android-arm64.apk) |
 | [v2.1.4](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.4) | 2026-12-24 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.4/IFDAY-2.1.4-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.4/IFDAY-android-arm64.apk) |
 | [v2.1.3](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.3) | 2026-12-23 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.3/IFDAY-2.1.3-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.3/IFDAY-2.1.3-android-arm64.apk) |
 | [v2.1.2](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.2) | 2026-12-22 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.2/IFDAY-2.1.2-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.2/IFDAY-2.1.2-android-arm64.apk) |
@@ -69,8 +70,9 @@ python tools\build_release.py
 - 游戏启动默认载入完整编制；顶部 **模式** 菜单可切换完整编制、初始部署、自定义模式与快速战斗。
 - 玩家阵营默认 `CN`，可在 `模式 → 玩家阵营` 切换为 `US`；攻击以玩家阵营单位/基地为攻击方。
 - 编队成员跟随组长移动；编队对话框按当前地图视角中心的距离由近到远排列单位。
-- 自动攻击按“攻击方 + 目标”限制：空中最多 2 次、水面/地面最多 4 次；手动攻击不受限制。
-- 空中载具弹药耗尽后会自动脱离并返航母基地；编队组员先脱离编队再返航。
+- 自动攻击遵守 ROE/WCS，按 ROE、目标域 WCS、WRA 最大射程与自动批次筛选目标；默认每目标 4 发，可在条令窗口按目标域调整 1–8 发。
+- 空中/水面载具弹药耗尽、燃油不高于 20% 或损伤达到 75% 时自动脱离并返航；编队组员先脱离编队再返航。
+- 选中单位后可从 `单位 → 控制脚本...` 创建条件规则（燃油/弹药/损伤/受到攻击/敌对接触/时间 → 返航、待命、自动交战、巡逻或 EMCON）。
 
 ## 双人联机
 
@@ -93,6 +95,7 @@ python tools\build_release.py
 ```powershell
 python -m compileall -q app sim
 python tools\validate.py
+python -m unittest discover -s tests -v
 ```
 
 更完整的功能说明见 `docs\`。
