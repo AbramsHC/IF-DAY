@@ -83,14 +83,16 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
         if IS_ANDROID:
             # 手机全屏时仍会被系统挖孔/安全区裁出左侧空隙；主窗口贴满屏幕。
             self.setAttribute(Qt.WA_ContentsMarginsRespectsSafeArea, False)
-        self.setWindowTitle(f"{APP_NAME} v{VERSION} · 第一岛链")
+        self.setWindowTitle(f"{APP_NAME} v{VERSION} · 全球")
         self.resize(1500, 920)
 
-        self.map_data = _load("maps/first_island_chain.json")
+        self.map_data = _load("maps/global.json")
         self.units = []
         for p in sorted(DATA.glob("units_*.json")):
             self.units.extend(json.loads(p.read_text(encoding="utf-8")))
-        self.bases = _load("bases_cn.json") + _load("bases_us.json")
+        self.bases = []
+        for p in sorted(DATA.glob("bases_*.json")):
+            self.bases.extend(json.loads(p.read_text(encoding="utf-8")))
         self.stationing = []
         stationing_path = DATA / "stationing.json"
         if stationing_path.exists():
@@ -209,12 +211,16 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
         self._load_orbat()
         self._log(f"地图 {len(self.map_data.get('land', []))} 个多边形；"
                   f"基地 {len(self.bases)} 个；单位 {len(self.units)} 个")
-        self._log("数据链 11 条；地图范围 105–150E / 5–45N")
+        b = self.map_data.get("bounds", {})
+        self._log(
+            f"数据链 {len(self.datalinks)} 条；地图范围 "
+            f"{b.get('west', -180):g}–{b.get('east', 180):g}E / "
+            f"{b.get('south', -60):g}–{b.get('north', 80):g}N")
         self._fit_initial_window()
 
     def _load_scenario(self):
         import math
-        scen = _load("scenarios/first_island_chain.json")
+        scen = _load("scenarios/global.json")
         self.scenario = scen
         bases = {b["id"]: b for b in self.bases}
         units = {u["id"]: u for u in self.units}
@@ -2827,7 +2833,8 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
         rng = float(u.get("_range_m", 0.0) or 0.0)
         if rng <= 0.0:
             return
-        d = math.hypot(u["pos"][0] - before[0], u["pos"][1] - before[1])
+        d = math.hypot(geo.wrap_pos_dx(u["pos"][0] - before[0]),
+                       u["pos"][1] - before[1])
         if d <= 0.0:
             return
         prev = float(u.get("fuel", 1.0) if u.get("fuel") is not None else 1.0)
@@ -2878,7 +2885,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
                     continue
                 tx = leader["pos"][0] + rx * off_r + fx * off_f
                 ty = leader["pos"][1] + ry * off_r + fy * off_f
-                dx = tx - m["pos"][0]
+                dx = geo.wrap_pos_dx(tx - m["pos"][0])
                 dy = ty - m["pos"][1]
                 d = math.hypot(dx, dy)
                 if d < 100.0:
@@ -3421,7 +3428,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
                 continue
             if not c.get("hostile"):
                 continue
-            d = math.hypot(c["pos"][0] - u["pos"][0],
+            d = math.hypot(geo.wrap_pos_dx(c["pos"][0] - u["pos"][0]),
                            c["pos"][1] - u["pos"][1])
             if best is None or d < best:
                 best = d

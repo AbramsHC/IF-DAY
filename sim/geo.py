@@ -13,6 +13,25 @@ from __future__ import annotations
 import math
 
 EARTH_R = 6371000.0
+# 当前想定平面坐标使用的参考纬度。全球想定在穿过 180° 经线时需要一个
+# 一致的圆柱展开；这里固定 25°N，与 MainWindow.ref_lat 保持一致。
+POS_REF_LAT = 25.0
+
+
+def wrap_lon(lon: float) -> float:
+    """经度归一化到 [-180, 180)。"""
+    return ((float(lon) + 180.0) % 360.0) - 180.0
+
+
+def x_half_span_m(ref_lat: float = POS_REF_LAT) -> float:
+    """平面坐标在东西方向的可视半周长（米）。"""
+    return math.pi * math.cos(math.radians(ref_lat)) * EARTH_R
+
+
+def wrap_pos_dx(dx: float, ref_lat: float = POS_REF_LAT) -> float:
+    """把两个平面坐标的东西差折到最短方向。"""
+    span = 2.0 * x_half_span_m(ref_lat)
+    return (float(dx) + span / 2.0) % span - span / 2.0
 
 
 def haversine_m(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
@@ -24,14 +43,18 @@ def haversine_m(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
 
 
 def to_xy(lat: float, lon: float, ref_lat: float, ref_lon: float):
-    x = math.radians(lon - ref_lon) * math.cos(math.radians(ref_lat)) * EARTH_R
+    # 全球想定下，把经度差折到相对参考点最近的一侧，避免跨 180° 的
+    # 太平洋方向被展开成 240° 的长路。
+    dlon = wrap_lon(lon - ref_lon)
+    x = math.radians(dlon) * math.cos(math.radians(ref_lat)) * EARTH_R
     y = math.radians(lat - ref_lat) * EARTH_R
     return x, y
 
 
 def to_latlon(x: float, y: float, ref_lat: float, ref_lon: float):
     lat = ref_lat + math.degrees(y / EARTH_R)
-    lon = ref_lon + math.degrees(x / (EARTH_R * math.cos(math.radians(ref_lat))))
+    lon = wrap_lon(ref_lon + math.degrees(
+        x / (EARTH_R * math.cos(math.radians(ref_lat)))))
     return lat, lon
 
 

@@ -27,7 +27,7 @@ from __future__ import annotations
 
 import math
 
-from sim import engagement
+from sim import engagement, geo
 
 ARRIVE_M = 1500.0
 
@@ -37,13 +37,14 @@ def _load_weapons():
 
 
 def _dist(a, b):
-    return math.hypot(b[0] - a[0], b[1] - a[1])
+    return math.hypot(geo.wrap_pos_dx(b[0] - a[0]), b[1] - a[1])
 
 
 def _move_to(unit, target, speed, dt):
     """向目标移动，返回剩余距离。"""
     pos = unit["pos"]
-    dx, dy = target[0] - pos[0], target[1] - pos[1]
+    dx = geo.wrap_pos_dx(target[0] - pos[0])
+    dy = target[1] - pos[1]
     d = math.hypot(dx, dy)
     if d < 1e-9:
         return 0.0
@@ -179,7 +180,7 @@ def _auto_engage_step(unit, contacts, max_range, sc, dt, cooldown_s, events,
 
     sc["auto_batch_target"] = best.get("id")
     unit["target"] = best.get("id")
-    dx = best["pos"][0] - unit["pos"][0]
+    dx = geo.wrap_pos_dx(best["pos"][0] - unit["pos"][0])
     dy = best["pos"][1] - unit["pos"][1]
     unit["heading_deg"] = math.degrees(math.atan2(dx, dy)) % 360.0
     events.append({"type": "fire", "unit": unit.get("uid") or unit.get("id"),
@@ -248,8 +249,10 @@ def tick(unit, dt, contacts=()):
         direction = float(order.get("direction", 1.0))
         speed = _mode_speed(unit, order)
         pos = unit["pos"]
-        ang = math.atan2(pos[1] - cy, pos[0] - cx)
-        r_now = math.hypot(pos[0] - cx, pos[1] - cy)
+        dx = geo.wrap_pos_dx(pos[0] - cx)
+        dy = pos[1] - cy
+        ang = math.atan2(dy, dx)
+        r_now = math.hypot(dx, dy)
         if abs(r_now - radius) > 500.0:
             # 先收到圆周上
             _move_to(unit, [cx + radius * math.cos(ang), cy + radius * math.sin(ang)], speed, dt)
@@ -287,7 +290,7 @@ def tick(unit, dt, contacts=()):
         if d > standoff:
             _move_to(unit, leader["pos"], _mode_speed(unit, order), dt)
         elif d < standoff * 0.5 and d > 1e-6:
-            ux = unit["pos"][0] - leader["pos"][0]
+            ux = geo.wrap_pos_dx(unit["pos"][0] - leader["pos"][0])
             uy = unit["pos"][1] - leader["pos"][1]
             step = min(_mode_speed(unit, order) * dt, standoff * 0.5 - d)
             unit["pos"] = [unit["pos"][0] + ux / d * step,
@@ -365,7 +368,7 @@ def tick(unit, dt, contacts=()):
             return events
         if ground_unit:
             unit["speed_mps"] = 0.0
-        dx = target["pos"][0] - unit["pos"][0]
+        dx = geo.wrap_pos_dx(target["pos"][0] - unit["pos"][0])
         dy = target["pos"][1] - unit["pos"][1]
         unit["heading_deg"] = math.degrees(math.atan2(dx, dy)) % 360.0
         cooldown = float(sc.get("cooldown_s", 0.0))

@@ -26,6 +26,7 @@ PLA Navy,厦门基地,naval_base,missileboat_037ii,037II型导弹艇,导弹艇,
 PLA Navy,厦门基地,naval_base,msv_529,529型扫雷舰,扫雷舰,
 PLA Navy,厦门基地,naval_base,spl_904,904型补给舰,综合补给舰,
 PLA Navy,厦门基地,naval_base,spl_904ab,904A/904B型补给舰,综合补给舰,
+PLA Navy,吉布提保障基地,naval_base,cn_djibouti_ddg_052d,052D型驱逐舰（吉布提）,驱逐舰,1
 PLA Navy,大连基地,naval_base,ddg_07,07型驱逐舰,驱逐舰,
 PLA Navy,大连基地,naval_base,ssb_032,032型试验潜艇,潜艇,
 PLA Navy,大连基地,naval_base,ssk_035,035型常规潜艇,潜艇,
@@ -105,6 +106,9 @@ PLA Air Force,三亚雷达站,radar_site,af_radar_mobile,雷达阵地（机动�
 PLA Air Force,上海防空阵地,sam_site,sam_hq12,红旗-12,防空导弹,
 PLA Air Force,东部战区指挥所,command_post,af_command_post,空军指挥所系统,地面装备,
 PLA Air Force,中部战区指挥所,command_post,af_datalink,数据链车/站,地面装备,
+PLA Air Force,乌鲁木齐机场,airbase,cn_af_urumqi_j20a,歼-20A(改进型)（乌鲁木齐）,战斗机,8
+PLA Air Force,乌鲁木齐防空阵地,sam_site,cn_sam_urumqi_sam_hq9b,乌鲁木齐红旗-9B阵地,防空导弹,1
+PLA Air Force,兰州机场,airbase,cn_af_lanzhou_j16,歼-16(多用途重型)（兰州）,战斗机,24
 PLA Air Force,北京防空阵地,sam_site,sam_s400,S-400,防空导弹,
 PLA Air Force,北部战区指挥所,command_post,af_satcom,卫星通信车/站,地面装备,
 PLA Air Force,南京机场,airbase,j8b,歼-8B,战斗机,
@@ -112,6 +116,8 @@ PLA Air Force,南京防空阵地,sam_site,sam_hq9,红旗-9,防空导弹,
 PLA Air Force,南宁机场,airbase,j7,歼-7,战斗机,
 PLA Air Force,南宁机场,airbase,j7e,歼-7E,战斗机,
 PLA Air Force,厦门雷达站,radar_site,af_weather_radar,气象雷达站,地面装备,
+PLA Air Force,和田机场,airbase,cn_af_hotan_j10c,歼-10C（和田）,战斗机,12
+PLA Air Force,喀什机场,airbase,cn_af_kashgar_j16,歼-16(多用途重型)（喀什）,战斗机,24
 PLA Air Force,大连防空阵地,sam_site,sam_hq2,红旗-2,防空导弹,
 PLA Air Force,太原机场,airbase,j5,歼-5,战斗机,
 PLA Air Force,太原机场,airbase,j6,歼-6,战斗机,
@@ -131,6 +137,8 @@ PLA Air Force,安庆机场,airbase,wz5,无侦-5,无人机,0
 PLA Air Force,安庆机场,airbase,z8k,直-8K,直升机,2
 PLA Air Force,广州机场,airbase,j8,歼-8,战斗机,
 PLA Air Force,广州防空阵地,sam_site,sam_hq22,红旗-22,防空导弹,
+PLA Air Force,拉萨贡嘎机场,airbase,cn_af_lhasa_j10c,歼-10C（拉萨）,战斗机,12
+PLA Air Force,昆明机场,airbase,cn_af_kunming_j10c,歼-10C（昆明）,战斗机,24
 PLA Air Force,杭州机场,airbase,j7g,歼-7G,战斗机,
 PLA Air Force,桂林机场,airbase,h6n,轰-6N,轰炸机,
 PLA Air Force,桂林机场,airbase,mi171,米-171,直升机,
@@ -158,6 +166,7 @@ PLA Air Force,沈阳机场,airbase,jj10,教-10,教练机,
 PLA Air Force,沧州机场,airbase,kj2000,空警-2000,预警/巡逻机,
 PLA Air Force,济南机场,airbase,j11bg,歼-11BG,战斗机,
 PLA Air Force,济南机场,airbase,jj9,教-9,教练机,
+PLA Air Force,海口机场,airbase,cn_af_haikou_j11b,歼-11B（海口）,战斗机,24
 PLA Air Force,海口雷达站,radar_site,af_weather_sat,气象卫星接收站,地面装备,
 PLA Air Force,湛江雷达站,radar_site,af_ground_esm,电子侦察测向站,地面装备,
 PLA Air Force,福州机场,airbase,af_sar_helo,搜救直升机,直升机,
@@ -187,10 +196,12 @@ PLA Air Force,郑州机场,airbase,il76,伊尔-76,运输机,
 PLA Air Force,郑州机场,airbase,jj7,歼教-7,教练机,
 PLA Air Force,郑州机场,airbase,kj200,空警-200,预警/巡逻机,
 PLA Air Force,郑州机场,airbase,y9,运-9,运输机,
+PLA Air Force,重庆机场,airbase,cn_af_chongqing_j20_late,歼-20 后续批次(涡扇-10C)（重庆）,战斗机,12
 PLA Air Force,长春机场,airbase,cj6,初教-6,教练机,
 PLA Air Force,长春机场,airbase,j11a,歼-11A,战斗机,
 PLA Air Force,长春机场,airbase,jj8,教-8,教练机,
 PLA Air Force,长沙机场,airbase,j10b,歼-10B,战斗机,
+PLA Air Force,阿里雷达站,radar_site,cn_radar_ngari_af_radar_fixed,阿里固定雷达站,地面装备,1
 PLA Air Force,陵水机场,airbase,h6j,轰-6J,轰炸机,24
 PLA Air Force,陵水机场,airbase,kj500,空警-500,预警/巡逻机,8
 PLA Air Force,陵水机场,airbase,kj500a,空警-500A,预警/巡逻机,4
@@ -333,6 +344,7 @@ PLA Army,第83集团军基地,ground_base,a_mi8,米-8,直升机,0
 PLA Army,第83集团军基地,ground_base,a_plz83,PLZ-83 152mm 自行炮,地面装备,0
 PLA Army,第83集团军基地,ground_base,a_z5,直-5,直升机,0
 PLA Army,西安防空阵地,sam_site,a_pgz95,PGZ-95 弹炮结合,防空导弹,1
+PLA Army,西部战区指挥所,command_post,cn_command_west_a_bde_c2,西部战区联合指挥所,地面装备,1
 PLA Army,郑州仓库,depot,a_bridge_layer,架桥车,地面装备,1
 PLA Army,郑州仓库,depot,a_tactical_truck,战术卡车,地面装备,1
 PLA Rocket Force,北京指挥所,command_post,rf_command_post,战略指挥所,地面装备,
@@ -408,6 +420,16 @@ USN,Yokosuka 基地,naval_base,cvn68,尼米兹级航母,航母,1
 USN,Yokosuka 基地,naval_base,ddg1000,朱姆沃尔特级,驱逐舰,0
 USN,Yokosuka 基地,naval_base,ddg_flight1,阿利·伯克 Flight I/II,驱逐舰,1
 USN,Yokosuka 基地,naval_base,ddg_flight2a_yokosuka,阿利·伯克 Flight IIA（横须贺）,驱逐舰,10
+USN,伊萨空军基地,airbase,us_isa_p8a,P-8A 海神（伊萨）,预警/巡逻机,6
+USN,关塔那摩湾基地,airbase,us_guantanamo_p8a,P-8A 海神（关塔那摩）,预警/巡逻机,4
+USN,圣迭戈海军基地,naval_base,us_san_diego_ddg_flight2a,阿利·伯克 Flight IIA（圣迭戈）,驱逐舰,8
+USN,基察普海军基地,naval_base,us_kitsap_ssbn726,俄亥俄级 SSBN（基察普）,潜艇,8
+USN,惠德比岛海军航空站,airbase,us_whidbey_ea18g,EA-18G 咆哮者（惠德比岛）,电子战机,8
+USN,杰克逊维尔海军航空站,airbase,us_jacksonville_p8a,P-8A 海神（杰克逊维尔）,预警/巡逻机,6
+USN,珍珠港海军基地,naval_base,us_pearl_harbor_ssn774,弗吉尼亚 Block I/II（珍珠港）,潜艇,6
+USN,罗塔海军基地,naval_base,us_rota_ddg_flight2a,阿利·伯克 Flight IIA（罗塔）,驱逐舰,4
+USN,那不勒斯海军基地,naval_base,us_naples_ddg_flight2a,阿利·伯克 Flight IIA（那不勒斯）,驱逐舰,4
+USN,锡戈内拉海军航空站,airbase,us_sigonella_p8a,P-8A 海神（锡戈内拉）,预警/巡逻机,6
 USAF,Andersen 空军基地,airbase,b1b,B-1B,轰炸机,4
 USAF,Andersen 空军基地,airbase,b21,B-21,轰炸机,0
 USAF,Andersen 空军基地,airbase,b2a,B-2A,轰炸机,2
@@ -449,6 +471,37 @@ USAF,Yokota 空军基地,airbase,kc46a,KC-46A 飞马,加油机,0
 USAF,Yokota 空军基地,airbase,mc130j,MC-130J,运输机,0
 USAF,Yokota 空军基地,airbase,rq4,RQ-4 全球鹰,无人机,4
 USAF,Yokota 空军基地,airbase,t6a,T-6A 德州人 II,教练机,0
+USAF,乌代德空军基地,airbase,us_al_udeid_kc135rt,KC-135R/T（乌代德）,加油机,12
+USAF,兰利空军基地,airbase,us_langley_f22a,F-22A 猛禽（兰利）,战斗机,36
+USAF,因吉尔利克空军基地,airbase,us_incirlik_f16cd,F-16C/D（因吉尔利克）,战斗机,12
+USAF,埃尔门多夫空军基地,airbase,us_elmendorf_f22a,F-22A 猛禽（埃尔门多夫）,战斗机,24
+USAF,埃格林空军基地,airbase,us_eglin_f35a,F-35A（埃格林）,战斗机,24
+USAF,奥福特空军基地,airbase,us_offutt_rc135,RC-135（奥福特）,电子战机,20
+USAF,巴克斯代尔空军基地,airbase,us_barksdale_b52h,B-52H（巴克斯代尔）,轰炸机,40
+USAF,希卡姆空军基地,airbase,us_hickam_c17a,C-17A（希卡姆）,运输机,8
+USAF,廷克空军基地,airbase,us_tinker_e3,E-3 哨兵（廷克）,预警/巡逻机,4
+USAF,廷德尔空军基地,airbase,us_tindal_f35a,F-35A（廷德尔）,战斗机,12
+USAF,怀特曼空军基地,airbase,us_whiteman_b2a,B-2A（怀特曼）,轰炸机,16
+USAF,拉姆施泰因空军基地,airbase,us_ramstein_c130j,C-130J（拉姆施泰因）,运输机,14
+USAF,拉日什机场,airbase,us_lajes_c130j,C-130J（拉日什）,运输机,4
+USAF,施庞达勒姆空军基地,airbase,us_spangdahlem_f16cd,F-16C/D（施庞达勒姆）,战斗机,24
+USAF,比尔空军基地,airbase,us_beale_u2,U-2（比尔）,预警/巡逻机,9
+USAF,沃伦空军基地,airbase,us_fe_warren_minuteman3,LGM-30G 民兵 III（沃伦）,地面装备,150
+USAF,特拉维斯空军基地,airbase,us_travis_c5m,C-5M（特拉维斯）,运输机,16
+USAF,米尔登霍尔空军基地,airbase,us_mildenhall_kc135rt,KC-135R/T（米尔登霍尔）,加油机,24
+USAF,肖空军基地,airbase,us_shaw_f16cd,F-16C/D（肖）,战斗机,48
+USAF,艾尔森空军基地,airbase,us_eielson_f35a,F-35A（艾尔森）,战斗机,24
+USAF,莫龙空军基地,airbase,us_moron_f15e,F-15E 攻击鹰（莫龙）,战斗机,12
+USAF,莱肯希思空军基地,airbase,us_lakenheath_f35a,F-35A（莱肯希思）,战斗机,48
+USAF,莱蒙尼尔营,airbase,us_lemonnier_mq9,MQ-9 死神（莱蒙尼尔）,无人机,4
+USAF,西摩·约翰逊空军基地,airbase,us_seymour_johnson_f15e,F-15E 攻击鹰（西摩·约翰逊）,战斗机,48
+USAF,费尔柴尔德空军基地,airbase,us_fairchild_kc135rt,KC-135R/T（费尔柴尔德）,加油机,24
+USAF,赫尔伯特机场,airbase,us_hurlburt_ac130j,AC-130J（赫尔伯特）,轰炸机,12
+USAF,达夫拉空军基地,airbase,us_al_dhafra_f35a,F-35A（达夫拉）,战斗机,12
+USAF,迪戈加西亚空军基地,airbase,us_diego_garcia_b52h,B-52H（迪戈加西亚）,轰炸机,6
+USAF,阿维亚诺空军基地,airbase,us_aviano_f16cd,F-16C/D（阿维亚诺）,战斗机,24
+USAF,马尔姆斯特伦空军基地,airbase,us_malmstrom_minuteman3,LGM-30G 民兵 III（马尔姆斯特伦）,地面装备,150
+USAF,麦科德空军基地,airbase,us_mcchord_c17a,C-17A（麦科德）,运输机,24
 USMC,Camp Blaz,ground_base,himars_usmc,HIMARS (USMC),地面装备,
 USMC,Camp Blaz,ground_base,m120_usmc,M120 120mm 迫击炮 (USMC),地面装备,
 USMC,Camp Blaz,ground_base,m777_usmc,M777 155mm (USMC),地面装备,
@@ -466,6 +519,13 @@ USMC,Futenma 陆战队航空站,airbase,mv22b,MV-22B 鱼鹰,运输机,24
 USMC,Futenma 陆战队航空站,airbase,uh1y,UH-1Y 毒液,直升机,12
 USMC,Iwakuni 基地,airbase,f35b,F-35B,战斗机,16
 USMC,Iwakuni 基地,airbase,kc130j_usmc,KC-130J (USMC),加油机,12
+USMC,切里波因特海军陆战队航空站,airbase,us_cherry_point_f35b,F-35B（切里波因特）,战斗机,24
+USMC,勒琼营,ground_base,us_camp_lejeune_lav25,LAV-25（勒琼）,地面装备,100
+USMC,博福特海军陆战队航空站,airbase,us_beaufort_f35b,F-35B（博福特）,战斗机,24
+USMC,尤马海军陆战队航空站,airbase,us_yuma_f35b,F-35B（尤马）,战斗机,24
+USMC,彭德尔顿营,ground_base,us_camp_pendleton_lav25,LAV-25（彭德尔顿）,地面装备,100
+USMC,米拉马尔海军陆战队航空站,airbase,us_miramar_f35b,F-35B（米拉马尔）,战斗机,24
+USMC,达尔文海军陆战队基地,airbase,us_darwin_f35b,F-35B（达尔文）,战斗机,12
 USA,Andersen 空军基地,airbase,thaad,萨德 THAAD,防空导弹,1
 USA,Camp Humphreys,ground_base,ah64e,AH-64E 阿帕奇,直升机,24
 USA,Camp Humphreys,ground_base,ch47f,CH-47F 支奴干,直升机,12
@@ -506,3 +566,15 @@ USA,Camp Zama,ground_base,uh60m_zama,UH-60M 黑鹰（座间）,直升机,8
 USA,Camp Zama,ground_base,uh72a,UH-72A 拉科塔,直升机,4
 USA,Osan 空军基地,airbase,ifpc,IFPC 间接火力防护,防空导弹,1
 USA,USFK 指挥所,command_post,patriot_pac3,爱国者 PAC-3 MSE,防空导弹,
+USA,卡瓦佐斯堡,ground_base,us_fort_cavazos_m1a2_sepv3,M1A2 SEPv3（卡瓦佐斯）,地面装备,58
+USA,坎贝尔堡,ground_base,us_fort_campbell_uh60m,UH-60M 黑鹰（坎贝尔）,直升机,30
+USA,布利斯堡,ground_base,us_fort_bliss_m1a2_sepv3,M1A2 SEPv3（布利斯）,地面装备,58
+USA,德拉姆堡,ground_base,us_fort_drum_uh60m,UH-60M 黑鹰（德拉姆）,直升机,30
+USA,斯图加特驻军基地,ground_base,us_stuttgart_uh60m,UH-60M 黑鹰（斯图加特）,直升机,12
+USA,斯图尔特堡,ground_base,us_fort_stewart_m1a2_sepv3,M1A2 SEPv3（斯图尔特）,地面装备,58
+USA,格拉芬沃尔训练区,ground_base,us_grafenwoehr_m1a2_sepv3,M1A2 SEPv3（格拉芬沃尔）,地面装备,58
+USA,温赖特堡,ground_base,us_wainwright_stryker_m1126,斯特赖克 M1126（温赖特）,地面装备,100
+USA,索托卡诺空军基地,airbase,us_soto_cano_uh60m,UH-60M 黑鹰（索托卡诺）,直升机,12
+USA,自由堡,ground_base,us_fort_liberty_uh60m,UH-60M 黑鹰（自由堡）,直升机,30
+USA,邦德斯蒂尔营,ground_base,us_bondsteel_m2a4,M2A4（邦德斯蒂尔）,地面装备,87
+USA,阿里夫詹营,ground_base,us_arifjan_m1a2_sepv3,M1A2 SEPv3（阿里夫詹）,地面装备,58

@@ -150,7 +150,7 @@ def main():
 
     # ---- 基地
     dl_ids = {d["id"] for d in datalinks}
-    mapf = DATA / "maps" / "first_island_chain.json"
+    mapf = DATA / "maps" / "global.json"
     bounds = json.loads(mapf.read_text(encoding="utf-8")).get("bounds") if mapf.exists() else None
     BASE_CATS = {"airbase", "naval_base", "ground_base", "radar_site",
                  "sam_site", "missile_site", "command_post", "depot"}

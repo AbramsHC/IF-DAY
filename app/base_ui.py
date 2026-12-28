@@ -110,7 +110,7 @@ class BaseUIMixin:
             return
         unit_by_id = {u.get("id"): u for u in self.units}
         base_ids = {r.get("base") for r in records}
-        parts = ["<h3 style='color:#e8eef5'>第一岛链 · 正式编制表</h3>",
+        parts = ["<h3 style='color:#e8eef5'>全球 · 正式编制表</h3>",
                  f"<p style='color:#9aa7b4'>{len(records)} 个单位，"
                  f"{len(base_ids)} 个基地；数量取自大纲条目"
                  f"（— 表示大纲未给数量）。</p>"]
@@ -246,7 +246,7 @@ class BaseUIMixin:
         if hasattr(self, "_update_status_strip"):
             self._update_status_strip()
         if hasattr(self, "scenario"):
-            self.scenario["name"] = "第一岛链 · 完整编制"
+            self.scenario["name"] = "全球 · 完整编制"
         self.setWindowTitle(f"{APP_NAME} v{VERSION} · {self.scenario.get('name', '')}")
         self._log(f"载入完整编制：{created} 个单位，{len(used_bases)} 个基地"
                   + (f"，{missing} 条缺失" if missing else ""))

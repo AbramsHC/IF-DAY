@@ -1,0 +1,320 @@
+[
+ {
+  "id": "base_command_west",
+  "name": "西部战区指挥所",
+  "category": "command_post",
+  "nation": "CN",
+  "lat": 30.57,
+  "lon": 104.06,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "staff": 600
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "联合作战"
+ },
+ {
+  "id": "base_af_kashgar",
+  "name": "喀什机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 39.54,
+  "lon": 75.95,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_af_hotan",
+  "name": "和田机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 37.04,
+  "lon": 79.87,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_af_lhasa",
+  "name": "拉萨贡嘎机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 29.3,
+  "lon": 90.91,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_af_urumqi",
+  "name": "乌鲁木齐机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 43.9,
+  "lon": 87.47,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_af_lanzhou",
+  "name": "兰州机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 36.52,
+  "lon": 103.62,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_af_kunming",
+  "name": "昆明机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 25.1,
+  "lon": 102.93,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_af_chongqing",
+  "name": "重庆机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 29.72,
+  "lon": 106.64,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_af_haikou",
+  "name": "海口机场",
+  "category": "airbase",
+  "nation": "CN",
+  "lat": 20.0,
+  "lon": 110.33,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_radar_ngari",
+  "name": "阿里雷达站",
+  "category": "radar_site",
+  "nation": "CN",
+  "lat": 32.5,
+  "lon": 80.1,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "height_m": 25.0,
+   "mobility": "fixed"
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_sam_urumqi",
+  "name": "乌鲁木齐防空阵地",
+  "category": "sam_site",
+  "nation": "CN",
+  "lat": 43.9,
+  "lon": 87.47,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "launchers": 8,
+   "reload_s": 300.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "PLA Air Force"
+ },
+ {
+  "id": "base_djibouti",
+  "name": "吉布提保障基地",
+  "category": "naval_base",
+  "nation": "CN",
+  "lat": 11.55,
+  "lon": 43.15,
+  "state": "idle",
+  "silent": false,
+  "datalink": "cn_ground_dl",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 8,
+   "drydocks": 1,
+   "repair_level": 3,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 800000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "PLA Navy"
+ }
+]

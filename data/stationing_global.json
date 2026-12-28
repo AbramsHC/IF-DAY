@@ -1,0 +1,578 @@
+[
+ {
+  "unit": "us_pearl_harbor_ssn774",
+  "base": "base_pearl_harbor",
+  "service": "USN",
+  "count": 6,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_hickam_c17a",
+  "base": "base_hickam",
+  "service": "USAF",
+  "count": 8,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_eielson_f35a",
+  "base": "base_eielson",
+  "service": "USAF",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_elmendorf_f22a",
+  "base": "base_elmendorf",
+  "service": "USAF",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_kitsap_ssbn726",
+  "base": "base_kitsap",
+  "service": "USN",
+  "count": 8,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_san_diego_ddg_flight2a",
+  "base": "base_san_diego",
+  "service": "USN",
+  "count": 8,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_whidbey_ea18g",
+  "base": "base_whidbey",
+  "service": "USN",
+  "count": 8,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_travis_c5m",
+  "base": "base_travis",
+  "service": "USAF",
+  "count": 16,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_mcchord_c17a",
+  "base": "base_mcchord",
+  "service": "USAF",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_wainwright_stryker_m1126",
+  "base": "base_wainwright",
+  "service": "USA",
+  "count": 100,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_langley_f22a",
+  "base": "base_langley",
+  "service": "USAF",
+  "count": 36,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_seymour_johnson_f15e",
+  "base": "base_seymour_johnson",
+  "service": "USAF",
+  "count": 48,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_shaw_f16cd",
+  "base": "base_shaw",
+  "service": "USAF",
+  "count": 48,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_whiteman_b2a",
+  "base": "base_whiteman",
+  "service": "USAF",
+  "count": 16,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_barksdale_b52h",
+  "base": "base_barksdale",
+  "service": "USAF",
+  "count": 40,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_tinker_e3",
+  "base": "base_tinker",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_offutt_rc135",
+  "base": "base_offutt",
+  "service": "USAF",
+  "count": 20,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_beale_u2",
+  "base": "base_beale",
+  "service": "USAF",
+  "count": 9,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_eglin_f35a",
+  "base": "base_eglin",
+  "service": "USAF",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_hurlburt_ac130j",
+  "base": "base_hurlburt",
+  "service": "USAF",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_cherry_point_f35b",
+  "base": "base_cherry_point",
+  "service": "USMC",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_beaufort_f35b",
+  "base": "base_beaufort",
+  "service": "USMC",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_miramar_f35b",
+  "base": "base_miramar",
+  "service": "USMC",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_yuma_f35b",
+  "base": "base_yuma",
+  "service": "USMC",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_camp_pendleton_lav25",
+  "base": "base_camp_pendleton",
+  "service": "USMC",
+  "count": 100,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_camp_lejeune_lav25",
+  "base": "base_camp_lejeune",
+  "service": "USMC",
+  "count": 100,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_fort_liberty_uh60m",
+  "base": "base_fort_liberty",
+  "service": "USA",
+  "count": 30,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_fort_cavazos_m1a2_sepv3",
+  "base": "base_fort_cavazos",
+  "service": "USA",
+  "count": 58,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_fort_bliss_m1a2_sepv3",
+  "base": "base_fort_bliss",
+  "service": "USA",
+  "count": 58,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_fort_campbell_uh60m",
+  "base": "base_fort_campbell",
+  "service": "USA",
+  "count": 30,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_fort_stewart_m1a2_sepv3",
+  "base": "base_fort_stewart",
+  "service": "USA",
+  "count": 58,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_bondsteel_m2a4",
+  "base": "base_bondsteel",
+  "service": "USA",
+  "count": 87,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_fort_drum_uh60m",
+  "base": "base_fort_drum",
+  "service": "USA",
+  "count": 30,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_malmstrom_minuteman3",
+  "base": "base_malmstrom",
+  "service": "USAF",
+  "count": 150,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_fe_warren_minuteman3",
+  "base": "base_fe_warren",
+  "service": "USAF",
+  "count": 150,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_fairchild_kc135rt",
+  "base": "base_fairchild",
+  "service": "USAF",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_ramstein_c130j",
+  "base": "base_ramstein",
+  "service": "USAF",
+  "count": 14,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_spangdahlem_f16cd",
+  "base": "base_spangdahlem",
+  "service": "USAF",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_lakenheath_f35a",
+  "base": "base_lakenheath",
+  "service": "USAF",
+  "count": 48,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_mildenhall_kc135rt",
+  "base": "base_mildenhall",
+  "service": "USAF",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_aviano_f16cd",
+  "base": "base_aviano",
+  "service": "USAF",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_rota_ddg_flight2a",
+  "base": "base_rota",
+  "service": "USN",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_naples_ddg_flight2a",
+  "base": "base_naples",
+  "service": "USN",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_sigonella_p8a",
+  "base": "base_sigonella",
+  "service": "USN",
+  "count": 6,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_stuttgart_uh60m",
+  "base": "base_stuttgart",
+  "service": "USA",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_grafenwoehr_m1a2_sepv3",
+  "base": "base_grafenwoehr",
+  "service": "USA",
+  "count": 58,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_moron_f15e",
+  "base": "base_moron",
+  "service": "USAF",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_lajes_c130j",
+  "base": "base_lajes",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_al_udeid_kc135rt",
+  "base": "base_al_udeid",
+  "service": "USAF",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_al_dhafra_f35a",
+  "base": "base_al_dhafra",
+  "service": "USAF",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_isa_p8a",
+  "base": "base_isa",
+  "service": "USN",
+  "count": 6,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_arifjan_m1a2_sepv3",
+  "base": "base_arifjan",
+  "service": "USA",
+  "count": 58,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_lemonnier_mq9",
+  "base": "base_lemonnier",
+  "service": "USAF",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_diego_garcia_b52h",
+  "base": "base_diego_garcia",
+  "service": "USAF",
+  "count": 6,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_tindal_f35a",
+  "base": "base_tindal",
+  "service": "USAF",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_guantanamo_p8a",
+  "base": "base_guantanamo",
+  "service": "USN",
+  "count": 4,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_soto_cano_uh60m",
+  "base": "base_soto_cano",
+  "service": "USA",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_incirlik_f16cd",
+  "base": "base_incirlik",
+  "service": "USAF",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_darwin_f35b",
+  "base": "base_darwin",
+  "service": "USMC",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "us_jacksonville_p8a",
+  "base": "base_jacksonville",
+  "service": "USN",
+  "count": 6,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）"
+ },
+ {
+  "unit": "cn_command_west_a_bde_c2",
+  "base": "base_command_west",
+  "service": "PLA Army",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）"
+ },
+ {
+  "unit": "cn_af_kashgar_j16",
+  "base": "base_af_kashgar",
+  "service": "PLA Air Force",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）"
+ },
+ {
+  "unit": "cn_af_hotan_j10c",
+  "base": "base_af_hotan",
+  "service": "PLA Air Force",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）"
+ },
+ {
+  "unit": "cn_af_lhasa_j10c",
+  "base": "base_af_lhasa",
+  "service": "PLA Air Force",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）"
+ },
+ {
+  "unit": "cn_af_urumqi_j20a",
+  "base": "base_af_urumqi",
+  "service": "PLA Air Force",
+  "count": 8,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）"
+ },
+ {
+  "unit": "cn_af_lanzhou_j16",
+  "base": "base_af_lanzhou",
+  "service": "PLA Air Force",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）"
+ },
+ {
+  "unit": "cn_af_kunming_j10c",
+  "base": "base_af_kunming",
+  "service": "PLA Air Force",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）"
+ },
+ {
+  "unit": "cn_af_chongqing_j20_late",
+  "base": "base_af_chongqing",
+  "service": "PLA Air Force",
+  "count": 12,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）"
+ },
+ {
+  "unit": "cn_af_haikou_j11b",
+  "base": "base_af_haikou",
+  "service": "PLA Air Force",
+  "count": 24,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）"
+ },
+ {
+  "unit": "cn_radar_ngari_af_radar_fixed",
+  "base": "base_radar_ngari",
+  "service": "PLA Air Force",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）"
+ },
+ {
+  "unit": "cn_sam_urumqi_sam_hq9b",
+  "base": "base_sam_urumqi",
+  "service": "PLA Air Force",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）"
+ },
+ {
+  "unit": "cn_djibouti_ddg_052d",
+  "base": "base_djibouti",
+  "service": "PLA Navy",
+  "count": 1,
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 解放军西部/海外基地与分遣（强敌口径）"
+ }
+]

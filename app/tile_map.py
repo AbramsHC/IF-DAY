@@ -89,6 +89,11 @@ def wy_to_lat(y: float, z: int) -> float:
     return math.degrees(math.atan(math.sinh(n)))
 
 
+def wrap_lon(lon: float) -> float:
+    """把经度归一化到 [-180, 180)，供全球地图的环绕绘制使用。"""
+    return ((float(lon) + 180.0) % 360.0) - 180.0
+
+
 class TileMapView(QWidget):
     base_selected = Signal(object)
     base_activated = Signal(object)
@@ -96,7 +101,7 @@ class TileMapView(QWidget):
     map_clicked = Signal(float, float)
     view_changed = Signal()
 
-    MIN_Z, MAX_Z = 3, 17
+    MIN_Z, MAX_Z = 1, 17
 
     def __init__(self, map_data: dict, bases: list, units: list | None = None,
                  source: str = "esri", parent=None):
@@ -159,10 +164,17 @@ class TileMapView(QWidget):
         self.center_lon = (west + east) * 0.5
         w, h = max(self.width(), 1), max(self.height(), 1)
         best = self.MIN_Z
+        global_scope = self.map_data.get("id") == "global"
         for z in range(self.MIN_Z, self.source["max_zoom"] + 1):
             rw = lon_to_wx(east, z) - lon_to_wx(west, z)
             rh = lat_to_wy(south, z) - lat_to_wy(north, z)
-            if rw <= w * 0.96 and rh <= h * 0.96:
+            if global_scope:
+                # 全球视图宁可略微裁掉两侧 10–20° 经度，也不要把整个世界
+                # 缩成半屏并让世界副本在屏幕里重复出现。
+                fits = rw <= w * 1.35 and rh <= h * 1.15
+            else:
+                fits = rw <= w * 0.96 and rh <= h * 0.96
+            if fits:
                 best = z
         self.zoom = best
 
@@ -181,13 +193,15 @@ class TileMapView(QWidget):
         cx, cy = self._center_world()
         wx = lon_to_wx(lon, self.zoom)
         wy = lat_to_wy(lat, self.zoom)
-        return QPointF(wx - cx + self.width() / 2.0, wy - cy + self.height() / 2.0)
+        world = TILE << self.zoom
+        dx = (wx - cx + world / 2.0) % world - world / 2.0
+        return QPointF(dx + self.width() / 2.0, wy - cy + self.height() / 2.0)
 
     def _latlon_at(self, pos: QPointF):
         cx, cy = self._center_world()
         wx = pos.x() - self.width() / 2.0 + cx
         wy = pos.y() - self.height() / 2.0 + cy
-        return wy_to_lat(wy, self.zoom), wx_to_lon(wx, self.zoom)
+        return wy_to_lat(wy, self.zoom), wrap_lon(wx_to_lon(wx, self.zoom))
 
     def visible_bounds(self):
         lat_top, lon_left = self._latlon_at(QPointF(0.0, 0.0))
@@ -294,7 +308,7 @@ class TileMapView(QWidget):
         cx = wx - (anchor.x() - self.width() / 2.0)
         cy = wy - (anchor.y() - self.height() / 2.0)
         self.center_lat = wy_to_lat(cy, nz)
-        self.center_lon = wx_to_lon(cx, nz)
+        self.center_lon = wrap_lon(wx_to_lon(cx, nz))
         self._user_moved = True
         self.update()
         self.view_changed.emit()
@@ -372,7 +386,7 @@ class TileMapView(QWidget):
             lat0, lon0 = self._drag_center
             cx = lon_to_wx(lon0, self.zoom)
             cy = lat_to_wy(lat0, self.zoom)
-            self.center_lon = wx_to_lon(cx - d.x(), self.zoom)
+            self.center_lon = wrap_lon(wx_to_lon(cx - d.x(), self.zoom))
             self.center_lat = wy_to_lat(cy - d.y(), self.zoom)
             self._user_moved = True
             self.update()
@@ -472,7 +486,7 @@ class TileMapView(QWidget):
 
     def center_on(self, obj: dict):
         self.center_lat = float(obj["lat"])
-        self.center_lon = float(obj["lon"])
+        self.center_lon = wrap_lon(float(obj["lon"]))
         self._user_moved = True
         self.update()
         self.view_changed.emit()
@@ -589,25 +603,52 @@ class TileMapView(QWidget):
         if is_overlay:
             qp.restore()
 
+    @staticmethod
+    def _lon_label(lon: float) -> str:
+        lon = wrap_lon(lon)
+        if abs(lon) < 0.01:
+            return "0°"
+        return f"{abs(lon):g}°{'E' if lon > 0 else 'W'}"
+
+    @staticmethod
+    def _lat_label(lat: float) -> str:
+        if abs(lat) < 0.01:
+            return "0°"
+        return f"{abs(lat):g}°{'N' if lat > 0 else 'S'}"
+
     def _draw_grid(self, qp: QPainter):
         qp.setPen(QPen(GRID, 1))
         qp.setFont(QFont("Consolas", 8))
         b = self.map_data.get("bounds", {})
-        for lon in range(105, 151, 5):
-            pts = [self._screen(b.get("south", 5.0), lon),
-                   self._screen(b.get("north", 45.0), lon)]
-            qp.drawLine(pts[0], pts[1])
-            if lon % 10 == 0:
+        west = float(b.get("west", -180.0))
+        east = float(b.get("east", 180.0))
+        south = float(b.get("south", -60.0))
+        north = float(b.get("north", 80.0))
+        step = 30 if self.zoom <= 2 else 15 if self.zoom <= 4 else 5
+        lon0 = int(math.ceil(west / step) * step)
+        lon1 = int(math.floor(east / step) * step)
+        world = TILE << self.zoom
+        for lon in range(lon0, lon1 + 1, step):
+            x0 = self._screen(0.0, lon).x()
+            for shift in (-world, 0.0, world):
+                x = x0 + shift
+                if not (-1.0 <= x <= self.width() + 1.0):
+                    continue
+                qp.drawLine(QPointF(x, 0.0), QPointF(x, self.height()))
+                if self.zoom <= 4 or lon % 20 == 0:
+                    qp.setPen(QPen(TEXT, 1))
+                    qp.drawText(QPointF(x + 2, 14), self._lon_label(lon))
+                    qp.setPen(QPen(GRID, 1))
+        lat0 = int(math.ceil(south / step) * step)
+        lat1 = int(math.floor(north / step) * step)
+        for lat in range(lat0, lat1 + 1, step):
+            y = self._screen(lat, self.center_lon).y()
+            if not (-1.0 <= y <= self.height() + 1.0):
+                continue
+            qp.drawLine(QPointF(0.0, y), QPointF(self.width(), y))
+            if self.zoom <= 4 or lat % 20 == 0:
                 qp.setPen(QPen(TEXT, 1))
-                qp.drawText(pts[1] + QPointF(2, 12), f"{lon}E")
-                qp.setPen(QPen(GRID, 1))
-        for lat in range(5, 46, 5):
-            pts = [self._screen(lat, b.get("west", 105.0)),
-                   self._screen(lat, b.get("east", 150.0))]
-            qp.drawLine(pts[0], pts[1])
-            if lat % 10 == 0:
-                qp.setPen(QPen(TEXT, 1))
-                qp.drawText(pts[0] + QPointF(4, -4), f"{lat}N")
+                qp.drawText(QPointF(4, y - 4), self._lat_label(lat))
                 qp.setPen(QPen(GRID, 1))
 
     def _draw_bases(self, qp: QPainter):

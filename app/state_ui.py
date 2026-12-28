@@ -72,6 +72,14 @@ class StateUIMixin:
         ("南海", 16.0, 114.0),
         ("日本海", 38.0, 135.0),
         ("关岛以东", 15.0, 146.0),
+        ("美国西海岸", 33.0, -122.0),
+        ("夏威夷", 20.0, -157.0),
+        ("阿拉斯加", 62.0, -150.0),
+        ("北大西洋", 45.0, -30.0),
+        ("地中海", 35.0, 18.0),
+        ("波斯湾", 26.0, 52.0),
+        ("印度洋", -10.0, 80.0),
+        ("澳大利亚北部", 15.0, 130.0),
     ]
     QUICK_BATTLE_TIMES = [
         ("清晨 06:00", 6), ("上午 09:00", 9), ("正午 12:00", 12),
@@ -322,14 +330,15 @@ class StateUIMixin:
         if self.deployed_units or self.missions:
             ans = QMessageBox.question(
                 self, "新建想定",
-                "将重置为“第一岛链”初始部署，未保存的修改会丢失。继续？",
+                "将重置为“全球”初始部署，未保存的修改会丢失。继续？",
                 QMessageBox.Yes | QMessageBox.No, QMessageBox.No)
             if ans != QMessageBox.Yes:
                 return
         self.save_path = None
         self.features = dict(self.DEFAULT_FEATURES)
-        self.bases[:] = (json.loads((DATA / "bases_cn.json").read_text(encoding="utf-8"))
-                         + json.loads((DATA / "bases_us.json").read_text(encoding="utf-8")))
+        self.bases[:] = []
+        for p in sorted(DATA.glob("bases_*.json")):
+            self.bases.extend(json.loads(p.read_text(encoding="utf-8")))
         self.deployed_units[:] = []
         self.missions.clear()
         self.groups.clear()
@@ -367,8 +376,8 @@ class StateUIMixin:
         self.map_view.update()
         self.overview.update()
         self.setWindowTitle(f"{APP_NAME} v{VERSION} · {self.scenario.get('name', '')}")
-        self.statusBar().showMessage("新建想定：第一岛链 · 初始部署", 4000)
-        self._log("新建想定：第一岛链 · 初始部署")
+        self.statusBar().showMessage("新建想定：全球 · 初始部署", 4000)
+        self._log("新建想定：全球 · 初始部署")
 
     # ---------------- 主菜单 ----------------
     def _open_main_menu(self):
@@ -439,6 +448,12 @@ class StateUIMixin:
         dlg.exec()
 
     # ---------------- 快速战斗 ----------------
+    @staticmethod
+    def _quick_battle_area_label(name, lat, lon):
+        lat_s = f"{abs(lat):.0f}°{'N' if lat >= 0 else 'S'}"
+        lon_s = f"{abs(lon):.0f}°{'E' if lon >= 0 else 'W'}"
+        return f"{name}（{lat_s}, {lon_s}）"
+
     def _quick_battle_own_units(self, typ, nation):
         if typ == "a2a":
             cats = {"fighter"}
@@ -524,8 +539,8 @@ class StateUIMixin:
         dlon = d_km / (111.32 * math.cos(math.radians(lat)))
         own_lon = lon - dlon / 2.0
         enemy_lon = lon + dlon / 2.0
-        own_lon = max(105.0, min(150.0, own_lon))
-        enemy_lon = max(105.0, min(150.0, enemy_lon))
+        own_lon = ((own_lon + 180.0) % 360.0) - 180.0
+        enemy_lon = ((enemy_lon + 180.0) % 360.0) - 180.0
         btime = QDateTime(2026, 12, 15, hour, 0, 0)
 
         self.deployed_units.clear()
@@ -574,7 +589,7 @@ class StateUIMixin:
         self.scenario = {
             "id": "quick_battle",
             "name": f"快速战斗 · {dict(self.QUICK_BATTLE_TYPES).get(typ, typ)} · {area_label}",
-            "map": self.scenario.get("map", "first_island_chain"),
+            "map": self.scenario.get("map", "global"),
             "time": btime.toString(Qt.ISODate),
             "notes": "快速战斗（简化）：双方 1v1 自动接战；天气/地形未建模。",
             "deployments": [],
@@ -633,7 +648,7 @@ class StateUIMixin:
         form.addRow("初始间距", sep_combo)
         area_combo = QComboBox()
         for name, lat, lon in self.QUICK_BATTLE_AREAS:
-            area_combo.addItem(f"{name}（{lat:.0f}N, {lon:.0f}E）",
+            area_combo.addItem(self._quick_battle_area_label(name, lat, lon),
                                (name, lat, lon))
         form.addRow("战斗区域", area_combo)
         time_combo = QComboBox()

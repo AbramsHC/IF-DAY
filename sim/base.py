@@ -132,6 +132,7 @@ def place_around(base: dict, index: int, count: int, radius_deg: float = 0.22):
     lat = float(base["lat"]) + radius_deg * math.sin(ang)
     lon = float(base["lon"]) + radius_deg * math.cos(ang) / max(
         math.cos(math.radians(float(base["lat"]))), 0.1)
+    lon = ((lon + 180.0) % 360.0) - 180.0
     return round(lat, 4), round(lon, 4)
 
 

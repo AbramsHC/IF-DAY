@@ -1,0 +1,1639 @@
+[
+ {
+  "id": "base_pearl_harbor",
+  "name": "珍珠港海军基地",
+  "category": "naval_base",
+  "nation": "US",
+  "lat": 21.35,
+  "lon": -157.95,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 8,
+   "drydocks": 1,
+   "repair_level": 3,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 800000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USN"
+ },
+ {
+  "id": "base_hickam",
+  "name": "希卡姆空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 21.32,
+  "lon": -157.92,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_eielson",
+  "name": "艾尔森空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 64.67,
+  "lon": -147.1,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_elmendorf",
+  "name": "埃尔门多夫空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 61.25,
+  "lon": -149.8,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_kitsap",
+  "name": "基察普海军基地",
+  "category": "naval_base",
+  "nation": "US",
+  "lat": 47.72,
+  "lon": -122.63,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 8,
+   "drydocks": 1,
+   "repair_level": 3,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 800000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USN"
+ },
+ {
+  "id": "base_san_diego",
+  "name": "圣迭戈海军基地",
+  "category": "naval_base",
+  "nation": "US",
+  "lat": 32.68,
+  "lon": -117.13,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 8,
+   "drydocks": 1,
+   "repair_level": 3,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 800000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USN"
+ },
+ {
+  "id": "base_whidbey",
+  "name": "惠德比岛海军航空站",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 48.35,
+  "lon": -122.66,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USN"
+ },
+ {
+  "id": "base_travis",
+  "name": "特拉维斯空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 38.26,
+  "lon": -121.93,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_mcchord",
+  "name": "麦科德空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 47.14,
+  "lon": -122.49,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_wainwright",
+  "name": "温赖特堡",
+  "category": "ground_base",
+  "nation": "US",
+  "lat": 64.85,
+  "lon": -147.72,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USA"
+ },
+ {
+  "id": "base_langley",
+  "name": "兰利空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 37.08,
+  "lon": -76.36,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_seymour_johnson",
+  "name": "西摩·约翰逊空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 35.34,
+  "lon": -77.96,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_shaw",
+  "name": "肖空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 33.97,
+  "lon": -80.47,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_whiteman",
+  "name": "怀特曼空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 38.73,
+  "lon": -93.55,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_barksdale",
+  "name": "巴克斯代尔空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 32.5,
+  "lon": -93.66,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_tinker",
+  "name": "廷克空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 35.41,
+  "lon": -97.39,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_offutt",
+  "name": "奥福特空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 41.12,
+  "lon": -95.91,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_beale",
+  "name": "比尔空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 39.14,
+  "lon": -121.44,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_eglin",
+  "name": "埃格林空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 30.48,
+  "lon": -86.53,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_hurlburt",
+  "name": "赫尔伯特机场",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 30.43,
+  "lon": -86.69,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_cherry_point",
+  "name": "切里波因特海军陆战队航空站",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 34.9,
+  "lon": -76.88,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USMC"
+ },
+ {
+  "id": "base_beaufort",
+  "name": "博福特海军陆战队航空站",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 32.48,
+  "lon": -80.72,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USMC"
+ },
+ {
+  "id": "base_miramar",
+  "name": "米拉马尔海军陆战队航空站",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 32.87,
+  "lon": -117.14,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USMC"
+ },
+ {
+  "id": "base_yuma",
+  "name": "尤马海军陆战队航空站",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 32.66,
+  "lon": -114.59,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USMC"
+ },
+ {
+  "id": "base_camp_pendleton",
+  "name": "彭德尔顿营",
+  "category": "ground_base",
+  "nation": "US",
+  "lat": 33.3,
+  "lon": -117.38,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USMC"
+ },
+ {
+  "id": "base_camp_lejeune",
+  "name": "勒琼营",
+  "category": "ground_base",
+  "nation": "US",
+  "lat": 34.6,
+  "lon": -77.33,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USMC"
+ },
+ {
+  "id": "base_fort_liberty",
+  "name": "自由堡",
+  "category": "ground_base",
+  "nation": "US",
+  "lat": 35.14,
+  "lon": -79.0,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USA"
+ },
+ {
+  "id": "base_fort_cavazos",
+  "name": "卡瓦佐斯堡",
+  "category": "ground_base",
+  "nation": "US",
+  "lat": 31.13,
+  "lon": -97.78,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USA"
+ },
+ {
+  "id": "base_fort_bliss",
+  "name": "布利斯堡",
+  "category": "ground_base",
+  "nation": "US",
+  "lat": 31.81,
+  "lon": -106.42,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USA"
+ },
+ {
+  "id": "base_fort_campbell",
+  "name": "坎贝尔堡",
+  "category": "ground_base",
+  "nation": "US",
+  "lat": 36.67,
+  "lon": -87.46,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USA"
+ },
+ {
+  "id": "base_fort_stewart",
+  "name": "斯图尔特堡",
+  "category": "ground_base",
+  "nation": "US",
+  "lat": 32.0,
+  "lon": -81.6,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USA"
+ },
+ {
+  "id": "base_bondsteel",
+  "name": "邦德斯蒂尔营",
+  "category": "ground_base",
+  "nation": "US",
+  "lat": 42.19,
+  "lon": 21.55,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USA"
+ },
+ {
+  "id": "base_fort_drum",
+  "name": "德拉姆堡",
+  "category": "ground_base",
+  "nation": "US",
+  "lat": 44.05,
+  "lon": -75.75,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USA"
+ },
+ {
+  "id": "base_malmstrom",
+  "name": "马尔姆斯特伦空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 47.51,
+  "lon": -111.19,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_fe_warren",
+  "name": "沃伦空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 41.15,
+  "lon": -104.86,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_fairchild",
+  "name": "费尔柴尔德空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 47.62,
+  "lon": -117.65,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_ramstein",
+  "name": "拉姆施泰因空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 49.44,
+  "lon": 7.6,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_spangdahlem",
+  "name": "施庞达勒姆空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 49.98,
+  "lon": 6.7,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_lakenheath",
+  "name": "莱肯希思空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 52.41,
+  "lon": 0.56,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_mildenhall",
+  "name": "米尔登霍尔空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 52.36,
+  "lon": 0.48,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_aviano",
+  "name": "阿维亚诺空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 46.03,
+  "lon": 12.6,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_rota",
+  "name": "罗塔海军基地",
+  "category": "naval_base",
+  "nation": "US",
+  "lat": 36.63,
+  "lon": -6.35,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 8,
+   "drydocks": 1,
+   "repair_level": 3,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 800000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USN"
+ },
+ {
+  "id": "base_naples",
+  "name": "那不勒斯海军基地",
+  "category": "naval_base",
+  "nation": "US",
+  "lat": 40.85,
+  "lon": 14.27,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "berths": 8,
+   "drydocks": 1,
+   "repair_level": 3,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 800000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USN"
+ },
+ {
+  "id": "base_sigonella",
+  "name": "锡戈内拉海军航空站",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 37.4,
+  "lon": 14.92,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USN"
+ },
+ {
+  "id": "base_stuttgart",
+  "name": "斯图加特驻军基地",
+  "category": "ground_base",
+  "nation": "US",
+  "lat": 48.78,
+  "lon": 9.18,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USA"
+ },
+ {
+  "id": "base_grafenwoehr",
+  "name": "格拉芬沃尔训练区",
+  "category": "ground_base",
+  "nation": "US",
+  "lat": 49.72,
+  "lon": 11.91,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USA"
+ },
+ {
+  "id": "base_moron",
+  "name": "莫龙空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 37.17,
+  "lon": -5.61,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_lajes",
+  "name": "拉日什机场",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 38.76,
+  "lon": -27.09,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_al_udeid",
+  "name": "乌代德空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 25.12,
+  "lon": 51.31,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_al_dhafra",
+  "name": "达夫拉空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 24.25,
+  "lon": 54.55,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_isa",
+  "name": "伊萨空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 26.13,
+  "lon": 50.5,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USN"
+ },
+ {
+  "id": "base_arifjan",
+  "name": "阿里夫詹营",
+  "category": "ground_base",
+  "nation": "US",
+  "lat": 29.08,
+  "lon": 48.14,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "garrison": 8000,
+   "repair_level": 2,
+   "fuel_kg": 2000000.0,
+   "ammo_kg": 1000000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USA"
+ },
+ {
+  "id": "base_lemonnier",
+  "name": "莱蒙尼尔营",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 11.55,
+  "lon": 43.16,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_diego_garcia",
+  "name": "迪戈加西亚空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 7.32,
+  "lon": 72.41,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_tindal",
+  "name": "廷德尔空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 14.52,
+  "lon": 132.38,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_guantanamo",
+  "name": "关塔那摩湾基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 19.9,
+  "lon": -75.15,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USN"
+ },
+ {
+  "id": "base_soto_cano",
+  "name": "索托卡诺空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 14.38,
+  "lon": -87.62,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USA"
+ },
+ {
+  "id": "base_incirlik",
+  "name": "因吉尔利克空军基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 37.0,
+  "lon": 35.43,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USAF"
+ },
+ {
+  "id": "base_darwin",
+  "name": "达尔文海军陆战队基地",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 12.43,
+  "lon": 130.85,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USMC"
+ },
+ {
+  "id": "base_jacksonville",
+  "name": "杰克逊维尔海军航空站",
+  "category": "airbase",
+  "nation": "US",
+  "lat": 30.24,
+  "lon": -81.68,
+  "state": "idle",
+  "silent": false,
+  "datalink": "us_link16",
+  "sensors": [],
+  "weapons": [],
+  "capacity": {
+   "parking": 96,
+   "runways": [
+    {
+     "length_m": 3000.0,
+     "heading_deg": 0.0
+    }
+   ],
+   "repair_level": 3,
+   "fuel_kg": 3000000.0,
+   "ammo_kg": 1500000.0
+  },
+  "confidence": "estimate",
+  "source": "公开资料估算：2026-12 美军全球主要基地/前沿分遣（强敌口径）",
+  "notes": "全球扩展基地；数量/归属按公开资料量级估算。",
+  "service": "USN"
+ }
+]

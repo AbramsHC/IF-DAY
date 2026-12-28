@@ -31,6 +31,17 @@
 | hhq_9a | [HQ-9](https://en.wikipedia.org/wiki/HQ-9) |
 | yj_18 | [YJ-18](https://en.wikipedia.org/wiki/YJ-18) |
 
+## 全球基地与地图
+
+| 条目 | 主要参考 |
+|---|---|
+| 全球陆海轮廓 | Natural Earth 1:110m land（公有领域） |
+| 美军全球基地 | [List of United States military bases](https://en.wikipedia.org/wiki/List_of_United_States_military_bases)、美国国防部 Base Structure Report |
+| 中国西部/海外基地 | [PLA Support Base in Djibouti](https://en.wikipedia.org/wiki/People%27s_Liberation_Army_Support_Base_in_Djibouti)、公开基地/机场资料 |
+
+全球扩展基地的坐标、驻军归属和单位数量均为 **estimate**；每个新基地先配置一个
+代表性公开估算单位，不代表完整的基地编制，后续可按基地继续补充。
+
 ## 复核清单
 
 - [ ] 每一条 `estimate` 至少要找到第二个独立来源

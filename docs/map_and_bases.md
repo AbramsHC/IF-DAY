@@ -2,27 +2,34 @@
 
 ## 地图
 
-`data/maps/first_island_chain.json`
+`data/maps/global.json`（默认）；历史 `data/maps/first_island_chain.json` 保留。
 
 ```json
 {
-  "id": "first_island_chain",
-  "name": "第一岛链",
-  "bounds": {"west": 105.0, "east": 150.0, "south": 5.0, "north": 45.0},
-  "ref": {"lat": 25.0, "lon": 130.0},
+  "id": "global",
+  "name": "全球",
+  "bounds": {"west": -180.0, "east": 180.0, "south": -60.0, "north": 80.0},
+  "ref": {"lat": 20.0, "lon": 0.0},
   "land": [[ring, ...], ...],
   "source": "Natural Earth 1:110m land（公有领域）"
 }
 ```
 
 - 来源：Natural Earth 1:110m land（公有领域），裁剪 + 取整到 4 位小数
-- 14 个多边形 / 322 个顶点
-- 精度：1:110m，适合战役级推演；小岛（如关岛）会被简化掉，需要更细地图时换 1:10m 重跑 `tools/build_map.py`
-- 比例尺：等距圆柱近似（`sim/geo.py`），几千公里内误差可接受
+- 118 个多边形 / 4380 个顶点；覆盖 -60°S–80°N，不含南极洲和极北区域
+- 地图瓦片为 Web Mercator；离线海陆轮廓为等距圆柱近似（`sim/geo.py`）
+- 东西方向按世界副本循环，经度在 `geo.to_xy` 中折到相对参考点最近的一侧；跨 180° 的单位/基地不会出现“绕地球一整圈”的长距离
+- 精度：1:110m，适合战役级推演；小岛会被简化掉，需要更细地图时换 1:10m 重跑 `tools/build_global_map.py`
+- 全球视图的初始缩放允许略微裁掉两侧经度，避免世界副本在屏幕内重复；拖动或全景图可查看其余区域
 
 ## 基地单位
 
-`data/bases_cn.json`（73 个）+ `data/bases_us.json`（19 个）
+`data/bases_cn.json`（77 个）+ `data/bases_us.json`（19 个）+
+`data/bases_global_cn.json`（12 个）+ `data/bases_global_us.json`（60 个），共 168 个。
+
+全球扩展基地由 `tools/build_global_forces.py` 生成；每个新基地至少配一个代表性基地单位。
+美国扩展到本土、阿拉斯加、夏威夷、欧洲、中东、迪戈加西亚、澳大利亚和加勒比；
+中国补充西部战区、新疆/西藏/西南机场、西部雷达/防空和吉布提保障基地。
 
 | 类别 | 含义 | capacity 字段 |
 |---|---|---|
@@ -51,16 +58,19 @@ Ctrl/Shift 多选。
 
 ## 工具
 
-- `tools/build_map.py`：从 Natural Earth 裁地图
-- `tools/validate.py`：校验坐标在地图内、引用有效
-- `sim/geo.py`：haversine / 方位角 / 经纬度↔平面 / 点在陆地
+- `tools/build_global_map.py`：从 Natural Earth 生成全球底图
+- `tools/build_global_forces.py`：生成全球扩展基地、基地单位和初始部署
+- `tools/build_stationing.py`：合并新单位并重建编制表
+- `tools/validate.py`：校验坐标在全球地图内、引用有效
+- `sim/geo.py`：haversine / 方位角 / 经纬度↔平面 / 经度环绕 / 点在陆地
 
 
 ## 编制表
 
-- `data/stationing.json`：507 个单位的驻扎分配（`unit` / `base` / `service` / `count`）。
+- `data/stationing.json`：579 个单位的驻扎分配（`unit` / `base` / `service` / `count`）。
+- `data/stationing_global.json`：新增 72 个全球基地单位→基地的映射和估算数量，构建时并入 `stationing.json`。
 - 生成：`python tools/build_stationing.py`，同时输出 `docs/编制表.md` 和 `docs/编制表.csv`。
-- 游戏内：**窗口 → 编制表...** 查看编制；**模式 → 完整编制** 清空当前部署并按表生成 507 个单位；同时清空选择/攻击上下文/地图选中、保存关联、战损与拦截统计、接触标记/过滤和日志，避免沿用上一个想定的状态。启动时也默认载入完整编制。
+- 游戏内：**窗口 → 编制表...** 查看编制；**模式 → 完整编制** 清空当前部署并按表生成 579 个单位；同时清空选择/攻击上下文/地图选中、保存关联、战损与拦截统计、接触标记/过滤和日志，避免沿用上一个想定的状态。启动时也默认载入完整编制。
 - `count` 取自大纲条目名称括号里的 辆/艘/架 数量（如“约 1 320 辆”），没有的记为 null（表格显示 —）；个别基地按公开资料估算覆盖数量（`BASE_COUNT_OVERRIDES`）。
 - 同一机型在多个基地轮换时使用基地专用单位模板（如 `f15e_kadena` / `f16cd_kadena`），避免重复分配同一个 unit id。
 - 基地级编制说明见 `docs/基地配置/`。
@@ -96,7 +106,7 @@ Ctrl/Shift 多选。
   - `port_rows(base, usage, coastal)`：从 `berths / drydocks` 派生一个
     `<基地名>港区` 港口，带泊位占用和干船坞数量；非沿海非海军基地不生成。
 - 新增 `sim/coastline.py`：
-  - 基于 `first_island_chain.json` 的 1:110m land 多边形，计算基地到最近
+  - 基于当前地图（全球扩展为 `global.json`）的 1:110m land 多边形，计算基地到最近
     海岸线段的近似距离（`distance_to_coast_km`）。
   - `<= 50 km` 判为“沿海”，`50–150 km` 为“近岸”，更远且位于陆地为“内陆”；
     海军基地至少判为沿海。

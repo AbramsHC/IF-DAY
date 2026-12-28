@@ -6,6 +6,8 @@
 
 from __future__ import annotations
 
+import math
+
 from PySide6.QtCore import Qt, QPointF, QRectF, Signal
 from PySide6.QtGui import QColor, QFont, QPainter, QPainterPath, QPen, QPolygonF
 from PySide6.QtWidgets import QWidget
@@ -24,10 +26,10 @@ class OverviewMap(QWidget):
         self.units = units
         self.view_bounds = None
         b = map_data.get("bounds", {})
-        self.west = float(b.get("west", 105.0))
-        self.east = float(b.get("east", 150.0))
-        self.south = float(b.get("south", 5.0))
-        self.north = float(b.get("north", 45.0))
+        self.west = float(b.get("west", -180.0))
+        self.east = float(b.get("east", 180.0))
+        self.south = float(b.get("south", -60.0))
+        self.north = float(b.get("north", 80.0))
         self.ref_lat = (self.south + self.north) * 0.5
         self.ref_lon = (self.west + self.east) * 0.5
         self.scale = 1.0
@@ -39,11 +41,26 @@ class OverviewMap(QWidget):
         self.setCursor(Qt.PointingHandCursor)
         self._fit()
 
+    def _xy(self, lat: float, lon: float):
+        # 全景图需要把 -180 和 +180 放在两侧，不能使用会折返的全球
+        # 平面坐标（geo.to_xy），因此这里用等距圆柱直接展开。
+        cos0 = math.cos(math.radians(self.ref_lat))
+        x = math.radians(lon - self.ref_lon) * cos0 * geo.EARTH_R
+        y = math.radians(lat - self.ref_lat) * geo.EARTH_R
+        return x, y
+
+    def _latlon(self, x: float, y: float):
+        lat = self.ref_lat + math.degrees(y / geo.EARTH_R)
+        lon = self.ref_lon + math.degrees(
+            x / (geo.EARTH_R * math.cos(math.radians(self.ref_lat))))
+        return lat, lon
+
     def _fit(self):
         w, h = max(self.width(), 1), max(self.height(), 1)
-        x0, y0 = geo.to_xy(self.south, self.west, self.ref_lat, self.ref_lon)
-        x1, y1 = geo.to_xy(self.north, self.east, self.ref_lat, self.ref_lon)
-        self.scale = min((w - 10) / max(x1 - x0, 1.0), (h - 10) / max(y1 - y0, 1.0))
+        x0, y0 = self._xy(self.south, self.west)
+        x1, y1 = self._xy(self.north, self.east)
+        self.scale = min((w - 10) / max(abs(x1 - x0), 1.0),
+                         (h - 10) / max(abs(y1 - y0), 1.0))
         self.ox = w * 0.5 - (x0 + x1) * 0.5 * self.scale
         self.oy = h * 0.5 + (y0 + y1) * 0.5 * self.scale
 
@@ -52,13 +69,13 @@ class OverviewMap(QWidget):
         self._fit()
 
     def _screen(self, lat: float, lon: float) -> QPointF:
-        x, y = geo.to_xy(lat, lon, self.ref_lat, self.ref_lon)
+        x, y = self._xy(lat, lon)
         return QPointF(x * self.scale + self.ox, -y * self.scale + self.oy)
 
     def _latlon_at(self, pos: QPointF):
         x = (pos.x() - self.ox) / self.scale
         y = -(pos.y() - self.oy) / self.scale
-        return geo.to_latlon(x, y, self.ref_lat, self.ref_lon)
+        return self._latlon(x, y)
 
     def set_view_bounds(self, bounds):
         self.view_bounds = bounds

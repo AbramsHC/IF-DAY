@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""生成正式编制表：把全部单位分配到基地（当前 507 个）。
+"""生成全球正式编制表：把全部单位分配到基地（含全球扩展基地分遣队）。
 
 输出：
     data/stationing.json
@@ -777,13 +777,17 @@ FALLBACK = {
 }
 
 
-def assign(units):
+def assign(units, extra=None):
+    extra = extra or {}
     result = {}
     rr = Counter()
     unassigned = []
     for u in units:
         uid = u["id"]
         svc_raw = service_of(u)
+        if uid in extra:
+            result[uid] = extra[uid]["base"]
+            continue
         if uid in EXPLICIT:
             result[uid] = EXPLICIT[uid]
             continue
@@ -802,10 +806,15 @@ def assign(units):
 
 def main():
     units = load_units()
-    bases = (json.loads((DATA / "bases_cn.json").read_text(encoding="utf-8"))
-             + json.loads((DATA / "bases_us.json").read_text(encoding="utf-8")))
+    bases = []
+    for p in sorted(DATA.glob("bases_*.json")):
+        bases.extend(json.loads(p.read_text(encoding="utf-8")))
     base_by_id = {b["id"]: b for b in bases}
-    assignment, unassigned = assign(units)
+    extra_path = DATA / "stationing_global.json"
+    extra_rows = (json.loads(extra_path.read_text(encoding="utf-8"))
+                  if extra_path.exists() else [])
+    extra = {r["unit"]: r for r in extra_rows}
+    assignment, unassigned = assign(units, extra)
     if unassigned:
         print("UNASSIGNED:", len(unassigned), unassigned[:40])
         return
@@ -820,12 +829,16 @@ def main():
         if bid not in base_by_id:
             print("BAD BASE", u["id"], bid)
             return
+        ex = extra.get(u["id"])
         rec = {
             "unit": u["id"], "base": bid, "service": service_of(u),
-            "count": BASE_COUNT_OVERRIDES.get(
-                (bid, u["id"]), count_of(u)),
+            "count": (ex.get("count") if ex is not None else
+                      BASE_COUNT_OVERRIDES.get((bid, u["id"]), count_of(u))),
         }
-        if bid in BASE_SOURCES:
+        if ex is not None:
+            rec["confidence"] = ex.get("confidence", "estimate")
+            rec["source"] = ex.get("source", "")
+        elif bid in BASE_SOURCES:
             rec["confidence"] = "estimate"
             rec["source"] = BASE_SOURCES[bid]
         records.append(rec)
@@ -843,9 +856,10 @@ def main():
 
     unit_by_id = {u["id"]: u for u in units}
     # Markdown
-    lines = ["# 第一岛链 · 正式编制表", "",
+    lines = ["# 全球 · 正式编制表", "",
              "由 `tools/build_stationing.py` 生成；单位→基地；数量取自大纲条目"
-             "（括注中的辆/艘/架数，无括注的记为 —）。", "",
+             "（括注中的辆/艘/架数，无括注的记为 —）；"
+             "新增全球基地分遣队的数量来自公开估算。", "",
              "## 汇总", "", "| 军种 | 单位数 |", "|---|---:|"]
     for svc in SERVICE_ORDER:
         if by_service.get(svc):
