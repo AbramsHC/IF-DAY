@@ -9,6 +9,7 @@
 - 新增 `data/maps/global.json`、`data/scenarios/global.json`、`data/bases_global_*.json`、`data/units_global_*.json`、`data/stationing_global.json` 及对应构建工具。
 - 跨 180° 的平面坐标、地面/空中移动、燃油消耗和编队跟随按最短方向处理；快速战斗增加美国西海岸、夏威夷、阿拉斯加、北大西洋、地中海、波斯湾、印度洋和澳大利亚北部区域。
 - 自动化测试增至 36 项。
+- Android 全屏白边排查：iQOO Z10 Turbo Pro / Android 15 上补 `windowFullscreen`、透明系统栏和 `shortEdges` 挖孔模式；生成 2.1.11 真机测试包（versionCode 102810408），待确认系统导航栏是否完全隐藏。
 
 ## v2.1.11 — 2026-12-25
 

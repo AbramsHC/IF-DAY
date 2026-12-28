@@ -1,0 +1,17 @@
+<resources>
+    <!-- p4a 的默认 display_cutout=never 会省略这些属性，导致 Android 15
+         等设备出现白色状态栏/挖孔安全区/导航栏。重建 APK 时把此 style
+         合并到 res/values/styles.xml，或给 p4a 传 --display-cutout shortEdges。 -->
+    <style name="KivySupportCutout">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
