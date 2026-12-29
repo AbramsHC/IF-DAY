@@ -1,0 +1,30 @@
+{
+  "id": "russia_basic_2026_12",
+  "name": "俄罗斯基础数据包",
+  "nation": "RU",
+  "status": "collected_not_integrated",
+  "compiled": "2026-12-29",
+  "source_review": "2026-12-29",
+  "source_file": "sources_ru.md",
+  "counts": {
+    "datalinks": 6,
+    "weapons": 55,
+    "sensors": 26,
+    "units": 64,
+    "bases": 44,
+    "stationing": 64
+  },
+  "files": {
+    "datalinks": "datalinks_ru.json",
+    "weapons": "weapons_ru.json",
+    "sensors": "sensors_ru.json",
+    "units": "units_ru.json",
+    "bases": "bases_ru.json",
+    "stationing": "stationing_ru.json"
+  },
+  "notes": [
+    "数据包未接入主游戏；主加载器只读取 data/ 顶层文件。",
+    "数值为公开资料量级估计，不代表实时情报。",
+    "单位为装备/部队模板，不是逐团逐营的完整战斗序列。"
+  ]
+}

@@ -1,0 +1,578 @@
+[
+  {
+    "unit": "ru_su57",
+    "base": "ru_base_dzyomgi",
+    "service": "Russian Aerospace Forces",
+    "count": 12,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_su35s",
+    "base": "ru_base_kubinka",
+    "service": "Russian Aerospace Forces",
+    "count": 24,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_su30sm2",
+    "base": "ru_base_ostrov",
+    "service": "Russian Aerospace Forces",
+    "count": 24,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_su34",
+    "base": "ru_base_yeysk",
+    "service": "Russian Aerospace Forces",
+    "count": 24,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_mig31bm",
+    "base": "ru_base_monchegorsk",
+    "service": "Russian Aerospace Forces",
+    "count": 24,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_mig31k",
+    "base": "ru_base_akhtubinsk",
+    "service": "Russian Aerospace Forces",
+    "count": 10,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_su27sm3",
+    "base": "ru_base_belbek",
+    "service": "Russian Aerospace Forces",
+    "count": 24,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_mig29smt",
+    "base": "ru_base_saky",
+    "service": "Russian Aerospace Forces",
+    "count": 24,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_su33",
+    "base": "ru_base_severomorsk",
+    "service": "Russian Navy",
+    "count": 16,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_mig29k",
+    "base": "ru_base_severomorsk",
+    "service": "Russian Navy",
+    "count": 16,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_tu22m3",
+    "base": "ru_base_belaya",
+    "service": "Russian Aerospace Forces",
+    "count": 16,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_tu95ms",
+    "base": "ru_base_engels",
+    "service": "Russian Aerospace Forces",
+    "count": 16,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_tu160",
+    "base": "ru_base_engels",
+    "service": "Russian Aerospace Forces",
+    "count": 8,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_il76md90a",
+    "base": "ru_base_chkalovsky",
+    "service": "Russian Aerospace Forces",
+    "count": 20,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_an124",
+    "base": "ru_base_chkalovsky",
+    "service": "Russian Aerospace Forces",
+    "count": 8,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_il78m",
+    "base": "ru_base_chkalovsky",
+    "service": "Russian Aerospace Forces",
+    "count": 8,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_a50u",
+    "base": "ru_base_chkalovsky",
+    "service": "Russian Aerospace Forces",
+    "count": 6,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_il22pp",
+    "base": "ru_base_chkalovsky",
+    "service": "Russian Aerospace Forces",
+    "count": 8,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_yak130",
+    "base": "ru_base_kubinka",
+    "service": "Russian Aerospace Forces",
+    "count": 30,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_mi8amt",
+    "base": "ru_base_kant",
+    "service": "Russian Aerospace Forces",
+    "count": 16,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_ka52",
+    "base": "ru_base_dzhankoy",
+    "service": "Russian Aerospace Forces",
+    "count": 16,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_mi28nm",
+    "base": "ru_base_rostov",
+    "service": "Russian Aerospace Forces",
+    "count": 16,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_t90m",
+    "base": "ru_base_gusev",
+    "service": "Russian Ground Forces",
+    "count": 31,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_t80bvm",
+    "base": "ru_base_gusev",
+    "service": "Russian Ground Forces",
+    "count": 31,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_t72b3m",
+    "base": "ru_base_dushanbe",
+    "service": "Russian Ground Forces",
+    "count": 31,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_bmp3",
+    "base": "ru_base_gusev",
+    "service": "Russian Ground Forces",
+    "count": 30,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_bmp2m",
+    "base": "ru_base_gyumri",
+    "service": "Russian Ground Forces",
+    "count": 30,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_btr82a",
+    "base": "ru_base_dushanbe",
+    "service": "Russian Ground Forces",
+    "count": 30,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_2s19m2",
+    "base": "ru_base_luga",
+    "service": "Russian Ground Forces",
+    "count": 18,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_2s35",
+    "base": "ru_base_luga",
+    "service": "Russian Ground Forces",
+    "count": 18,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_tornado_s",
+    "base": "ru_base_luga",
+    "service": "Russian Ground Forces",
+    "count": 12,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_tos1a",
+    "base": "ru_base_luga",
+    "service": "Russian Ground Forces",
+    "count": 6,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_iskander_m",
+    "base": "ru_base_luga",
+    "service": "Russian Ground Forces",
+    "count": 12,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_iskander_k",
+    "base": "ru_base_chernyakhovsk",
+    "service": "Russian Ground Forces",
+    "count": 8,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_s400",
+    "base": "ru_base_belbek",
+    "service": "Russian Aerospace Forces",
+    "count": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_s300v4",
+    "base": "ru_base_gyumri",
+    "service": "Russian Ground Forces",
+    "count": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_s350",
+    "base": "ru_base_rostov",
+    "service": "Russian Aerospace Forces",
+    "count": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_buk_m3",
+    "base": "ru_base_pskov",
+    "service": "Russian Ground Forces",
+    "count": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_tor_m2",
+    "base": "ru_base_ostrov",
+    "service": "Russian Ground Forces",
+    "count": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_pantsir_s1",
+    "base": "ru_base_hmeimim",
+    "service": "Russian Aerospace Forces",
+    "count": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_krasukha4",
+    "base": "ru_base_rostov",
+    "service": "Russian Ground Forces",
+    "count": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_command_post",
+    "base": "ru_base_moscow",
+    "service": "Joint Command",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_bmd4m",
+    "base": "ru_base_pskov",
+    "service": "Russian Airborne Forces",
+    "count": 31,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_btr_mdm",
+    "base": "ru_base_pskov",
+    "service": "Russian Airborne Forces",
+    "count": 30,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_2s9_nona",
+    "base": "ru_base_pskov",
+    "service": "Russian Airborne Forces",
+    "count": 12,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_kuznetsov",
+    "base": "ru_base_severomorsk",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_pyotr",
+    "base": "ru_base_severomorsk",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_marshal_ustinov",
+    "base": "ru_base_severomorsk",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_admiral_ushakov",
+    "base": "ru_base_severomorsk",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_admiral_gorshkov",
+    "base": "ru_base_severomorsk",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_admiral_grigorovich",
+    "base": "ru_base_sevastopol",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_steregushchiy",
+    "base": "ru_base_baltiysk",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_karakurt",
+    "base": "ru_base_sevastopol",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_buyan_m",
+    "base": "ru_base_kaspiysk",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_borei_a",
+    "base": "ru_base_gadzhiyevo",
+    "service": "Russian Navy",
+    "count": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_yasen_m",
+    "base": "ru_base_gadzhiyevo",
+    "service": "Russian Navy",
+    "count": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_kilo",
+    "base": "ru_base_novorossiysk",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_oscar_ii",
+    "base": "ru_base_petropavlovsk",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_delta_iv",
+    "base": "ru_base_severomorsk",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_ivan_gren",
+    "base": "ru_base_vladivostok",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_yars",
+    "base": "ru_base_yoshkar_ola",
+    "service": "Strategic Rocket Forces",
+    "count": 6,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_topol_m",
+    "base": "ru_base_tatishchevo",
+    "service": "Strategic Rocket Forces",
+    "count": 6,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_avangard",
+    "base": "ru_base_dombarovsky",
+    "service": "Strategic Rocket Forces",
+    "count": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_sarmat",
+    "base": "ru_base_uzhur",
+    "service": "Strategic Rocket Forces",
+    "count": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  }
+]

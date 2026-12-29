@@ -1,0 +1,2795 @@
+[
+  {
+    "id": "ru_su57",
+    "name": "苏-57",
+    "category": "fighter",
+    "dimensions_m": {
+      "length": 20.4,
+      "wingspan": 14.1
+    },
+    "mass_kg": {
+      "empty": 18000.0,
+      "max_takeoff": 35000.0
+    },
+    "performance": {
+      "max_speed_mach": 2.0,
+      "max_speed_mps": 680.0,
+      "ceiling_m": 20000.0,
+      "combat_radius_m": 1500000.0,
+      "ferry_range_m": 3500000.0
+    },
+    "signatures": {
+      "rcs_m2": 0.5
+    },
+    "sensors": [
+      {
+        "sensor": "ru_n036",
+        "count": 1
+      },
+      {
+        "sensor": "ru_ols35",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_r77_1",
+        "count": 4
+      },
+      {
+        "weapon": "ru_r74m",
+        "count": 2
+      },
+      {
+        "weapon": "ru_kh59mk2",
+        "count": 2
+      }
+    ],
+    "crew": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "五代机；RCS/产能/实战状态均为公开量级估计",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_su35s",
+    "name": "苏-35S",
+    "category": "fighter",
+    "dimensions_m": {
+      "length": 21.9,
+      "wingspan": 15.3
+    },
+    "mass_kg": {
+      "empty": 18400.0,
+      "max_takeoff": 34500.0
+    },
+    "performance": {
+      "max_speed_mach": 2.25,
+      "max_speed_mps": 680.0,
+      "ceiling_m": 18000.0,
+      "combat_radius_m": 1600000.0,
+      "ferry_range_m": 3600000.0
+    },
+    "signatures": {
+      "rcs_m2": 3.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_irbis_e",
+        "count": 1
+      },
+      {
+        "sensor": "ru_ols35",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_r77_1",
+        "count": 6
+      },
+      {
+        "weapon": "ru_r74m",
+        "count": 4
+      },
+      {
+        "weapon": "ru_kh31a",
+        "count": 2
+      }
+    ],
+    "crew": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "四代半重型制空/多用途战斗机",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_su30sm2",
+    "name": "苏-30SM2",
+    "category": "fighter",
+    "dimensions_m": {
+      "length": 21.9,
+      "wingspan": 15.3
+    },
+    "mass_kg": {
+      "empty": 17700.0,
+      "max_takeoff": 34500.0
+    },
+    "performance": {
+      "max_speed_mach": 2.0,
+      "max_speed_mps": 680.0,
+      "ceiling_m": 17300.0,
+      "combat_radius_m": 1500000.0,
+      "ferry_range_m": 3000000.0
+    },
+    "signatures": {
+      "rcs_m2": 5.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_bars_r",
+        "count": 1
+      },
+      {
+        "sensor": "ru_ols_ue",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_r77_1",
+        "count": 6
+      },
+      {
+        "weapon": "ru_r74m",
+        "count": 4
+      },
+      {
+        "weapon": "ru_kh59mk2",
+        "count": 2
+      }
+    ],
+    "crew": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "双座多用途；SM2 换装/升级状态按公开报道取量级",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_su34",
+    "name": "苏-34",
+    "category": "bomber",
+    "dimensions_m": {
+      "length": 23.3,
+      "wingspan": 14.7
+    },
+    "mass_kg": {
+      "empty": 22500.0,
+      "max_takeoff": 45000.0
+    },
+    "performance": {
+      "max_speed_mach": 1.8,
+      "max_speed_mps": 550.0,
+      "ceiling_m": 15000.0,
+      "combat_radius_m": 1100000.0,
+      "ferry_range_m": 4000000.0
+    },
+    "signatures": {
+      "rcs_m2": 10.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_sh141",
+        "count": 1
+      },
+      {
+        "sensor": "ru_ols_ue",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_kh101",
+        "count": 2
+      },
+      {
+        "weapon": "ru_kh59mk2",
+        "count": 2
+      },
+      {
+        "weapon": "ru_kab1500lg",
+        "count": 2
+      },
+      {
+        "weapon": "ru_r74m",
+        "count": 2
+      }
+    ],
+    "crew": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "战斗轰炸机；载荷与航程为量级",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_mig31bm",
+    "name": "米格-31BM",
+    "category": "fighter",
+    "dimensions_m": {
+      "length": 22.7,
+      "wingspan": 13.5
+    },
+    "mass_kg": {
+      "empty": 21820.0,
+      "max_takeoff": 46200.0
+    },
+    "performance": {
+      "max_speed_mach": 2.83,
+      "max_speed_mps": 900.0,
+      "ceiling_m": 20600.0,
+      "combat_radius_m": 720000.0,
+      "ferry_range_m": 3300000.0
+    },
+    "signatures": {
+      "rcs_m2": 5.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_zalson_m",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_r33s",
+        "count": 4
+      },
+      {
+        "weapon": "ru_r37m",
+        "count": 2
+      },
+      {
+        "weapon": "ru_r74m",
+        "count": 2
+      }
+    ],
+    "crew": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "远程截击/空天防御",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_mig31k",
+    "name": "米格-31K（匕首载机）",
+    "category": "fighter",
+    "dimensions_m": {
+      "length": 22.7,
+      "wingspan": 13.5
+    },
+    "mass_kg": {
+      "empty": 21820.0,
+      "max_takeoff": 46200.0
+    },
+    "performance": {
+      "max_speed_mach": 2.83,
+      "max_speed_mps": 900.0,
+      "ceiling_m": 20600.0,
+      "combat_radius_m": 1500000.0,
+      "ferry_range_m": 3000000.0
+    },
+    "signatures": {
+      "rcs_m2": 5.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_zalson_m",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_kinzhal",
+        "count": 1
+      },
+      {
+        "weapon": "ru_r74m",
+        "count": 2
+      }
+    ],
+    "crew": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "匕首高超声速导弹载机；挂载与数量按公开报道量级",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_su27sm3",
+    "name": "苏-27SM3",
+    "category": "fighter",
+    "dimensions_m": {
+      "length": 21.9,
+      "wingspan": 14.7
+    },
+    "mass_kg": {
+      "empty": 18000.0,
+      "max_takeoff": 33000.0
+    },
+    "performance": {
+      "max_speed_mach": 2.0,
+      "max_speed_mps": 680.0,
+      "ceiling_m": 18000.0,
+      "combat_radius_m": 1000000.0,
+      "ferry_range_m": 3500000.0
+    },
+    "signatures": {
+      "rcs_m2": 5.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_bars_r",
+        "count": 1
+      },
+      {
+        "sensor": "ru_ols_ue",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_r27er",
+        "count": 4
+      },
+      {
+        "weapon": "ru_r74m",
+        "count": 4
+      },
+      {
+        "weapon": "ru_kh31a",
+        "count": 2
+      }
+    ],
+    "crew": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "苏-27 改进型；雷达用 Bars 量级近似",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_mig29smt",
+    "name": "米格-29SMT",
+    "category": "fighter",
+    "dimensions_m": {
+      "length": 17.3,
+      "wingspan": 11.4
+    },
+    "mass_kg": {
+      "empty": 11000.0,
+      "max_takeoff": 21000.0
+    },
+    "performance": {
+      "max_speed_mach": 2.0,
+      "max_speed_mps": 680.0,
+      "ceiling_m": 18000.0,
+      "combat_radius_m": 700000.0,
+      "ferry_range_m": 2100000.0
+    },
+    "signatures": {
+      "rcs_m2": 5.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_bars_r",
+        "count": 1
+      },
+      {
+        "sensor": "ru_ols_ue",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_r77_1",
+        "count": 4
+      },
+      {
+        "weapon": "ru_r74m",
+        "count": 2
+      },
+      {
+        "weapon": "ru_kh35u",
+        "count": 2
+      }
+    ],
+    "crew": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "轻型多用途战斗机；雷达性能按公开量级近似",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_su33",
+    "name": "苏-33",
+    "category": "fighter",
+    "dimensions_m": {
+      "length": 21.2,
+      "wingspan": 14.7
+    },
+    "mass_kg": {
+      "empty": 19600.0,
+      "max_takeoff": 33000.0
+    },
+    "performance": {
+      "max_speed_mach": 2.0,
+      "max_speed_mps": 680.0,
+      "ceiling_m": 18000.0,
+      "combat_radius_m": 1000000.0,
+      "ferry_range_m": 3000000.0
+    },
+    "signatures": {
+      "rcs_m2": 5.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_bars_r",
+        "count": 1
+      },
+      {
+        "sensor": "ru_ols_ue",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_r27er",
+        "count": 4
+      },
+      {
+        "weapon": "ru_r74m",
+        "count": 4
+      },
+      {
+        "weapon": "ru_kh31a",
+        "count": 2
+      }
+    ],
+    "crew": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "舰载重型战斗机；雷达用公开量级近似",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_mig29k",
+    "name": "米格-29K",
+    "category": "fighter",
+    "dimensions_m": {
+      "length": 17.3,
+      "wingspan": 11.4
+    },
+    "mass_kg": {
+      "empty": 11000.0,
+      "max_takeoff": 24500.0
+    },
+    "performance": {
+      "max_speed_mach": 2.0,
+      "max_speed_mps": 680.0,
+      "ceiling_m": 18000.0,
+      "combat_radius_m": 700000.0,
+      "ferry_range_m": 2000000.0
+    },
+    "signatures": {
+      "rcs_m2": 4.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_bars_r",
+        "count": 1
+      },
+      {
+        "sensor": "ru_ols_ue",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_r77_1",
+        "count": 4
+      },
+      {
+        "weapon": "ru_r74m",
+        "count": 2
+      },
+      {
+        "weapon": "ru_kh35u",
+        "count": 2
+      }
+    ],
+    "crew": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "舰载多用途战斗机",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_tu22m3",
+    "name": "图-22M3",
+    "category": "bomber",
+    "dimensions_m": {
+      "length": 42.5,
+      "wingspan": 34.3
+    },
+    "mass_kg": {
+      "empty": 50000.0,
+      "max_takeoff": 126000.0
+    },
+    "performance": {
+      "max_speed_mach": 1.88,
+      "max_speed_mps": 640.0,
+      "ceiling_m": 13300.0,
+      "combat_radius_m": 2200000.0,
+      "ferry_range_m": 7000000.0
+    },
+    "signatures": {
+      "rcs_m2": 15.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_sh141",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_kh32",
+        "count": 3
+      }
+    ],
+    "crew": 4,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "远程轰炸机；现役数量、Kh-32 挂载与升级状态均为公开量级",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_tu95ms",
+    "name": "图-95MS",
+    "category": "bomber",
+    "dimensions_m": {
+      "length": 49.1,
+      "wingspan": 51.1
+    },
+    "mass_kg": {
+      "empty": 90000.0,
+      "max_takeoff": 190000.0
+    },
+    "performance": {
+      "max_speed_mach": 0.83,
+      "max_speed_mps": 280.0,
+      "ceiling_m": 12000.0,
+      "combat_radius_m": 6400000.0,
+      "ferry_range_m": 15000000.0
+    },
+    "signatures": {
+      "rcs_m2": 20.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_sh141",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_kh101",
+        "count": 8
+      },
+      {
+        "weapon": "ru_kh555",
+        "count": 4
+      }
+    ],
+    "crew": 7,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "战略轰炸机；雷达按量级近似；Kh-101/Kh-555 挂载按公开报道",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_tu160",
+    "name": "图-160",
+    "category": "bomber",
+    "dimensions_m": {
+      "length": 54.1,
+      "wingspan": 55.7
+    },
+    "mass_kg": {
+      "empty": 110000.0,
+      "max_takeoff": 275000.0
+    },
+    "performance": {
+      "max_speed_mach": 2.05,
+      "max_speed_mps": 700.0,
+      "ceiling_m": 15000.0,
+      "combat_radius_m": 7300000.0,
+      "ferry_range_m": 12300000.0
+    },
+    "signatures": {
+      "rcs_m2": 15.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_sh141",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_kh101",
+        "count": 12
+      }
+    ],
+    "crew": 4,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "重型战略轰炸机；雷达按量级近似",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_il76md90a",
+    "name": "伊尔-76MD-90A",
+    "category": "transport",
+    "dimensions_m": {
+      "length": 46.6,
+      "wingspan": 50.5
+    },
+    "mass_kg": {
+      "empty": 92000.0,
+      "max_takeoff": 210000.0
+    },
+    "performance": {
+      "max_speed_mach": 0.78,
+      "max_speed_mps": 265.0,
+      "ceiling_m": 12000.0,
+      "combat_radius_m": 2500000.0,
+      "ferry_range_m": 5000000.0
+    },
+    "signatures": {
+      "rcs_m2": 20.0
+    },
+    "sensors": [],
+    "weapons": [],
+    "crew": 5,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "战略运输机",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_an124",
+    "name": "安-124",
+    "category": "transport",
+    "dimensions_m": {
+      "length": 69.1,
+      "wingspan": 73.3
+    },
+    "mass_kg": {
+      "empty": 175000.0,
+      "max_takeoff": 405000.0
+    },
+    "performance": {
+      "max_speed_mach": 0.86,
+      "max_speed_mps": 250.0,
+      "ceiling_m": 12000.0,
+      "combat_radius_m": 2700000.0,
+      "ferry_range_m": 5400000.0
+    },
+    "signatures": {
+      "rcs_m2": 25.0
+    },
+    "sensors": [],
+    "weapons": [],
+    "crew": 6,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "重型战略运输机",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_il78m",
+    "name": "伊尔-78M",
+    "category": "tanker",
+    "dimensions_m": {
+      "length": 46.6,
+      "wingspan": 50.5
+    },
+    "mass_kg": {
+      "empty": 72000.0,
+      "max_takeoff": 210000.0
+    },
+    "performance": {
+      "max_speed_mach": 0.78,
+      "max_speed_mps": 265.0,
+      "ceiling_m": 12000.0,
+      "combat_radius_m": 2000000.0,
+      "ferry_range_m": 5000000.0
+    },
+    "signatures": {
+      "rcs_m2": 20.0
+    },
+    "sensors": [],
+    "weapons": [],
+    "crew": 6,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "空中加油机",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_a50u",
+    "name": "A-50U",
+    "category": "aew",
+    "dimensions_m": {
+      "length": 46.6,
+      "wingspan": 50.5
+    },
+    "mass_kg": {
+      "empty": 75000.0,
+      "max_takeoff": 190000.0
+    },
+    "performance": {
+      "max_speed_mach": 0.78,
+      "max_speed_mps": 265.0,
+      "ceiling_m": 12000.0,
+      "combat_radius_m": 2000000.0,
+      "ferry_range_m": 5000000.0
+    },
+    "signatures": {
+      "rcs_m2": 20.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_shmel_m",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [],
+    "crew": 10,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "预警机；现役数量/损失按公开报道量级",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_il22pp",
+    "name": "伊尔-22PP",
+    "category": "ew",
+    "dimensions_m": {
+      "length": 38.0,
+      "wingspan": 42.0
+    },
+    "mass_kg": {
+      "empty": 55000.0,
+      "max_takeoff": 135000.0
+    },
+    "performance": {
+      "max_speed_mach": 0.72,
+      "max_speed_mps": 230.0,
+      "ceiling_m": 10000.0,
+      "combat_radius_m": 1500000.0,
+      "ferry_range_m": 4000000.0
+    },
+    "signatures": {
+      "rcs_m2": 15.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_khibiny",
+        "count": 1
+      },
+      {
+        "sensor": "ru_l150",
+        "count": 1
+      }
+    ],
+    "weapons": [],
+    "crew": 10,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "电子战/通信压制飞机",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_yak130",
+    "name": "雅克-130",
+    "category": "trainer",
+    "dimensions_m": {
+      "length": 11.5,
+      "wingspan": 9.7
+    },
+    "mass_kg": {
+      "empty": 4600.0,
+      "max_takeoff": 10200.0
+    },
+    "performance": {
+      "max_speed_mach": 0.9,
+      "max_speed_mps": 300.0,
+      "ceiling_m": 12000.0,
+      "combat_radius_m": 400000.0,
+      "ferry_range_m": 2500000.0
+    },
+    "signatures": {
+      "rcs_m2": 3.0
+    },
+    "sensors": [],
+    "weapons": [],
+    "crew": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "高级教练/轻型攻击机",
+    "datalink": "ru_afl_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_mi8amt",
+    "name": "米-8AMTSh",
+    "category": "helicopter",
+    "dimensions_m": {
+      "length": 18.2,
+      "wingspan": 21.3
+    },
+    "mass_kg": {
+      "empty": 7000.0,
+      "max_takeoff": 13000.0
+    },
+    "performance": {
+      "max_speed_mach": 0.0,
+      "max_speed_mps": 80.0,
+      "ceiling_m": 6000.0,
+      "combat_radius_m": 400000.0,
+      "ferry_range_m": 800000.0
+    },
+    "signatures": {
+      "rcs_m2": 8.0
+    },
+    "sensors": [],
+    "weapons": [],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "通用/运输突击直升机",
+    "datalink": "ru_helo_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_ka52",
+    "name": "卡-52",
+    "category": "helicopter",
+    "dimensions_m": {
+      "length": 14.2,
+      "wingspan": 14.5
+    },
+    "mass_kg": {
+      "empty": 7800.0,
+      "max_takeoff": 10800.0
+    },
+    "performance": {
+      "max_speed_mach": 0.0,
+      "max_speed_mps": 90.0,
+      "ceiling_m": 5500.0,
+      "combat_radius_m": 450000.0,
+      "ferry_range_m": 1100000.0
+    },
+    "signatures": {
+      "rcs_m2": 4.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_2a42",
+        "count": 1
+      },
+      {
+        "weapon": "ru_9m127",
+        "count": 6
+      }
+    ],
+    "crew": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "共轴双旋翼攻击直升机",
+    "datalink": "ru_helo_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_mi28nm",
+    "name": "米-28NM",
+    "category": "helicopter",
+    "dimensions_m": {
+      "length": 17.0,
+      "wingspan": 17.2
+    },
+    "mass_kg": {
+      "empty": 8000.0,
+      "max_takeoff": 12000.0
+    },
+    "performance": {
+      "max_speed_mach": 0.0,
+      "max_speed_mps": 90.0,
+      "ceiling_m": 5700.0,
+      "combat_radius_m": 450000.0,
+      "ferry_range_m": 1100000.0
+    },
+    "signatures": {
+      "rcs_m2": 4.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_2a42",
+        "count": 1
+      },
+      {
+        "weapon": "ru_9m120",
+        "count": 8
+      }
+    ],
+    "crew": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "夜间/全天候攻击直升机",
+    "datalink": "ru_helo_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_t90m",
+    "name": "T-90M",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 9.53,
+      "width": 3.78,
+      "height": 2.22
+    },
+    "mass_kg": 46500.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 550.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_2a46m",
+        "count": 1
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "主战坦克；化石/接触-5 等防护未单独建模",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_t80bvm",
+    "name": "T-80BVM",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 9.54,
+      "width": 3.6,
+      "height": 2.2
+    },
+    "mass_kg": 46000.0,
+    "performance": {
+      "max_speed_kmh": 70.0,
+      "range_km": 600.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_2a46m",
+        "count": 1
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "燃气轮机主战坦克",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_t72b3m",
+    "name": "T-72B3M",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 9.53,
+      "width": 3.59,
+      "height": 2.23
+    },
+    "mass_kg": 46000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 650.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_2a46m",
+        "count": 1
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "T-72 现代化改装",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_bmp3",
+    "name": "BMP-3",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 7.14,
+      "width": 3.2,
+      "height": 2.4
+    },
+    "mass_kg": 18700.0,
+    "performance": {
+      "max_speed_kmh": 70.0,
+      "range_km": 600.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_2a70",
+        "count": 1
+      },
+      {
+        "weapon": "ru_2a42",
+        "count": 1
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "履带式步兵战车",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_bmp2m",
+    "name": "BMP-2M",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 6.74,
+      "width": 3.15,
+      "height": 2.1
+    },
+    "mass_kg": 14300.0,
+    "performance": {
+      "max_speed_kmh": 65.0,
+      "range_km": 600.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_2a42",
+        "count": 1
+      },
+      {
+        "weapon": "ru_9m133",
+        "count": 1
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "BMP-2 现代化型；短号导弹",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_btr82a",
+    "name": "BTR-82A",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 8.2,
+      "width": 2.98,
+      "height": 2.41
+    },
+    "mass_kg": 15700.0,
+    "performance": {
+      "max_speed_kmh": 80.0,
+      "range_km": 600.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_2a42",
+        "count": 1
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "轮式装甲输送车",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_bmd4m",
+    "name": "BMD-4M",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 6.1,
+      "width": 3.15,
+      "height": 2.17
+    },
+    "mass_kg": 13500.0,
+    "performance": {
+      "max_speed_kmh": 70.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_2a70",
+        "count": 1
+      },
+      {
+        "weapon": "ru_2a42",
+        "count": 1
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "空降兵空投步兵战车",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_btr_mdm",
+    "name": "BTR-MDM",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 6.5,
+      "width": 3.1,
+      "height": 2.3
+    },
+    "mass_kg": 13500.0,
+    "performance": {
+      "max_speed_kmh": 70.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "空降兵装甲输送车",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_2s9_nona",
+    "name": "2S9 Nona-S",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 6.0,
+      "width": 2.7,
+      "height": 2.3
+    },
+    "mass_kg": 8700.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_2s9",
+        "count": 1
+      }
+    ],
+    "crew": 4,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "空降兵 120mm 迫榴炮",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_2s19m2",
+    "name": "2S19M2 Msta-S",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 11.9,
+      "width": 3.38,
+      "height": 2.74
+    },
+    "mass_kg": 42000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_2a65",
+        "count": 1
+      }
+    ],
+    "crew": 5,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "152mm 自行榴弹炮",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_2s35",
+    "name": "2S35 Koalitsiya-SV",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 11.2,
+      "width": 3.5,
+      "height": 3.2
+    },
+    "mass_kg": 48000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_2a88",
+        "count": 1
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "新型 152mm 自行榴弹炮",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_tornado_s",
+    "name": "Tornado-S",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 12.1,
+      "width": 3.05,
+      "height": 3.02
+    },
+    "mass_kg": 43700.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_9m55",
+        "count": 12
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "300mm 远程火箭炮",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_tos1a",
+    "name": "TOS-1A",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 5.8,
+      "width": 3.6,
+      "height": 2.2
+    },
+    "mass_kg": 43000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_tos_m",
+        "count": 24
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "温压火箭炮；载弹量按公开量级",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_iskander_m",
+    "name": "9K720 Iskander-M",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 7.2,
+      "width": 3.1,
+      "height": 2.3
+    },
+    "mass_kg": 19000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_9m723",
+        "count": 2
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "战术弹道导弹发射车；每车 2 弹",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_iskander_k",
+    "name": "9K720 Iskander-K",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 7.2,
+      "width": 3.1,
+      "height": 2.3
+    },
+    "mass_kg": 19000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_9m728",
+        "count": 2
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "巡航导弹发射车；每车 2 弹",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_krasukha4",
+    "name": "Krasukha-4",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 8.0,
+      "width": 3.0,
+      "height": 3.0
+    },
+    "mass_kg": 40000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "range_km": 500.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_krasukha4_ew",
+        "count": 1
+      }
+    ],
+    "weapons": [],
+    "crew": 2,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "地面远程电子战系统",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_command_post",
+    "name": "俄军战略指挥所",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 20.0,
+      "width": 10.0,
+      "height": 8.0
+    },
+    "mass_kg": 50000.0,
+    "performance": {
+      "max_speed_kmh": 0.0,
+      "range_km": 0.0
+    },
+    "sensors": [],
+    "weapons": [],
+    "crew": 30,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "站点/指挥机构占位；非单一车辆性能",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_s400",
+    "name": "S-400 凯旋",
+    "category": "sam",
+    "dimensions_m": {
+      "length": 12.0,
+      "width": 3.2,
+      "height": 3.6
+    },
+    "mass_kg": 50000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "deploy_time_s": 300.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_92n6e",
+        "count": 1
+      },
+      {
+        "sensor": "ru_91n6e",
+        "count": 1
+      },
+      {
+        "sensor": "ru_96l6e",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_48n6dm",
+        "count": 8
+      },
+      {
+        "weapon": "ru_40n6",
+        "count": 4
+      }
+    ],
+    "crew": 12,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "S-400 营/连级量级；具体编成与弹药数保密",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_s300v4",
+    "name": "S-300V4",
+    "category": "sam",
+    "dimensions_m": {
+      "length": 12.0,
+      "width": 3.4,
+      "height": 3.8
+    },
+    "mass_kg": 50000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "deploy_time_s": 300.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_9s32m",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_9m82m",
+        "count": 4
+      },
+      {
+        "weapon": "ru_9m83m",
+        "count": 8
+      }
+    ],
+    "crew": 12,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "S-300V4 反导/反气动目标；体系编成按公开量级",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_s350",
+    "name": "S-350 勇士",
+    "category": "sam",
+    "dimensions_m": {
+      "length": 12.0,
+      "width": 3.2,
+      "height": 3.6
+    },
+    "mass_kg": 36000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "deploy_time_s": 240.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_9s36",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_9m96e2",
+        "count": 8
+      }
+    ],
+    "crew": 4,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "S-350 中程防空系统；数量/部署按公开报道量级",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_buk_m3",
+    "name": "山毛榉-M3",
+    "category": "sam",
+    "dimensions_m": {
+      "length": 8.0,
+      "width": 3.3,
+      "height": 3.2
+    },
+    "mass_kg": 36000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "deploy_time_s": 180.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_9s18m1",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_9m317m",
+        "count": 6
+      }
+    ],
+    "crew": 4,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "Buk-M3 中程防空导弹",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_tor_m2",
+    "name": "道尔-M2",
+    "category": "sam",
+    "dimensions_m": {
+      "length": 7.5,
+      "width": 3.3,
+      "height": 3.0
+    },
+    "mass_kg": 33000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "deploy_time_s": 120.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_9s36",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_9m338",
+        "count": 8
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "短程防空系统",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_pantsir_s1",
+    "name": "铠甲-S1",
+    "category": "sam",
+    "dimensions_m": {
+      "length": 8.0,
+      "width": 3.3,
+      "height": 3.2
+    },
+    "mass_kg": 30000.0,
+    "performance": {
+      "max_speed_kmh": 60.0,
+      "deploy_time_s": 120.0
+    },
+    "sensors": [
+      {
+        "sensor": "ru_pantsir_radar",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_57e6",
+        "count": 12
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "弹炮合一近程防空系统",
+    "datalink": "ru_ground_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_kuznetsov",
+    "name": "库兹涅佐夫号",
+    "category": "carrier",
+    "dimensions_m": {
+      "length": 306.5,
+      "beam": 72.0,
+      "draft": 9.1
+    },
+    "displacement_kg": 58600000.0,
+    "performance": {
+      "max_speed_mps": 15.0,
+      "cruise_speed_mps": 10.0,
+      "range_m": 8500000.0,
+      "crew": 1980
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mr710",
+        "count": 1
+      },
+      {
+        "sensor": "ru_mr800",
+        "count": 1
+      },
+      {
+        "sensor": "ru_podkat",
+        "count": 1
+      },
+      {
+        "sensor": "ru_zvezda_m1",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_ak630",
+        "count": 8
+      }
+    ],
+    "vls_cells": 0,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "库兹涅佐夫级；2026 状态按公开报道不确定",
+    "datalink": "ru_navy_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU",
+    "air_wing": {
+      "fighters": 20,
+      "aew": 0,
+      "helicopters": 12,
+      "note": "苏-33/米格-29K 与直升机；改装/可用状态不确定"
+    }
+  },
+  {
+    "id": "ru_pyotr",
+    "name": "彼得大帝号",
+    "category": "cruiser",
+    "dimensions_m": {
+      "length": 252.0,
+      "beam": 28.5,
+      "draft": 9.1
+    },
+    "displacement_kg": 25000000.0,
+    "performance": {
+      "max_speed_mps": 16.5,
+      "cruise_speed_mps": 10.0,
+      "range_m": 14000000.0,
+      "crew": 710
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mr800",
+        "count": 1
+      },
+      {
+        "sensor": "ru_mr710",
+        "count": 1
+      },
+      {
+        "sensor": "ru_podkat",
+        "count": 1
+      },
+      {
+        "sensor": "ru_zvezda_m1",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_p700",
+        "count": 20
+      },
+      {
+        "weapon": "ru_48n6dm",
+        "count": 96
+      },
+      {
+        "weapon": "ru_ak130",
+        "count": 1
+      },
+      {
+        "weapon": "ru_ak630",
+        "count": 6
+      }
+    ],
+    "vls_cells": 0,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "基洛夫级核动力巡洋舰；改装状态按公开报道",
+    "datalink": "ru_navy_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU",
+    "air_wing": {
+      "fighters": 0,
+      "aew": 0,
+      "helicopters": 3,
+      "note": "卡-27/卡-31 舰载直升机量级"
+    }
+  },
+  {
+    "id": "ru_marshal_ustinov",
+    "name": "乌斯季诺夫元帅号",
+    "category": "cruiser",
+    "dimensions_m": {
+      "length": 186.4,
+      "beam": 20.8,
+      "draft": 5.8
+    },
+    "displacement_kg": 11500000.0,
+    "performance": {
+      "max_speed_mps": 16.5,
+      "cruise_speed_mps": 10.0,
+      "range_m": 7500000.0,
+      "crew": 480
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mr800",
+        "count": 1
+      },
+      {
+        "sensor": "ru_mr710",
+        "count": 1
+      },
+      {
+        "sensor": "ru_podkat",
+        "count": 1
+      },
+      {
+        "sensor": "ru_zvezda_m1",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_p700",
+        "count": 16
+      },
+      {
+        "weapon": "ru_48n6dm",
+        "count": 64
+      },
+      {
+        "weapon": "ru_ak130",
+        "count": 1
+      },
+      {
+        "weapon": "ru_ak630",
+        "count": 6
+      }
+    ],
+    "vls_cells": 0,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "光荣级巡洋舰；P-1000/口径按 P-700 量级占位",
+    "datalink": "ru_navy_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_admiral_ushakov",
+    "name": "乌沙科夫海军上将号",
+    "category": "destroyer",
+    "dimensions_m": {
+      "length": 156.0,
+      "beam": 17.3,
+      "draft": 6.5
+    },
+    "displacement_kg": 7900000.0,
+    "performance": {
+      "max_speed_mps": 16.5,
+      "cruise_speed_mps": 10.0,
+      "range_m": 6500000.0,
+      "crew": 350
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mr710",
+        "count": 1
+      },
+      {
+        "sensor": "ru_podkat",
+        "count": 1
+      },
+      {
+        "sensor": "ru_zvezda_m1",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_p270",
+        "count": 8
+      },
+      {
+        "weapon": "ru_9m317",
+        "count": 32
+      },
+      {
+        "weapon": "ru_ak130",
+        "count": 2
+      },
+      {
+        "weapon": "ru_ak630",
+        "count": 4
+      }
+    ],
+    "vls_cells": 0,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "现代级驱逐舰；舰名/改装状态按公开报道",
+    "datalink": "ru_navy_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_admiral_gorshkov",
+    "name": "戈尔什科夫海军上将号",
+    "category": "frigate",
+    "dimensions_m": {
+      "length": 135.0,
+      "beam": 16.0,
+      "draft": 4.5
+    },
+    "displacement_kg": 5400000.0,
+    "performance": {
+      "max_speed_mps": 16.5,
+      "cruise_speed_mps": 10.0,
+      "range_m": 4500000.0,
+      "crew": 210
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mr710",
+        "count": 1
+      },
+      {
+        "sensor": "ru_podkat",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_3m22",
+        "count": 8
+      },
+      {
+        "weapon": "ru_3m54",
+        "count": 8
+      },
+      {
+        "weapon": "ru_9m96e2",
+        "count": 32
+      },
+      {
+        "weapon": "ru_ak630",
+        "count": 2
+      }
+    ],
+    "vls_cells": 16,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "22350 型护卫舰；锆石/口径混装为公开量级",
+    "datalink": "ru_navy_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_admiral_grigorovich",
+    "name": "格里戈罗维奇海军上将号",
+    "category": "frigate",
+    "dimensions_m": {
+      "length": 124.8,
+      "beam": 15.2,
+      "draft": 4.7
+    },
+    "displacement_kg": 4000000.0,
+    "performance": {
+      "max_speed_mps": 15.0,
+      "cruise_speed_mps": 10.0,
+      "range_m": 4000000.0,
+      "crew": 200
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mr710",
+        "count": 1
+      },
+      {
+        "sensor": "ru_podkat",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_3m14",
+        "count": 8
+      },
+      {
+        "weapon": "ru_9m317",
+        "count": 24
+      },
+      {
+        "weapon": "ru_a190",
+        "count": 1
+      },
+      {
+        "weapon": "ru_ak630",
+        "count": 2
+      }
+    ],
+    "vls_cells": 8,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "11356M 型护卫舰",
+    "datalink": "ru_navy_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_steregushchiy",
+    "name": "守卫号",
+    "category": "corvette",
+    "dimensions_m": {
+      "length": 104.5,
+      "beam": 11.1,
+      "draft": 3.7
+    },
+    "displacement_kg": 2200000.0,
+    "performance": {
+      "max_speed_mps": 14.0,
+      "cruise_speed_mps": 9.0,
+      "range_m": 3500000.0,
+      "crew": 100
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mr710",
+        "count": 1
+      },
+      {
+        "sensor": "ru_podkat",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_kh35u",
+        "count": 8
+      },
+      {
+        "weapon": "ru_9m96e2",
+        "count": 12
+      },
+      {
+        "weapon": "ru_ak630",
+        "count": 2
+      },
+      {
+        "weapon": "ru_a190",
+        "count": 1
+      }
+    ],
+    "vls_cells": 12,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "20380 型护卫舰/轻护；垂发数量按量级",
+    "datalink": "ru_navy_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_karakurt",
+    "name": "卡拉库尔特级",
+    "category": "corvette",
+    "dimensions_m": {
+      "length": 67.0,
+      "beam": 10.0,
+      "draft": 3.3
+    },
+    "displacement_kg": 870000.0,
+    "performance": {
+      "max_speed_mps": 15.0,
+      "cruise_speed_mps": 10.0,
+      "range_m": 2500000.0,
+      "crew": 50
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mr710",
+        "count": 1
+      },
+      {
+        "sensor": "ru_podkat",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_3m54",
+        "count": 8
+      },
+      {
+        "weapon": "ru_ak630",
+        "count": 2
+      }
+    ],
+    "vls_cells": 8,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "22800 型小型导弹舰；防空能力未细化",
+    "datalink": "ru_navy_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_buyan_m",
+    "name": "暴徒-M级",
+    "category": "corvette",
+    "dimensions_m": {
+      "length": 74.1,
+      "beam": 11.0,
+      "draft": 2.6
+    },
+    "displacement_kg": 949000.0,
+    "performance": {
+      "max_speed_mps": 12.0,
+      "cruise_speed_mps": 8.0,
+      "range_m": 2500000.0,
+      "crew": 52
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mr710",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_3m14",
+        "count": 8
+      },
+      {
+        "weapon": "ru_ak630",
+        "count": 2
+      }
+    ],
+    "vls_cells": 8,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "21631 型小型导弹舰；里海/黑海舰队",
+    "datalink": "ru_navy_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_borei_a",
+    "name": "北风之神-A级",
+    "category": "submarine",
+    "dimensions_m": {
+      "length": 170.0,
+      "beam": 13.5,
+      "draft": 10.0
+    },
+    "displacement_kg": 24000000.0,
+    "performance": {
+      "max_speed_mps": 15.0,
+      "cruise_speed_mps": 8.0,
+      "range_m": 9000000.0,
+      "crew": 107
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mgk400",
+        "count": 1
+      },
+      {
+        "sensor": "ru_vinyetka",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_bulava",
+        "count": 16
+      },
+      {
+        "weapon": "ru_ugst",
+        "count": 6
+      }
+    ],
+    "vls_cells": 16,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "955A 型战略核潜艇",
+    "datalink": "ru_strategic_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_yasen_m",
+    "name": "亚森-M级",
+    "category": "submarine",
+    "dimensions_m": {
+      "length": 130.0,
+      "beam": 13.0,
+      "draft": 9.4
+    },
+    "displacement_kg": 13800000.0,
+    "performance": {
+      "max_speed_mps": 16.0,
+      "cruise_speed_mps": 8.0,
+      "range_m": 8000000.0,
+      "crew": 64
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mgk400",
+        "count": 1
+      },
+      {
+        "sensor": "ru_vinyetka",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_3m14",
+        "count": 16
+      },
+      {
+        "weapon": "ru_p800",
+        "count": 16
+      },
+      {
+        "weapon": "ru_3m22",
+        "count": 8
+      },
+      {
+        "weapon": "ru_ugst",
+        "count": 10
+      }
+    ],
+    "vls_cells": 32,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "885M 型巡航导弹核潜艇；载荷为量级",
+    "datalink": "ru_navy_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_kilo",
+    "name": "基洛级（华沙女人级）",
+    "category": "submarine",
+    "dimensions_m": {
+      "length": 74.0,
+      "beam": 9.9,
+      "draft": 6.5
+    },
+    "displacement_kg": 3100000.0,
+    "performance": {
+      "max_speed_mps": 10.0,
+      "cruise_speed_mps": 7.0,
+      "range_m": 7500000.0,
+      "crew": 52
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mgk400",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_3m14",
+        "count": 4
+      },
+      {
+        "weapon": "ru_ugst",
+        "count": 6
+      }
+    ],
+    "vls_cells": 4,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "636.3/877 型常规潜艇；新艇可射口径",
+    "datalink": "ru_navy_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_oscar_ii",
+    "name": "奥斯卡-II级",
+    "category": "submarine",
+    "dimensions_m": {
+      "length": 154.0,
+      "beam": 18.2,
+      "draft": 9.2
+    },
+    "displacement_kg": 19400000.0,
+    "performance": {
+      "max_speed_mps": 15.0,
+      "cruise_speed_mps": 8.0,
+      "range_m": 12000000.0,
+      "crew": 107
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mgk400",
+        "count": 1
+      },
+      {
+        "sensor": "ru_vinyetka",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_p700",
+        "count": 24
+      },
+      {
+        "weapon": "ru_ugst",
+        "count": 6
+      }
+    ],
+    "vls_cells": 0,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "949A 型巡航导弹核潜艇；P-700 发射筒",
+    "datalink": "ru_navy_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_delta_iv",
+    "name": "德尔塔-IV级",
+    "category": "submarine",
+    "dimensions_m": {
+      "length": 167.0,
+      "beam": 11.7,
+      "draft": 8.7
+    },
+    "displacement_kg": 18200000.0,
+    "performance": {
+      "max_speed_mps": 12.0,
+      "cruise_speed_mps": 7.0,
+      "range_m": 9000000.0,
+      "crew": 135
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mgk400",
+        "count": 1
+      },
+      {
+        "sensor": "ru_vinyetka",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_sineva",
+        "count": 16
+      },
+      {
+        "weapon": "ru_ugst",
+        "count": 6
+      }
+    ],
+    "vls_cells": 16,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "667BDRM 型战略核潜艇；退役/延寿状态按公开资料",
+    "datalink": "ru_strategic_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_ivan_gren",
+    "name": "伊万·格伦号",
+    "category": "amphibious",
+    "dimensions_m": {
+      "length": 120.0,
+      "beam": 15.6,
+      "draft": 5.0
+    },
+    "displacement_kg": 6600000.0,
+    "performance": {
+      "max_speed_mps": 10.0,
+      "cruise_speed_mps": 8.0,
+      "range_m": 3500000.0,
+      "crew": 100
+    },
+    "signatures": {
+      "rcs_m2": null,
+      "acoustic_db": null
+    },
+    "sensors": [
+      {
+        "sensor": "ru_mr710",
+        "count": 1
+      }
+    ],
+    "weapons": [
+      {
+        "weapon": "ru_ak630",
+        "count": 2
+      }
+    ],
+    "vls_cells": 0,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "11711 型大型登陆舰",
+    "datalink": "ru_navy_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_yars",
+    "name": "RS-24 亚尔斯",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 20.9,
+      "width": 3.1,
+      "height": 3.2
+    },
+    "mass_kg": 120000.0,
+    "performance": {
+      "max_speed_kmh": 50.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_rs24",
+        "count": 1
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "公路机动洲际导弹发射车",
+    "datalink": "ru_strategic_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_topol_m",
+    "name": "RS-12M2 白杨-M",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 22.7,
+      "width": 3.1,
+      "height": 3.0
+    },
+    "mass_kg": 120000.0,
+    "performance": {
+      "max_speed_kmh": 45.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_rs12m2",
+        "count": 1
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "井基/公路机动洲际导弹",
+    "datalink": "ru_strategic_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_avangard",
+    "name": "15Yu71 先锋",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 22.0,
+      "width": 3.1,
+      "height": 3.0
+    },
+    "mass_kg": 120000.0,
+    "performance": {
+      "max_speed_kmh": 45.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_15yu71",
+        "count": 1
+      }
+    ],
+    "crew": 3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "高超声速滑翔弹头洲际导弹；数量/部署按公开估计",
+    "datalink": "ru_strategic_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  },
+  {
+    "id": "ru_sarmat",
+    "name": "RS-28 萨尔马特",
+    "category": "ground_vehicle",
+    "dimensions_m": {
+      "length": 35.0,
+      "width": 3.5,
+      "height": 3.5
+    },
+    "mass_kg": 200000.0,
+    "performance": {
+      "max_speed_kmh": 45.0,
+      "range_km": 500.0
+    },
+    "sensors": [],
+    "weapons": [
+      {
+        "weapon": "ru_rs28",
+        "count": 1
+      }
+    ],
+    "crew": 5,
+    "confidence": "placeholder",
+    "source": "公开资料量级估计（IISS 2025 / 维基百科 / 俄国防部公开资料，2026-12 查阅）",
+    "notes": "重型井基洲际导弹；部署进度为公开估计/占位",
+    "datalink": "ru_strategic_dl",
+    "silent": false,
+    "state": "idle",
+    "script": null,
+    "nation": "RU"
+  }
+]

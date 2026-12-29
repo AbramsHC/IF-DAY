@@ -1,0 +1,995 @@
+[
+  {
+    "id": "ru_r73",
+    "name": "R-73 (AA-11 Archer)",
+    "kind": "aam",
+    "guidance": [
+      "ir_terminal"
+    ],
+    "range_min_m": 300.0,
+    "range_max_m": 30000.0,
+    "speed_mps": 850.0,
+    "warhead_kg": 7.4,
+    "warhead": "blast_frag",
+    "pk": 0.7,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "近距格斗弹；抗干扰能力按公开报道量级"
+  },
+  {
+    "id": "ru_r74m",
+    "name": "R-74M (AA-11B)",
+    "kind": "aam",
+    "guidance": [
+      "ir_terminal"
+    ],
+    "range_min_m": 300.0,
+    "range_max_m": 40000.0,
+    "speed_mps": 900.0,
+    "warhead_kg": 7.4,
+    "warhead": "blast_frag",
+    "pk": 0.74,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "R-73 改进型；公开资料射程取 40 km 量级"
+  },
+  {
+    "id": "ru_r27er",
+    "name": "R-27ER (AA-10C)",
+    "kind": "aam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 500.0,
+    "range_max_m": 130000.0,
+    "speed_mps": 1200.0,
+    "warhead_kg": 39.0,
+    "warhead": "blast_frag",
+    "pk": 0.66,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "半主动雷达制导；射程取公开资料上限量级"
+  },
+  {
+    "id": "ru_r77_1",
+    "name": "R-77-1 (AA-12)",
+    "kind": "aam",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 500.0,
+    "range_max_m": 110000.0,
+    "speed_mps": 1200.0,
+    "warhead_kg": 22.0,
+    "warhead": "blast_frag",
+    "pk": 0.76,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "主动雷达末制导；出口/自用型性能有差异"
+  },
+  {
+    "id": "ru_r33s",
+    "name": "R-33S (AA-9)",
+    "kind": "aam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 1000.0,
+    "range_max_m": 160000.0,
+    "speed_mps": 1200.0,
+    "warhead_kg": 47.0,
+    "warhead": "blast_frag",
+    "pk": 0.66,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "MiG-31 远程拦截弹"
+  },
+  {
+    "id": "ru_r37m",
+    "name": "R-37M (AA-13)",
+    "kind": "aam",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 1000.0,
+    "range_max_m": 300000.0,
+    "speed_mps": 1500.0,
+    "warhead_kg": 60.0,
+    "warhead": "blast_frag",
+    "pk": 0.74,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "超远程空空导弹；射程为公开报道的上限量级"
+  },
+  {
+    "id": "ru_48n6dm",
+    "name": "48N6DM (S-400)",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 250000.0,
+    "speed_mps": 2100.0,
+    "warhead_kg": 180.0,
+    "warhead": "blast_frag",
+    "pk": 0.76,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "S-400 中远程弹；射程/目标高度取公开资料量级",
+    "target_alt_max_m": 27000.0
+  },
+  {
+    "id": "ru_40n6",
+    "name": "40N6 (S-400)",
+    "kind": "sam",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 400000.0,
+    "speed_mps": 2000.0,
+    "warhead_kg": 180.0,
+    "warhead": "blast_frag",
+    "pk": 0.72,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "超远程拦截弹；公开报道存在不同射程口径",
+    "target_alt_max_m": 30000.0
+  },
+  {
+    "id": "ru_9m96e2",
+    "name": "9M96E2",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 2000.0,
+    "range_max_m": 120000.0,
+    "speed_mps": 1000.0,
+    "warhead_kg": 24.0,
+    "warhead": "blast_frag",
+    "pk": 0.72,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "S-350/S-400 使用的紧凑型拦截弹",
+    "target_alt_max_m": 30000.0
+  },
+  {
+    "id": "ru_9m82m",
+    "name": "9M82M (S-300V4)",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 200000.0,
+    "speed_mps": 2100.0,
+    "warhead_kg": 150.0,
+    "warhead": "blast_frag",
+    "pk": 0.73,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "S-300V4 远程弹；反导/反气动目标兼顾",
+    "target_alt_max_m": 30000.0
+  },
+  {
+    "id": "ru_9m83m",
+    "name": "9M83M (S-300V4)",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 3000.0,
+    "range_max_m": 130000.0,
+    "speed_mps": 1800.0,
+    "warhead_kg": 180.0,
+    "warhead": "blast_frag",
+    "pk": 0.75,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "S-300V4 中程弹",
+    "target_alt_max_m": 30000.0
+  },
+  {
+    "id": "ru_9m317m",
+    "name": "9M317M (Buk-M3)",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 3000.0,
+    "range_max_m": 70000.0,
+    "speed_mps": 1550.0,
+    "warhead_kg": 62.0,
+    "warhead": "blast_frag",
+    "pk": 0.76,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "山毛榉-M3 拦截弹",
+    "target_alt_max_m": 35000.0
+  },
+  {
+    "id": "ru_9m338",
+    "name": "9M338 (Tor-M2)",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "radio_terminal"
+    ],
+    "range_min_m": 1500.0,
+    "range_max_m": 16000.0,
+    "speed_mps": 850.0,
+    "warhead_kg": 15.0,
+    "warhead": "blast_frag",
+    "pk": 0.72,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "道尔-M2 近程拦截弹",
+    "target_alt_max_m": 12000.0
+  },
+  {
+    "id": "ru_57e6",
+    "name": "57E6 (Pantsir-S1)",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "radio_terminal"
+    ],
+    "range_min_m": 1000.0,
+    "range_max_m": 20000.0,
+    "speed_mps": 1300.0,
+    "warhead_kg": 20.0,
+    "warhead": "blast_frag",
+    "pk": 0.7,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "铠甲-S1 弹炮合一系统拦截弹",
+    "target_alt_max_m": 15000.0
+  },
+  {
+    "id": "ru_9m317",
+    "name": "9M317 (Shtil-1)",
+    "kind": "sam",
+    "guidance": [
+      "command_midcourse",
+      "sarh_terminal"
+    ],
+    "range_min_m": 3000.0,
+    "range_max_m": 50000.0,
+    "speed_mps": 1000.0,
+    "warhead_kg": 70.0,
+    "warhead": "blast_frag",
+    "pk": 0.72,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "舰载施基利-1 中程防空弹",
+    "target_alt_max_m": 15000.0
+  },
+  {
+    "id": "ru_p270",
+    "name": "P-270 Moskit (SS-N-22)",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 10000.0,
+    "range_max_m": 200000.0,
+    "speed_mps": 900.0,
+    "warhead_kg": 320.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.78,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "超音速反舰导弹；末段掠海"
+  },
+  {
+    "id": "ru_p800",
+    "name": "P-800 Oniks (SS-N-26)",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 20000.0,
+    "range_max_m": 600000.0,
+    "speed_mps": 900.0,
+    "warhead_kg": 250.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.8,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "超音速反舰导弹；射程取公开出口型/自用型中间量级"
+  },
+  {
+    "id": "ru_p700",
+    "name": "P-700 Granit (SS-N-19)",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 50000.0,
+    "range_max_m": 550000.0,
+    "speed_mps": 900.0,
+    "warhead_kg": 750.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.8,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "库兹涅佐夫/基洛夫/奥斯卡搭载的重型反舰导弹"
+  },
+  {
+    "id": "ru_kh31a",
+    "name": "Kh-31A (AS-17)",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 10000.0,
+    "range_max_m": 70000.0,
+    "speed_mps": 1000.0,
+    "warhead_kg": 94.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.74,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "超音速空射反舰导弹"
+  },
+  {
+    "id": "ru_kh35u",
+    "name": "Kh-35U (AS-20)",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 130000.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 145.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.75,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "亚音速掠海反舰导弹"
+  },
+  {
+    "id": "ru_kh32",
+    "name": "Kh-32",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 10000.0,
+    "range_max_m": 600000.0,
+    "speed_mps": 1200.0,
+    "warhead_kg": 500.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.76,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "图-22M3 空射远程反舰/对地弹"
+  },
+  {
+    "id": "ru_kh59mk2",
+    "name": "Kh-59MK2 (AS-13)",
+    "kind": "cruise_missile",
+    "guidance": [
+      "ins",
+      "gps",
+      "tv_terminal"
+    ],
+    "range_min_m": 20000.0,
+    "range_max_m": 290000.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 320.0,
+    "warhead": "he",
+    "pk": 0.78,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "空射巡航导弹；电视/红外末制导口径因型不同"
+  },
+  {
+    "id": "ru_3m54",
+    "name": "3M54 Kalibr (SS-N-27 Sizzler)",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 20000.0,
+    "range_max_m": 300000.0,
+    "speed_mps": 900.0,
+    "warhead_kg": 200.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.78,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "俱乐部反舰型；末段超音速"
+  },
+  {
+    "id": "ru_3m22",
+    "name": "3M22 Zircon",
+    "kind": "asm",
+    "guidance": [
+      "ins",
+      "active_radar_terminal"
+    ],
+    "range_min_m": 20000.0,
+    "range_max_m": 1000000.0,
+    "speed_mps": 2500.0,
+    "warhead_kg": 300.0,
+    "warhead": "semi_armor_piercing",
+    "pk": 0.8,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "高超声速反舰导弹；性能按公开报道量级"
+  },
+  {
+    "id": "ru_kh101",
+    "name": "Kh-101 (AS-23A)",
+    "kind": "cruise_missile",
+    "guidance": [
+      "ins",
+      "gps",
+      "ir_terminal"
+    ],
+    "range_min_m": 30000.0,
+    "range_max_m": 3000000.0,
+    "speed_mps": 250.0,
+    "warhead_kg": 400.0,
+    "warhead": "he",
+    "pk": 0.78,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "隐身空射巡航导弹"
+  },
+  {
+    "id": "ru_kh555",
+    "name": "Kh-555",
+    "kind": "cruise_missile",
+    "guidance": [
+      "ins",
+      "gps",
+      "ir_terminal"
+    ],
+    "range_min_m": 30000.0,
+    "range_max_m": 3000000.0,
+    "speed_mps": 250.0,
+    "warhead_kg": 450.0,
+    "warhead": "he",
+    "pk": 0.75,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "Kh-55 常规弹头改进型"
+  },
+  {
+    "id": "ru_3m14",
+    "name": "3M14 Kalibr (SS-N-30A)",
+    "kind": "cruise_missile",
+    "guidance": [
+      "ins",
+      "gps",
+      "ir_terminal"
+    ],
+    "range_min_m": 30000.0,
+    "range_max_m": 1500000.0,
+    "speed_mps": 250.0,
+    "warhead_kg": 450.0,
+    "warhead": "he",
+    "pk": 0.8,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "对地攻击巡航导弹；舰载/潜射通用"
+  },
+  {
+    "id": "ru_9m723",
+    "name": "9M723 Iskander-M",
+    "kind": "srbm",
+    "guidance": [
+      "ins",
+      "gps",
+      "terminal_maneuver"
+    ],
+    "range_min_m": 30000.0,
+    "range_max_m": 500000.0,
+    "speed_mps": 2100.0,
+    "warhead_kg": 480.0,
+    "warhead": "he",
+    "pk": 0.82,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "陆基战术弹道导弹；准弹道机动"
+  },
+  {
+    "id": "ru_9m728",
+    "name": "9M728 Iskander-K",
+    "kind": "cruise_missile",
+    "guidance": [
+      "ins",
+      "gps",
+      "terminal_maneuver"
+    ],
+    "range_min_m": 30000.0,
+    "range_max_m": 500000.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 450.0,
+    "warhead": "he",
+    "pk": 0.78,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "伊斯坎德尔-K 巡航导弹"
+  },
+  {
+    "id": "ru_kinzhal",
+    "name": "Kh-47M2 Kinzhal",
+    "kind": "mrbm",
+    "guidance": [
+      "ins",
+      "gps",
+      "terminal_maneuver"
+    ],
+    "range_min_m": 50000.0,
+    "range_max_m": 2000000.0,
+    "speed_mps": 3000.0,
+    "warhead_kg": 480.0,
+    "warhead": "he",
+    "pk": 0.78,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "空中发射准弹道导弹；性能按公开报道量级"
+  },
+  {
+    "id": "ru_rs24",
+    "name": "RS-24 Yars",
+    "kind": "icbm",
+    "guidance": [
+      "ins",
+      "star",
+      "terminal_maneuver"
+    ],
+    "range_min_m": 100000.0,
+    "range_max_m": 12000000.0,
+    "speed_mps": 7000.0,
+    "warhead_kg": 320.0,
+    "warhead": "nuclear",
+    "pk": 0.9,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "分导核弹头；游戏里只保留投射平台/弹种，未建模核效应"
+  },
+  {
+    "id": "ru_rs12m2",
+    "name": "RS-12M2 Topol-M",
+    "kind": "icbm",
+    "guidance": [
+      "ins",
+      "star",
+      "terminal_maneuver"
+    ],
+    "range_min_m": 100000.0,
+    "range_max_m": 11000000.0,
+    "speed_mps": 7000.0,
+    "warhead_kg": 320.0,
+    "warhead": "nuclear",
+    "pk": 0.9,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "单弹头/分导说法不一；参数取公开量级"
+  },
+  {
+    "id": "ru_15yu71",
+    "name": "15Yu71 Avangard",
+    "kind": "icbm",
+    "guidance": [
+      "ins",
+      "star",
+      "terminal_maneuver"
+    ],
+    "range_min_m": 200000.0,
+    "range_max_m": 10000000.0,
+    "speed_mps": 7000.0,
+    "warhead_kg": 2000.0,
+    "warhead": "nuclear",
+    "pk": 0.88,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "高超声速滑翔弹头；参数为公开量级"
+  },
+  {
+    "id": "ru_rs28",
+    "name": "RS-28 Sarmat",
+    "kind": "icbm",
+    "guidance": [
+      "ins",
+      "star",
+      "terminal_maneuver"
+    ],
+    "range_min_m": 200000.0,
+    "range_max_m": 18000000.0,
+    "speed_mps": 7000.0,
+    "warhead_kg": 1000.0,
+    "warhead": "nuclear",
+    "pk": 0.88,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "重型洲际导弹；部署进度按公开估计"
+  },
+  {
+    "id": "ru_bulava",
+    "name": "R-30 Bulava",
+    "kind": "slbm",
+    "guidance": [
+      "ins",
+      "star",
+      "terminal_maneuver"
+    ],
+    "range_min_m": 100000.0,
+    "range_max_m": 9300000.0,
+    "speed_mps": 7000.0,
+    "warhead_kg": 320.0,
+    "warhead": "nuclear",
+    "pk": 0.88,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "北风之神级潜射弹道导弹"
+  },
+  {
+    "id": "ru_sineva",
+    "name": "R-29RMU2 Sineva",
+    "kind": "slbm",
+    "guidance": [
+      "ins",
+      "star",
+      "terminal_maneuver"
+    ],
+    "range_min_m": 100000.0,
+    "range_max_m": 11500000.0,
+    "speed_mps": 7000.0,
+    "warhead_kg": 320.0,
+    "warhead": "nuclear",
+    "pk": 0.88,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "德尔塔-IV 级潜射弹道导弹"
+  },
+  {
+    "id": "ru_2a46m",
+    "name": "2A46M 125mm 坦克炮",
+    "kind": "gun",
+    "guidance": [
+      "radar"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 4000.0,
+    "speed_mps": 1700.0,
+    "warhead_kg": 8.0,
+    "warhead": "ap",
+    "pk": 0.7,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "T-72/T-80/T-90 系列主炮；弹种合并为 AP 量级"
+  },
+  {
+    "id": "ru_2a42",
+    "name": "2A42 30mm 机关炮",
+    "kind": "gun",
+    "guidance": [
+      "radar"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 3000.0,
+    "speed_mps": 1000.0,
+    "warhead_kg": 0.4,
+    "warhead": "he",
+    "pk": 0.6,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "BMP/BMD/直升机用 30mm 机关炮"
+  },
+  {
+    "id": "ru_2a70",
+    "name": "2A70 100mm 炮",
+    "kind": "gun",
+    "guidance": [
+      "radar"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 4000.0,
+    "speed_mps": 850.0,
+    "warhead_kg": 1.8,
+    "warhead": "he",
+    "pk": 0.6,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "BMP-3/BMD-4 的 100mm 线膛炮"
+  },
+  {
+    "id": "ru_2a65",
+    "name": "2A65 152mm 榴弹炮",
+    "kind": "gun",
+    "guidance": [
+      "radar"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 29000.0,
+    "speed_mps": 828.0,
+    "warhead_kg": 43.6,
+    "warhead": "he",
+    "pk": 0.7,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "2S19/牵引榴弹炮"
+  },
+  {
+    "id": "ru_2a88",
+    "name": "2A88 152mm 榴弹炮",
+    "kind": "gun",
+    "guidance": [
+      "radar"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 40000.0,
+    "speed_mps": 828.0,
+    "warhead_kg": 43.0,
+    "warhead": "he",
+    "pk": 0.7,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "2S35 联盟-SV 使用"
+  },
+  {
+    "id": "ru_2s9",
+    "name": "2S9 120mm 迫榴炮",
+    "kind": "gun",
+    "guidance": [
+      "radar"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 8800.0,
+    "speed_mps": 367.0,
+    "warhead_kg": 13.0,
+    "warhead": "he",
+    "pk": 0.62,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "空降兵 Nona-S"
+  },
+  {
+    "id": "ru_9m55",
+    "name": "9M55 300mm 火箭弹",
+    "kind": "rocket",
+    "guidance": [
+      "ins",
+      "gps"
+    ],
+    "range_min_m": 5000.0,
+    "range_max_m": 90000.0,
+    "speed_mps": 1000.0,
+    "warhead_kg": 300.0,
+    "warhead": "he",
+    "pk": 0.72,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "BM-30 龙卷风/龙卷风-S 火箭弹"
+  },
+  {
+    "id": "ru_tos_m",
+    "name": "TOS 220mm 温压火箭弹",
+    "kind": "rocket",
+    "guidance": [
+      "ins"
+    ],
+    "range_min_m": 1000.0,
+    "range_max_m": 6000.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 220.0,
+    "warhead": "he",
+    "pk": 0.85,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "TOS-1A 温压弹；游戏里按常规高爆量级，未建模温压效应"
+  },
+  {
+    "id": "ru_9m133",
+    "name": "9M133 Kornet",
+    "kind": "atgm",
+    "guidance": [
+      "laser"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 5500.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 7.0,
+    "warhead": "he",
+    "pk": 0.8,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "短号反坦克导弹"
+  },
+  {
+    "id": "ru_9m120",
+    "name": "9M120 Ataka",
+    "kind": "atgm",
+    "guidance": [
+      "laser"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 6000.0,
+    "speed_mps": 550.0,
+    "warhead_kg": 7.5,
+    "warhead": "he",
+    "pk": 0.75,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "米-28/卡-52 反坦克导弹"
+  },
+  {
+    "id": "ru_9m127",
+    "name": "9M127 Vikhr",
+    "kind": "atgm",
+    "guidance": [
+      "laser"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 8000.0,
+    "speed_mps": 600.0,
+    "warhead_kg": 12.0,
+    "warhead": "he",
+    "pk": 0.76,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "卡-52 旋风反坦克导弹"
+  },
+  {
+    "id": "ru_kab500kr",
+    "name": "KAB-500Kr",
+    "kind": "bomb",
+    "guidance": [
+      "tv_terminal"
+    ],
+    "range_min_m": 500.0,
+    "range_max_m": 5000.0,
+    "speed_mps": 250.0,
+    "warhead_kg": 380.0,
+    "warhead": "he",
+    "pk": 0.8,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "电视制导航空炸弹"
+  },
+  {
+    "id": "ru_kab1500lg",
+    "name": "KAB-1500LG",
+    "kind": "bomb",
+    "guidance": [
+      "laser"
+    ],
+    "range_min_m": 500.0,
+    "range_max_m": 10000.0,
+    "speed_mps": 300.0,
+    "warhead_kg": 1500.0,
+    "warhead": "he",
+    "pk": 0.85,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "激光制导重型航空炸弹"
+  },
+  {
+    "id": "ru_fab500_umpk",
+    "name": "FAB-500 UMPK",
+    "kind": "bomb",
+    "guidance": [
+      "ins",
+      "gps"
+    ],
+    "range_min_m": 1000.0,
+    "range_max_m": 60000.0,
+    "speed_mps": 250.0,
+    "warhead_kg": 250.0,
+    "warhead": "he",
+    "pk": 0.7,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "FAB-500 加装滑翔修正组件；射程为公开报道量级"
+  },
+  {
+    "id": "ru_ak630",
+    "name": "AK-630 30mm CIWS",
+    "kind": "ciws",
+    "guidance": [
+      "radar"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 4000.0,
+    "speed_mps": 900.0,
+    "warhead_kg": 0.39,
+    "warhead": "he",
+    "pk": 0.3,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "俄舰近防炮"
+  },
+  {
+    "id": "ru_ak130",
+    "name": "AK-130 130mm 舰炮",
+    "kind": "gun",
+    "guidance": [
+      "radar"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 30000.0,
+    "speed_mps": 850.0,
+    "warhead_kg": 33.0,
+    "warhead": "he",
+    "pk": 0.25,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "现代/光荣/基洛夫级主炮"
+  },
+  {
+    "id": "ru_a190",
+    "name": "A-190 100mm 舰炮",
+    "kind": "gun",
+    "guidance": [
+      "radar"
+    ],
+    "range_min_m": 100.0,
+    "range_max_m": 20000.0,
+    "speed_mps": 900.0,
+    "warhead_kg": 21.0,
+    "warhead": "he",
+    "pk": 0.25,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "11356/20380 等护卫舰主炮"
+  },
+  {
+    "id": "ru_ugst",
+    "name": "UGST 鱼雷",
+    "kind": "torpedo",
+    "guidance": [
+      "sonar_homing"
+    ],
+    "range_min_m": 500.0,
+    "range_max_m": 50000.0,
+    "speed_mps": 50.0,
+    "warhead_kg": 300.0,
+    "warhead": "torpedo",
+    "pk": 0.8,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "通用深水鱼雷"
+  },
+  {
+    "id": "ru_53_65k",
+    "name": "53-65K 鱼雷",
+    "kind": "torpedo",
+    "guidance": [
+      "wake_homing"
+    ],
+    "range_min_m": 500.0,
+    "range_max_m": 19000.0,
+    "speed_mps": 45.0,
+    "warhead_kg": 307.0,
+    "warhead": "torpedo",
+    "pk": 0.7,
+    "confidence": "estimate",
+    "source": "公开资料量级估计（IISS Military Balance 2025 / CSIS Missile Threat / 维基百科，2026-12 查阅）",
+    "notes": "尾流自导鱼雷；性能取公开量级"
+  }
+]

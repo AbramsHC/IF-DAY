@@ -42,6 +42,17 @@
 全球扩展基地的坐标、驻军归属和单位数量均为 **estimate**；每个新基地先配置一个
 代表性公开估算单位，不代表完整的基地编制，后续可按基地继续补充。
 
+## 俄罗斯数据包（未接入游戏，2026-12-29）
+
+- 完整来源：[data/russia/sources_ru.md](russia/sources_ru.md)
+- 军种/装备：[Russian Armed Forces](https://en.wikipedia.org/wiki/Russian_Armed_Forces)、[List of active Russian military aircraft](https://en.wikipedia.org/wiki/List_of_active_Russian_military_aircraft)、[List of active Russian Navy ships](https://en.wikipedia.org/wiki/List_of_active_Russian_Navy_ships)、[List of equipment of the Russian Ground Forces](https://en.wikipedia.org/wiki/List_of_equipment_of_the_Russian_Ground_Forces)、[Strategic Rocket Forces](https://en.wikipedia.org/wiki/Strategic_Rocket_Forces)、[Russian Airborne Forces](https://en.wikipedia.org/wiki/Russian_Airborne_Forces)
+- 基地：[List of Russian military bases](https://en.wikipedia.org/wiki/List_of_Russian_military_bases)、[List of Russian military bases abroad](https://en.wikipedia.org/wiki/List_of_Russian_military_bases_abroad)、[List of military airbases in Russia](https://en.wikipedia.org/wiki/List_of_military_airbases_in_Russia)
+- 导弹与装备量级：[CSIS Missile Threat — Russia](https://missilethreat.csis.org/country/russia/)、[IISS Military Balance](https://www.iiss.org/publications/the-military-balance/)、[Scramble Russian Aerospace Forces ORBAT](https://scramble.nl/planning/orbats/russian-federation/russian-federation-aerospace-forces)
+
+俄罗斯数据包共 6 条数据链、55 种武器、26 个传感器、64 个单位模板、44 个基地和
+64 条编制记录；均为公开资料量级估计，且目前只在 `data/russia/` 中保存，主游戏
+不会自动加载。接入前需要补齐 10 个未固定单位的基地、俄罗斯 roster 和国家 UI/阵营支持。
+
 ## 复核清单
 
 - [ ] 每一条 `estimate` 至少要找到第二个独立来源

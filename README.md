@@ -102,3 +102,6 @@ python -m unittest discover -s tests -v
 ```
 
 更完整的功能说明见 `docs\`。
+
+俄罗斯数据收集（尚未接入游戏）：[docs/俄罗斯数据收集.md](docs/俄罗斯数据收集.md) ·
+[data/russia/README.md](data/russia/README.md)。
