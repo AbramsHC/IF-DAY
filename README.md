@@ -6,13 +6,14 @@
 
 ## 下载
 
-**最新版 v2.1.11**：[Windows 单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY.exe) · [Windows 完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY-2.1.11-win64.zip) · [Android APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY-android-arm64.apk) · [使用说明](docs/使用说明.md) · [宣传视频方案](docs/宣传视频.md) · [更新日志](CHANGELOG.md)
+**最新版 v2.1.14**：[Windows 单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.14/IFDAY.exe) · [Windows 完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.14/IFDAY-2.1.14-win64.zip) · [Android APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.14/IFDAY-android-arm64.apk) · [使用说明](docs/使用说明.md) · [宣传视频方案](docs/宣传视频.md) · [更新日志](CHANGELOG.md)
 
-### 全部版本（1.1.0–2.1.11）
+### 全部版本（1.1.0–2.1.14）
 
 | 版本 | 日期 | Windows | Android |
 | --- | --- | --- | --- |
-| **[v2.1.11（最新）](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.11)** | 2026-12-25 | [单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY.exe) · [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY-2.1.11-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY-android-arm64.apk) |
+| **[v2.1.14（最新）](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.14)** | 2026-12-29 | [单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.14/IFDAY.exe) · [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.14/IFDAY-2.1.14-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.14/IFDAY-android-arm64.apk) |
+| [v2.1.11](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.11) | 2026-12-25 | [单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY.exe) · [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY-2.1.11-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.11/IFDAY-android-arm64.apk) |
 | [v2.1.8](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.8) | 2026-12-24 | [单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY.exe) · [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY-2.1.8-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.8/IFDAY-android-arm64.apk) |
 | [v2.1.4](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.4) | 2026-12-24 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.4/IFDAY-2.1.4-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.4/IFDAY-android-arm64.apk) |
 | [v2.1.3](https://github.com/AbramsHC/IF-DAY/releases/tag/v2.1.3) | 2026-12-23 | [完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.3/IFDAY-2.1.3-win64.zip) | [APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.3/IFDAY-2.1.3-android-arm64.apk) |

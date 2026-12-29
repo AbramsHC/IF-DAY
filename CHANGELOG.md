@@ -1,7 +1,8 @@
 # IF DAY 更新日志
 
-## 未发布 — 全球地图扩展（2026-12-28）
+## v2.1.14 — 2026-12-29
 
+- 版本号升至 2.1.14，重新同步打包 Windows 与 Android；Android versionCode 升至 102810409。
 - 地图从第一岛链扩大到全球主要有人区域（-60°S–80°N）：新增全球底图、世界范围缩放、经纬网和 180° 经线环绕。
 - 新增美国全球基地 60 个：本土、阿拉斯加、夏威夷、欧洲、中东、迪戈加西亚、澳大利亚和加勒比。
 - 新增中国基地 12 个：西部战区、新疆/西藏/西南机场、西部雷达/防空和吉布提保障基地。
@@ -9,7 +10,7 @@
 - 新增 `data/maps/global.json`、`data/scenarios/global.json`、`data/bases_global_*.json`、`data/units_global_*.json`、`data/stationing_global.json` 及对应构建工具。
 - 跨 180° 的平面坐标、地面/空中移动、燃油消耗和编队跟随按最短方向处理；快速战斗增加美国西海岸、夏威夷、阿拉斯加、北大西洋、地中海、波斯湾、印度洋和澳大利亚北部区域。
 - 自动化测试增至 36 项。
-- Android 全屏白边排查：iQOO Z10 Turbo Pro / Android 15 上补 `windowFullscreen`、透明系统栏和 `shortEdges` 挖孔模式；生成 2.1.11 真机测试包（versionCode 102810408），待确认系统导航栏是否完全隐藏。
+- Android 全屏白边修复：iQOO Z10 Turbo Pro（Android 15）测试通过；Activity 主题补 `windowFullscreen`、透明系统栏和 `shortEdges` 挖孔模式，正式包沿用该样式。
 
 ## v2.1.11 — 2026-12-25
 
