@@ -1292,6 +1292,7 @@ def main():
         "nation": "RU",
         "status": "integrated_three_way",
         "compiled": "2026-12-29",
+        "app_version": (ROOT / "VERSION").read_text(encoding="utf-8").strip(),
         "source_review": "2026-12-29",
         "source_file": "sources_ru.md",
         "counts": {
