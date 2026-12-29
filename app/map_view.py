@@ -30,7 +30,8 @@ CAT_STYLE = {
     "ground_base": ("#c9a86b", "cmd"),
 }
 
-NATION_COLOR = {"CN": "#ff0000", "US": "#5b9dd9", "TW": "#c7d0da", "JP": "#c7d0da"}
+NATION_COLOR = {"CN": "#ff0000", "US": "#5b9dd9", "RU": "#58b36b",
+                "TW": "#c7d0da", "JP": "#c7d0da"}
 
 SHIP_CATEGORIES = {
     "carrier", "cruiser", "destroyer", "frigate", "corvette", "missile_boat",

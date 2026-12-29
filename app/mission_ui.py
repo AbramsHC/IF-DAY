@@ -172,9 +172,10 @@ class MissionUIMixin:
         nation_combo = QComboBox()
         nation_combo.addItem("CN", "CN")
         nation_combo.addItem("US", "US")
+        nation_combo.addItem("RU", "RU")
         form.addRow("阵营", nation_combo)
         sel = self.selected_unit
-        if isinstance(sel, dict) and sel.get("nation") in ("CN", "US"):
+        if isinstance(sel, dict) and sel.get("nation") in ("CN", "US", "RU"):
             idx = nation_combo.findData(sel.get("nation"))
             if idx >= 0:
                 nation_combo.setCurrentIndex(idx)

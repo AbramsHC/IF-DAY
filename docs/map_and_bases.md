@@ -25,11 +25,14 @@
 ## 基地单位
 
 `data/bases_cn.json`（77 个）+ `data/bases_us.json`（19 个）+
-`data/bases_global_cn.json`（12 个）+ `data/bases_global_us.json`（60 个），共 168 个。
+`data/bases_global_cn.json`（12 个）+ `data/bases_global_us.json`（60 个）+
+`data/russia/bases_ru.json`（44 个，由 `sim/catalog.py` 装配），共 212 个。
 
 全球扩展基地由 `tools/build_global_forces.py` 生成；每个新基地至少配一个代表性基地单位。
 美国扩展到本土、阿拉斯加、夏威夷、欧洲、中东、迪戈加西亚、澳大利亚和加勒比；
-中国补充西部战区、新疆/西藏/西南机场、西部雷达/防空和吉布提保障基地。
+中国补充西部战区、新疆/西藏/西南机场、西部雷达/防空和吉布提保障基地；俄罗斯
+数据包覆盖西部/北极/远东/加里宁格勒/克里米亚/叙利亚/中亚，44 个基地都配有至少
+一个代表单位，包含 10 个第二轮补的基地分遣模板。
 
 | 类别 | 含义 | capacity 字段 |
 |---|---|---|
@@ -45,7 +48,8 @@
 基地字段和单位一致：`state`, `silent`, `datalink`, `sensors`, `weapons`,
 外加 `nation`、`lat`、`lon`、`capacity`，以及 `service`（使用方：
 PLA Army / PLA Navy / PLA Air Force / PLA Rocket Force / 联合作战，
-或 USA / USAF / USN / USMC）。
+USA / USAF / USN / USMC，或 Russian Navy / Russian Aerospace Forces /
+Russian Ground Forces / Strategic Rocket Forces / Russian Airborne Forces）。
 
 驻扎关系由运行时单位的 `home_base` 字段表示：基地窗口按 `service`/容量统计驻军，
 并可用「分配单位 / 增派单位」调整；单位菜单「驻扎基地...」可改变驻扎位置。
@@ -60,17 +64,20 @@ Ctrl/Shift 多选。
 
 - `tools/build_global_map.py`：从 Natural Earth 生成全球底图
 - `tools/build_global_forces.py`：生成全球扩展基地、基地单位和初始部署
-- `tools/build_stationing.py`：合并新单位并重建编制表
+- `tools/build_stationing.py`：合并新单位并重建 CN/US 编制表
+- `tools/build_ru_data.py`：生成俄罗斯数据包（单位、基地、编制与 OOB）
+- `sim/catalog.py`：把顶层 CN/US 数据与 `data/russia/` 装配给游戏和校验器
 - `tools/validate.py`：校验坐标在全球地图内、引用有效
 - `sim/geo.py`：haversine / 方位角 / 经纬度↔平面 / 经度环绕 / 点在陆地
 
 
 ## 编制表
 
-- `data/stationing.json`：579 个单位的驻扎分配（`unit` / `base` / `service` / `count`）。
+- `data/stationing.json`：CN/US 579 个单位的驻扎分配（`unit` / `base` / `service` / `count`）。
 - `data/stationing_global.json`：新增 72 个全球基地单位→基地的映射和估算数量，构建时并入 `stationing.json`。
-- 生成：`python tools/build_stationing.py`，同时输出 `docs/编制表.md` 和 `docs/编制表.csv`。
-- 游戏内：**窗口 → 编制表...** 查看编制；**模式 → 完整编制** 清空当前部署并按表生成 579 个单位；同时清空选择/攻击上下文/地图选中、保存关联、战损与拦截统计、接触标记/过滤和日志，避免沿用上一个想定的状态。启动时也默认载入完整编制。
+- `data/russia/stationing_ru.json`：74 个俄罗斯单位→基地的编制记录；由 `sim/catalog.py` 与顶层编制合并。
+- 生成：`python tools/build_stationing.py` 输出 CN/US 编制表；`python tools/build_ru_data.py` 输出俄罗斯数据包。`data/russia/oob_ru.json` 保存 24 条团/旅/师级 OOB 线索。
+- 游戏内：**窗口 → 编制表...** 查看编制；**模式 → 完整编制** 清空当前部署并按表生成 653 个单位（CN/US 579 + RU 74），同时清空选择/攻击上下文/地图选中、保存关联、战损与拦截统计、接触标记/过滤和日志，避免沿用上一个想定的状态。启动时也默认载入完整编制。
 - `count` 取自大纲条目名称括号里的 辆/艘/架 数量（如“约 1 320 辆”），没有的记为 null（表格显示 —）；个别基地按公开资料估算覆盖数量（`BASE_COUNT_OVERRIDES`）。
 - 同一机型在多个基地轮换时使用基地专用单位模板（如 `f15e_kadena` / `f16cd_kadena`），避免重复分配同一个 unit id。
 - 基地级编制说明见 `docs/基地配置/`。

@@ -231,14 +231,19 @@ def main():
 
     old = json.loads((DATA / "scenarios" / "first_island_chain.json")
                      .read_text(encoding="utf-8"))
+    ru_stationing = json.loads(
+        (DATA / "russia" / "stationing_ru.json").read_text(encoding="utf-8"))
+    ru_deployments = [{"unit": rec["unit"], "base": rec["base"], "count": 1}
+                      for rec in ru_stationing]
     scenario = {
         "id": "global",
         "name": "全球 · 初始部署",
         "map": "global",
         "time": old.get("time", "2026-12-15T14:00:00"),
-        "notes": "全球初始部署：原第一岛链前沿单位 + 新增美国/中国基地分遣队；"
-                 "数量、基地归属和单位配置均为公开资料量级估算。",
-        "deployments": list(old.get("deployments", [])) + deployments,
+        "notes": "全球初始部署：原第一岛链前沿单位 + 新增美国/中国基地分遣队"
+                 " + 俄罗斯基础数据包单位；数量、基地归属和单位配置均为公开资料量级估算。",
+        "deployments": (list(old.get("deployments", [])) + deployments
+                        + ru_deployments),
     }
     (DATA / "scenarios" / "global.json").write_text(
         json.dumps(scenario, ensure_ascii=False, indent=2), encoding="utf-8")

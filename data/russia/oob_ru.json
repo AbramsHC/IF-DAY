@@ -1,0 +1,430 @@
+[
+  {
+    "id": "ru_oob_18_gmrd",
+    "formation": "18th Guards Motor Rifle Division",
+    "name": "近卫第18摩托化步兵师",
+    "echelon": "division",
+    "service": "Russian Ground Forces",
+    "base": "ru_base_gusev",
+    "subordinate_units": [
+      "11th Tank Regiment",
+      "275th Motor Rifle Regiment",
+      "280th Motor Rifle Regiment"
+    ],
+    "equipment_templates": [
+      "ru_t90m",
+      "ru_bmp3"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_9_gab",
+    "formation": "9th Guards Artillery Brigade",
+    "name": "近卫第9炮兵旅",
+    "echelon": "brigade",
+    "service": "Russian Ground Forces",
+    "base": "ru_base_luga",
+    "subordinate_units": [
+      "9th Guards Artillery Brigade"
+    ],
+    "equipment_templates": [
+      "ru_2s19m2",
+      "ru_2s35"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_26_rbr",
+    "formation": "26th Rocket Brigade",
+    "name": "第26导弹旅",
+    "echelon": "brigade",
+    "service": "Russian Ground Forces",
+    "base": "ru_base_luga",
+    "subordinate_units": [
+      "26th Rocket Brigade"
+    ],
+    "equipment_templates": [
+      "ru_iskander_m"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_152_mbr",
+    "formation": "152nd Missile Brigade",
+    "name": "第152导弹旅",
+    "echelon": "brigade",
+    "service": "Russian Ground Forces",
+    "base": "ru_base_chernyakhovsk",
+    "subordinate_units": [
+      "152nd Missile Brigade"
+    ],
+    "equipment_templates": [
+      "ru_iskander_k"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_25_gmrb",
+    "formation": "25th Separate Guards Motor Rifle Brigade",
+    "name": "近卫第25独立摩托化步兵旅",
+    "echelon": "brigade",
+    "service": "Russian Ground Forces",
+    "base": "ru_base_pskov",
+    "subordinate_units": [
+      "25th Separate Guards Motor Rifle Brigade"
+    ],
+    "equipment_templates": [
+      "ru_bmp2m",
+      "ru_btr82a"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_76_gaad",
+    "formation": "76th Guards Air Assault Division",
+    "name": "近卫第76空降突击师",
+    "echelon": "division",
+    "service": "Russian Airborne Forces",
+    "base": "ru_base_pskov",
+    "subordinate_units": [
+      "104th Guards Air Assault Regiment",
+      "234th Guards Air Assault Regiment",
+      "1140th Guards Artillery Regiment",
+      "124th Separate Tank Battalion",
+      "175th Separate Recon Battalion"
+    ],
+    "equipment_templates": [
+      "ru_bmd4m",
+      "ru_btr_mdm",
+      "ru_2s9_nona"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_23_far",
+    "formation": "23rd Fighter Aviation Regiment",
+    "name": "第23歼击航空团",
+    "echelon": "regiment",
+    "service": "Russian Aerospace Forces",
+    "base": "ru_base_dzyomgi",
+    "subordinate_units": [
+      "23rd Fighter Aviation Regiment"
+    ],
+    "equipment_templates": [
+      "ru_su35s",
+      "ru_su57"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_200_hbar",
+    "formation": "200th Guards Heavy Bomber Aviation Regiment",
+    "name": "近卫第200重型轰炸航空团",
+    "echelon": "regiment",
+    "service": "Russian Aerospace Forces",
+    "base": "ru_base_belaya",
+    "subordinate_units": [
+      "200th Guards Heavy Bomber Aviation Regiment"
+    ],
+    "equipment_templates": [
+      "ru_tu22m3"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_444_hbar",
+    "formation": "444th Heavy Bomber Aviation Regiment",
+    "name": "第444重型轰炸航空团",
+    "echelon": "regiment",
+    "service": "Russian Aerospace Forces",
+    "base": "ru_base_belaya",
+    "subordinate_units": [
+      "444th Heavy Bomber Aviation Regiment"
+    ],
+    "equipment_templates": [
+      "ru_tu22m3"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_121_hbar",
+    "formation": "121st Guards Heavy Bomber Aviation Regiment",
+    "name": "近卫第121重型轰炸航空团",
+    "echelon": "regiment",
+    "service": "Russian Aerospace Forces",
+    "base": "ru_base_engels",
+    "subordinate_units": [
+      "121st Guards Heavy Bomber Aviation Regiment"
+    ],
+    "equipment_templates": [
+      "ru_tu160"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_184_hbar",
+    "formation": "184th Heavy Bomber Aviation Regiment",
+    "name": "第184重型轰炸航空团",
+    "echelon": "regiment",
+    "service": "Russian Aerospace Forces",
+    "base": "ru_base_engels",
+    "subordinate_units": [
+      "184th Heavy Bomber Aviation Regiment"
+    ],
+    "equipment_templates": [
+      "ru_tu95ms"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_79_hbar",
+    "formation": "79th Heavy Bomber Aviation Regiment",
+    "name": "第79重型轰炸航空团",
+    "echelon": "regiment",
+    "service": "Russian Aerospace Forces",
+    "base": "ru_base_ukrainka",
+    "subordinate_units": [
+      "79th Heavy Bomber Aviation Regiment"
+    ],
+    "equipment_templates": [
+      "ru_tu95ms"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_182_hbar",
+    "formation": "182nd Guards Heavy Bomber Aviation Regiment",
+    "name": "近卫第182重型轰炸航空团",
+    "echelon": "regiment",
+    "service": "Russian Aerospace Forces",
+    "base": "ru_base_ukrainka",
+    "subordinate_units": [
+      "182nd Guards Heavy Bomber Aviation Regiment"
+    ],
+    "equipment_templates": [
+      "ru_tu95ms"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_279_sfar",
+    "formation": "279th Shipborne Fighter Aviation Regiment",
+    "name": "第279舰载歼击航空团",
+    "echelon": "regiment",
+    "service": "Russian Navy",
+    "base": "ru_base_severomorsk",
+    "subordinate_units": [
+      "279th Shipborne Fighter Aviation Regiment"
+    ],
+    "equipment_templates": [
+      "ru_su33"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_100_sfar",
+    "formation": "100th Independent Shipborne Fighter Aviation Regiment",
+    "name": "第100独立舰载歼击航空团",
+    "echelon": "regiment",
+    "service": "Russian Navy",
+    "base": "ru_base_severomorsk",
+    "subordinate_units": [
+      "100th Independent Shipborne Fighter Aviation Regiment"
+    ],
+    "equipment_templates": [
+      "ru_mig29k"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_43_msd",
+    "formation": "43rd Missile Ship Division",
+    "name": "第43导弹舰艇师",
+    "echelon": "division",
+    "service": "Russian Navy",
+    "base": "ru_base_severomorsk",
+    "subordinate_units": [
+      "43rd Missile Ship Division"
+    ],
+    "equipment_templates": [
+      "ru_pyotr",
+      "ru_marshal_ustinov",
+      "ru_admiral_ushakov",
+      "ru_admiral_gorshkov"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_31_sdiv",
+    "formation": "31st Submarine Division",
+    "name": "第31潜艇师",
+    "echelon": "division",
+    "service": "Russian Navy",
+    "base": "ru_base_gadzhiyevo",
+    "subordinate_units": [
+      "31st Submarine Division"
+    ],
+    "equipment_templates": [
+      "ru_borei_a",
+      "ru_yasen_m"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_28_grd",
+    "formation": "28th Guards Rocket Division",
+    "name": "近卫第28火箭师",
+    "echelon": "division",
+    "service": "Strategic Rocket Forces",
+    "base": "ru_base_kozel",
+    "subordinate_units": [
+      "28th Guards Rocket Division"
+    ],
+    "equipment_templates": [
+      "ru_yars"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_60_rd",
+    "formation": "60th Rocket Division",
+    "name": "第60火箭师",
+    "echelon": "division",
+    "service": "Strategic Rocket Forces",
+    "base": "ru_base_tatishchevo",
+    "subordinate_units": [
+      "60th Rocket Division"
+    ],
+    "equipment_templates": [
+      "ru_topol_m"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_62_rd",
+    "formation": "62nd Rocket Division",
+    "name": "第62火箭师",
+    "echelon": "division",
+    "service": "Strategic Rocket Forces",
+    "base": "ru_base_uzhur",
+    "subordinate_units": [
+      "62nd Rocket Division"
+    ],
+    "equipment_templates": [
+      "ru_sarmat"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_13_rd",
+    "formation": "13th Red Banner Rocket Division",
+    "name": "第13红旗火箭师",
+    "echelon": "division",
+    "service": "Strategic Rocket Forces",
+    "base": "ru_base_dombarovsky",
+    "subordinate_units": [
+      "13th Red Banner Rocket Division"
+    ],
+    "equipment_templates": [
+      "ru_avangard"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_14_rd",
+    "formation": "14th Rocket Division",
+    "name": "第14火箭师",
+    "echelon": "division",
+    "service": "Strategic Rocket Forces",
+    "base": "ru_base_yoshkar_ola",
+    "subordinate_units": [
+      "14th Rocket Division"
+    ],
+    "equipment_templates": [
+      "ru_yars"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_8_spad",
+    "formation": "8th Special Purpose Aviation Division",
+    "name": "第8特种航空师",
+    "echelon": "division",
+    "service": "Russian Aerospace Forces",
+    "base": "ru_base_chkalovsky",
+    "subordinate_units": [
+      "8th Special Purpose Aviation Division"
+    ],
+    "equipment_templates": [
+      "ru_il76md90a",
+      "ru_an124",
+      "ru_a50u",
+      "ru_il22pp"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "id": "ru_oob_929_flight",
+    "formation": "929th State Flight Test Centre",
+    "name": "第929国家试飞中心",
+    "echelon": "regiment",
+    "service": "Russian Aerospace Forces",
+    "base": "ru_base_akhtubinsk",
+    "subordinate_units": [
+      "929th State Flight Test Centre"
+    ],
+    "equipment_templates": [
+      "ru_su57",
+      "ru_mig31k"
+    ],
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  }
+]

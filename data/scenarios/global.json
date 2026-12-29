@@ -3,7 +3,7 @@
   "name": "全球 · 初始部署",
   "map": "global",
   "time": "2026-12-15T14:00:00",
-  "notes": "全球初始部署：原第一岛链前沿单位 + 新增美国/中国基地分遣队；数量、基地归属和单位配置均为公开资料量级估算。",
+  "notes": "全球初始部署：原第一岛链前沿单位 + 新增美国/中国基地分遣队 + 俄罗斯基础数据包单位；数量、基地归属和单位配置均为公开资料量级估算。",
   "deployments": [
     {
       "unit": "cv_001",
@@ -608,6 +608,376 @@
     {
       "unit": "cn_djibouti_ddg_052d",
       "base": "base_djibouti",
+      "count": 1
+    },
+    {
+      "unit": "ru_su57",
+      "base": "ru_base_dzyomgi",
+      "count": 1
+    },
+    {
+      "unit": "ru_su35s",
+      "base": "ru_base_kubinka",
+      "count": 1
+    },
+    {
+      "unit": "ru_su30sm2",
+      "base": "ru_base_ostrov",
+      "count": 1
+    },
+    {
+      "unit": "ru_su34",
+      "base": "ru_base_yeysk",
+      "count": 1
+    },
+    {
+      "unit": "ru_mig31bm",
+      "base": "ru_base_monchegorsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_mig31k",
+      "base": "ru_base_akhtubinsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_su27sm3",
+      "base": "ru_base_belbek",
+      "count": 1
+    },
+    {
+      "unit": "ru_mig29smt",
+      "base": "ru_base_saky",
+      "count": 1
+    },
+    {
+      "unit": "ru_su33",
+      "base": "ru_base_severomorsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_mig29k",
+      "base": "ru_base_severomorsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_tu22m3",
+      "base": "ru_base_belaya",
+      "count": 1
+    },
+    {
+      "unit": "ru_tu95ms",
+      "base": "ru_base_engels",
+      "count": 1
+    },
+    {
+      "unit": "ru_tu160",
+      "base": "ru_base_engels",
+      "count": 1
+    },
+    {
+      "unit": "ru_il76md90a",
+      "base": "ru_base_chkalovsky",
+      "count": 1
+    },
+    {
+      "unit": "ru_an124",
+      "base": "ru_base_chkalovsky",
+      "count": 1
+    },
+    {
+      "unit": "ru_il78m",
+      "base": "ru_base_chkalovsky",
+      "count": 1
+    },
+    {
+      "unit": "ru_a50u",
+      "base": "ru_base_chkalovsky",
+      "count": 1
+    },
+    {
+      "unit": "ru_il22pp",
+      "base": "ru_base_chkalovsky",
+      "count": 1
+    },
+    {
+      "unit": "ru_yak130",
+      "base": "ru_base_kubinka",
+      "count": 1
+    },
+    {
+      "unit": "ru_mi8amt",
+      "base": "ru_base_kant",
+      "count": 1
+    },
+    {
+      "unit": "ru_ka52",
+      "base": "ru_base_dzhankoy",
+      "count": 1
+    },
+    {
+      "unit": "ru_mi28nm",
+      "base": "ru_base_rostov",
+      "count": 1
+    },
+    {
+      "unit": "ru_t90m",
+      "base": "ru_base_gusev",
+      "count": 1
+    },
+    {
+      "unit": "ru_t80bvm",
+      "base": "ru_base_gusev",
+      "count": 1
+    },
+    {
+      "unit": "ru_t72b3m",
+      "base": "ru_base_dushanbe",
+      "count": 1
+    },
+    {
+      "unit": "ru_bmp3",
+      "base": "ru_base_gusev",
+      "count": 1
+    },
+    {
+      "unit": "ru_bmp2m",
+      "base": "ru_base_gyumri",
+      "count": 1
+    },
+    {
+      "unit": "ru_btr82a",
+      "base": "ru_base_dushanbe",
+      "count": 1
+    },
+    {
+      "unit": "ru_2s19m2",
+      "base": "ru_base_luga",
+      "count": 1
+    },
+    {
+      "unit": "ru_2s35",
+      "base": "ru_base_luga",
+      "count": 1
+    },
+    {
+      "unit": "ru_tornado_s",
+      "base": "ru_base_luga",
+      "count": 1
+    },
+    {
+      "unit": "ru_tos1a",
+      "base": "ru_base_luga",
+      "count": 1
+    },
+    {
+      "unit": "ru_iskander_m",
+      "base": "ru_base_luga",
+      "count": 1
+    },
+    {
+      "unit": "ru_iskander_k",
+      "base": "ru_base_chernyakhovsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_s400",
+      "base": "ru_base_belbek",
+      "count": 1
+    },
+    {
+      "unit": "ru_s300v4",
+      "base": "ru_base_gyumri",
+      "count": 1
+    },
+    {
+      "unit": "ru_s350",
+      "base": "ru_base_rostov",
+      "count": 1
+    },
+    {
+      "unit": "ru_buk_m3",
+      "base": "ru_base_pskov",
+      "count": 1
+    },
+    {
+      "unit": "ru_tor_m2",
+      "base": "ru_base_ostrov",
+      "count": 1
+    },
+    {
+      "unit": "ru_pantsir_s1",
+      "base": "ru_base_hmeimim",
+      "count": 1
+    },
+    {
+      "unit": "ru_krasukha4",
+      "base": "ru_base_rostov",
+      "count": 1
+    },
+    {
+      "unit": "ru_command_post",
+      "base": "ru_base_moscow",
+      "count": 1
+    },
+    {
+      "unit": "ru_bmd4m",
+      "base": "ru_base_pskov",
+      "count": 1
+    },
+    {
+      "unit": "ru_btr_mdm",
+      "base": "ru_base_pskov",
+      "count": 1
+    },
+    {
+      "unit": "ru_2s9_nona",
+      "base": "ru_base_pskov",
+      "count": 1
+    },
+    {
+      "unit": "ru_kuznetsov",
+      "base": "ru_base_severomorsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_pyotr",
+      "base": "ru_base_severomorsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_marshal_ustinov",
+      "base": "ru_base_severomorsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_admiral_ushakov",
+      "base": "ru_base_severomorsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_admiral_gorshkov",
+      "base": "ru_base_severomorsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_admiral_grigorovich",
+      "base": "ru_base_sevastopol",
+      "count": 1
+    },
+    {
+      "unit": "ru_steregushchiy",
+      "base": "ru_base_baltiysk",
+      "count": 1
+    },
+    {
+      "unit": "ru_karakurt",
+      "base": "ru_base_sevastopol",
+      "count": 1
+    },
+    {
+      "unit": "ru_buyan_m",
+      "base": "ru_base_kaspiysk",
+      "count": 1
+    },
+    {
+      "unit": "ru_borei_a",
+      "base": "ru_base_gadzhiyevo",
+      "count": 1
+    },
+    {
+      "unit": "ru_yasen_m",
+      "base": "ru_base_gadzhiyevo",
+      "count": 1
+    },
+    {
+      "unit": "ru_kilo",
+      "base": "ru_base_novorossiysk",
+      "count": 1
+    },
+    {
+      "unit": "ru_oscar_ii",
+      "base": "ru_base_petropavlovsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_delta_iv",
+      "base": "ru_base_severomorsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_ivan_gren",
+      "base": "ru_base_vladivostok",
+      "count": 1
+    },
+    {
+      "unit": "ru_yars",
+      "base": "ru_base_yoshkar_ola",
+      "count": 1
+    },
+    {
+      "unit": "ru_topol_m",
+      "base": "ru_base_tatishchevo",
+      "count": 1
+    },
+    {
+      "unit": "ru_avangard",
+      "base": "ru_base_dombarovsky",
+      "count": 1
+    },
+    {
+      "unit": "ru_sarmat",
+      "base": "ru_base_uzhur",
+      "count": 1
+    },
+    {
+      "unit": "ru_khabarovsk_su35s",
+      "base": "ru_base_khabarovsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_kozel_yars",
+      "base": "ru_base_kozel",
+      "count": 1
+    },
+    {
+      "unit": "ru_krymsk_su27sm3",
+      "base": "ru_base_krymsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_olenya_tu22m3",
+      "base": "ru_base_olenya",
+      "count": 1
+    },
+    {
+      "unit": "ru_severodvinsk_yasen_m",
+      "base": "ru_base_severodvinsk",
+      "count": 1
+    },
+    {
+      "unit": "ru_sokol_su34",
+      "base": "ru_base_sokol",
+      "count": 1
+    },
+    {
+      "unit": "ru_tartus_kilo",
+      "base": "ru_base_tartus",
+      "count": 1
+    },
+    {
+      "unit": "ru_temp_tu95ms",
+      "base": "ru_base_temp",
+      "count": 1
+    },
+    {
+      "unit": "ru_tiksi_mi8amt",
+      "base": "ru_base_tiksi",
+      "count": 1
+    },
+    {
+      "unit": "ru_ukrainka_tu95ms",
+      "base": "ru_base_ukrainka",
       "count": 1
     }
   ]

@@ -8,6 +8,8 @@
 
 **最新版 v2.1.14**：[Windows 单文件](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.14/IFDAY.exe) · [Windows 完整包](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.14/IFDAY-2.1.14-win64.zip) · [Android APK](https://github.com/AbramsHC/IF-DAY/releases/download/v2.1.14/IFDAY-android-arm64.apk) · [使用说明](docs/使用说明.md) · [宣传视频方案](docs/宣传视频.md) · [更新日志](CHANGELOG.md)
 
+> 当前 `main` 源码已接入俄罗斯三国同场（**尚未打包**）；已发布的 v2.1.14 安装包仍是 CN/US 579 个单位、168 个基地。
+
 ### 全部版本（1.1.0–2.1.14）
 
 | 版本 | 日期 | Windows | Android |
@@ -68,10 +70,10 @@ python tools\build_release.py
 - 发版与更新流程：`docs\发布与更新.md`。
 - 打包版的存档与缓存写入 `%LOCALAPPDATA%\IFDAY`，替换 exe 不会丢档。
 - 旧 `%LOCALAPPDATA%\CMO-Lite` 数据会在首次启动时复制到新目录。
-- 地图覆盖全球主要有人区域，东西方向可跨 180° 环绕；启动默认载入全球完整编制（579 个单位、168 个基地）。
-- 美国基地扩展至本土、阿拉斯加、夏威夷、欧洲、中东、迪戈加西亚、澳大利亚和加勒比；中国补充西部战区、新疆/西藏/西南机场、西部雷达/防空和吉布提保障基地。
+- 地图覆盖全球主要有人区域，东西方向可跨 180° 环绕；当前源码启动默认载入全球完整编制（653 个单位、212 个基地；CN/US/RU 三国同场；尚未打包，v2.1.14 安装包仍为 579/168）。
+- 美国基地扩展至本土、阿拉斯加、夏威夷、欧洲、中东、迪戈加西亚、澳大利亚和加勒比；中国补充西部战区、新疆/西藏/西南机场、西部雷达/防空和吉布提保障基地；俄罗斯数据包覆盖 44 个基地、74 个单位和 24 条团/旅/师级 OOB 线索。
 - 顶部 **模式** 菜单可切换完整编制、初始部署、自定义模式与快速战斗。
-- 玩家阵营默认 `CN`，可在 `模式 → 玩家阵营` 切换为 `US`；攻击以玩家阵营单位/基地为攻击方。
+- 玩家阵营默认 `CN`，可在 `模式 → 玩家阵营` 循环切换 `CN`/`US`/`RU`；不同国家默认互为敌方。攻击以玩家阵营单位/基地为攻击方。
 - 编队成员跟随组长移动；编队对话框按当前地图视角中心的距离由近到远排列单位。
 - 自动攻击遵守 ROE/WCS，按 ROE、目标域 WCS、WRA 最大射程与自动批次筛选目标；默认每目标 4 发，可在条令窗口按目标域调整 1–8 发。
 - 空中/水面载具弹药耗尽、燃油不高于 20% 或损伤达到 75% 时自动脱离并返航；编队组员先脱离编队再返航。
@@ -103,5 +105,5 @@ python -m unittest discover -s tests -v
 
 更完整的功能说明见 `docs\`。
 
-俄罗斯数据收集（尚未接入游戏）：[docs/俄罗斯数据收集.md](docs/俄罗斯数据收集.md) ·
-[data/russia/README.md](data/russia/README.md)。
+俄罗斯数据接入（CN/US/RU 三国同场，未打包）：[docs/俄罗斯数据收集.md](docs/俄罗斯数据收集.md) ·
+[docs/俄罗斯编制.md](docs/俄罗斯编制.md) · [data/russia/README.md](data/russia/README.md)。

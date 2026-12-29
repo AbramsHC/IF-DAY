@@ -574,5 +574,95 @@
     "confidence": "estimate",
     "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
     "notes": ""
+  },
+  {
+    "unit": "ru_khabarovsk_su35s",
+    "base": "ru_base_khabarovsk",
+    "service": "Russian Aerospace Forces",
+    "count": 12,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_kozel_yars",
+    "base": "ru_base_kozel",
+    "service": "Strategic Rocket Forces",
+    "count": 6,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_krymsk_su27sm3",
+    "base": "ru_base_krymsk",
+    "service": "Russian Aerospace Forces",
+    "count": 12,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_olenya_tu22m3",
+    "base": "ru_base_olenya",
+    "service": "Russian Aerospace Forces",
+    "count": 8,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_severodvinsk_yasen_m",
+    "base": "ru_base_severodvinsk",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_sokol_su34",
+    "base": "ru_base_sokol",
+    "service": "Russian Aerospace Forces",
+    "count": 12,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_tartus_kilo",
+    "base": "ru_base_tartus",
+    "service": "Russian Navy",
+    "count": 1,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_temp_tu95ms",
+    "base": "ru_base_temp",
+    "service": "Russian Aerospace Forces",
+    "count": 4,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_tiksi_mi8amt",
+    "base": "ru_base_tiksi",
+    "service": "Russian Aerospace Forces",
+    "count": 4,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
+  },
+  {
+    "unit": "ru_ukrainka_tu95ms",
+    "base": "ru_base_ukrainka",
+    "service": "Russian Aerospace Forces",
+    "count": 8,
+    "confidence": "estimate",
+    "source": "公开资料量级估算（IISS 2025 / 维基百科 / 公开编制资料，2026-12 查阅）",
+    "notes": ""
   }
 ]

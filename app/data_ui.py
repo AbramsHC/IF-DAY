@@ -605,6 +605,7 @@ class DataUIMixin:
         nat_combo.addItem("全部", "ALL")
         nat_combo.addItem("CN", "CN")
         nat_combo.addItem("US", "US")
+        nat_combo.addItem("RU", "RU")
         top.addWidget(QLabel("阵营"))
         top.addWidget(nat_combo)
         search = QLineEdit()

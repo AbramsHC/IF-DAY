@@ -83,7 +83,10 @@ class BaseUIMixin:
     @staticmethod
     def _orbat_service_order():
         return ["PLA Navy", "PLA Air Force", "PLA Army", "PLA Rocket Force",
-                "USN", "USAF", "USMC", "USA", "USSF", "Joint"]
+                "USN", "USAF", "USMC", "USA", "USSF",
+                "Russian Navy", "Russian Aerospace Forces", "Russian Ground Forces",
+                "Strategic Rocket Forces", "Russian Airborne Forces",
+                "Joint", "Joint Command"]
 
     def _orbat_base_summary(self):
         base_by_id = {b.get("id"): b for b in self.bases}
@@ -306,6 +309,15 @@ class BaseUIMixin:
                     "ground_base": "PLA Army", "missile_site": "PLA Rocket Force",
                     "radar_site": "PLA Air Force", "sam_site": "PLA Air Force",
                     "command_post": "联合作战", "depot": "联合作战"}.get(cat, "PLA")
+        if nation == "RU":
+            return {"airbase": "Russian Aerospace Forces",
+                    "naval_base": "Russian Navy",
+                    "ground_base": "Russian Ground Forces",
+                    "missile_site": "Strategic Rocket Forces",
+                    "radar_site": "Russian Aerospace Forces",
+                    "sam_site": "Russian Aerospace Forces",
+                    "command_post": "Joint Command",
+                    "depot": "Russian Ground Forces"}.get(cat, "Russian Ground Forces")
         return {"airbase": "USAF", "naval_base": "USN", "ground_base": "USA",
                 "command_post": "USA", "missile_site": "USA"}.get(cat, "USA")
 
@@ -324,12 +336,16 @@ class BaseUIMixin:
         nation_combo = QComboBox()
         nation_combo.addItem("CN", "CN")
         nation_combo.addItem("US", "US")
+        nation_combo.addItem("RU", "RU")
         form.addRow("国家", nation_combo)
         service_combo = QComboBox()
         service_combo.setEditable(True)
         service_combo.addItems(["PLA Army", "PLA Navy", "PLA Air Force",
                                 "PLA Rocket Force", "联合作战", "USA", "USAF",
-                                "USN", "USMC"])
+                                "USN", "USMC", "Russian Navy",
+                                "Russian Aerospace Forces", "Russian Ground Forces",
+                                "Strategic Rocket Forces", "Russian Airborne Forces",
+                                "Joint Command"])
         form.addRow("军种/使用方", service_combo)
         value_label = QLabel("容量")
         value_spin = QSpinBox()
@@ -397,7 +413,9 @@ class BaseUIMixin:
             "nation": spec["nation"], "service": spec.get("service", ""),
             "lat": round(lat, 4), "lon": round(lon, 4),
             "state": "idle", "silent": False,
-            "datalink": "cn_ground_dl" if spec["nation"] == "CN" else "us_link16",
+            "datalink": ("cn_ground_dl" if spec["nation"] == "CN"
+                         else "ru_ground_dl" if spec["nation"] == "RU"
+                         else "us_link16"),
             "sensors": [], "weapons": [],
             "capacity": spec["capacity"],
             "confidence": "placeholder", "source": "用户自定义（运行时）",

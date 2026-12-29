@@ -34,23 +34,25 @@ class RussiaDataTest(unittest.TestCase):
         cls.units = load(RU / "units_ru.json")
         cls.bases = load(RU / "bases_ru.json")
         cls.stationing = load(RU / "stationing_ru.json")
+        cls.oob = load(RU / "oob_ru.json")
 
     def test_manifest(self):
         manifest = load(RU / "manifest_ru.json")
         self.assertEqual(manifest["nation"], "RU")
-        self.assertEqual(manifest["status"], "collected_not_integrated")
+        self.assertEqual(manifest["status"], "integrated_three_way")
         self.assertEqual(manifest["counts"], {
             "datalinks": 6, "weapons": 55, "sensors": 26,
-            "units": 64, "bases": 44, "stationing": 64,
+            "units": 74, "bases": 44, "stationing": 74, "oob": 24,
         })
 
     def test_counts(self):
         self.assertEqual(len(self.datalinks), 6)
         self.assertEqual(len(self.weapons), 55)
         self.assertEqual(len(self.sensors), 26)
-        self.assertEqual(len(self.units), 64)
+        self.assertEqual(len(self.units), 74)
         self.assertEqual(len(self.bases), 44)
-        self.assertEqual(len(self.stationing), 64)
+        self.assertEqual(len(self.stationing), 74)
+        self.assertEqual(len(self.oob), 24)
 
     def test_validator(self):
         with contextlib.redirect_stdout(io.StringIO()):
@@ -93,10 +95,36 @@ class RussiaDataTest(unittest.TestCase):
             for row in rows:
                 self.assertNotIn(row["id"], main_ids)
 
-    def test_not_loaded_by_current_top_level_game_data(self):
-        self.assertFalse((DATA / "units_ru.json").exists())
-        top_units = {p.name for p in DATA.glob("units_*.json")}
-        self.assertNotIn("units_ru.json", top_units)
+    def test_loaded_by_catalog(self):
+        from sim import catalog
+        self.assertEqual(len(catalog.all_units()), 653)
+        self.assertEqual(len(catalog.all_bases()), 212)
+        self.assertEqual(len(catalog.all_stationing()), 653)
+        self.assertEqual(len(catalog.all_datalinks()), 17)
+        self.assertIn("ru_su57", {u["id"] for u in catalog.all_units()})
+        self.assertIn("ru_base_moscow", {b["id"] for b in catalog.all_bases()})
+        self.assertIn("ru_su57", {s["unit"] for s in catalog.all_stationing()})
+        self.assertIn("ru_ground_dl", {d["id"] for d in catalog.all_datalinks()})
+
+    def test_global_scenario_has_russia(self):
+        scenario = load(DATA / "scenarios" / "global.json")
+        self.assertEqual(len(scenario["deployments"]), 195)
+        ru_units = {u["id"] for u in self.units}
+        ru_deps = [d for d in scenario["deployments"] if d["unit"] in ru_units]
+        self.assertEqual(len(ru_deps), 74)
+
+    def test_all_bases_have_stationing(self):
+        used = {s["base"] for s in self.stationing}
+        self.assertEqual(used, {b["id"] for b in self.bases})
+
+    def test_oob_references(self):
+        unit_ids = {u["id"] for u in self.units}
+        base_ids = {b["id"] for b in self.bases}
+        for row in self.oob:
+            if row["base"] is not None:
+                self.assertIn(row["base"], base_ids)
+            for template in row["equipment_templates"]:
+                self.assertIn(template, unit_ids)
 
 
 if __name__ == "__main__":

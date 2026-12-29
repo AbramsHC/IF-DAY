@@ -23,7 +23,7 @@ from PySide6.QtWidgets import (QMainWindow, QDockWidget, QListWidget,
 from app.tile_map import TileMapView
 from app.overview_map import OverviewMap
 from sim import geo, behavior, detect, engagement, scripting
-from sim import infra, coastline, aircombat
+from sim import infra, coastline, aircombat, catalog
 from sim.domains import target_domain, weapon_domains, domains_label
 from sim import base as basemod
 from app.base_ui import BaseUIMixin, UNIT_CAT_LABEL
@@ -43,8 +43,13 @@ UNIT_SERVICE_LABEL = {
     "PLA Navy": "中国海军", "PLA Air Force": "中国空军",
     "PLA Army": "中国陆军", "PLA Rocket Force": "中国火箭军",
     "USN": "美国海军", "USAF": "美国空军", "USMC": "美国海军陆战队",
-    "USA": "美国陆军", "联合作战": "联合作战",
-    "CN": "中国", "US": "美国",
+    "USA": "美国陆军", "USSF": "美国太空军",
+    "Russian Navy": "俄罗斯海军", "Russian Aerospace Forces": "俄罗斯空天军",
+    "Russian Ground Forces": "俄罗斯陆军",
+    "Strategic Rocket Forces": "俄罗斯战略火箭军",
+    "Russian Airborne Forces": "俄罗斯空降兵",
+    "Joint Command": "联合指挥", "联合作战": "联合作战",
+    "CN": "中国", "US": "美国", "RU": "俄罗斯",
 }
 
 ANIMATED_WEAPON_KINDS = {
@@ -87,29 +92,13 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
         self.resize(1500, 920)
 
         self.map_data = _load("maps/global.json")
-        self.units = []
-        for p in sorted(DATA.glob("units_*.json")):
-            self.units.extend(json.loads(p.read_text(encoding="utf-8")))
-        self.bases = []
-        for p in sorted(DATA.glob("bases_*.json")):
-            self.bases.extend(json.loads(p.read_text(encoding="utf-8")))
-        self.stationing = []
-        stationing_path = DATA / "stationing.json"
-        if stationing_path.exists():
-            self.stationing = json.loads(
-                stationing_path.read_text(encoding="utf-8"))
-        self.weapons_by_id = {}
-        for p in sorted(DATA.glob("weapons*.json")):
-            for w in json.loads(p.read_text(encoding="utf-8")):
-                self.weapons_by_id[w["id"]] = w
-        self.sensors_by_id = {}
-        for p in sorted(DATA.glob("sensors*.json")):
-            for s in json.loads(p.read_text(encoding="utf-8")):
-                self.sensors_by_id[s["id"]] = s
-        self.datalinks = []
-        dl_path = DATA / "datalinks.json"
-        if dl_path.exists():
-            self.datalinks = json.loads(dl_path.read_text(encoding="utf-8"))
+        # 顶层 CN/US 数据 + data/russia/ 的 RU 数据，统一由 catalog 装配。
+        self.units = catalog.all_units()
+        self.bases = catalog.all_bases()
+        self.stationing = catalog.all_stationing()
+        self.weapons_by_id = {w["id"]: w for w in catalog.all_weapons()}
+        self.sensors_by_id = {s["id"]: s for s in catalog.all_sensors()}
+        self.datalinks = catalog.all_datalinks()
         self.datalinks_by_id = {d.get("id"): d for d in self.datalinks}
         self.ref_lat = 25.0
         self.ref_lon = 130.0
@@ -3964,7 +3953,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
             self._refresh_info()
 
     def _set_player_nation(self, nation: str, *, log: bool = True):
-        if nation not in ("CN", "US"):
+        if nation not in ("CN", "US", "RU"):
             return
         if nation == self.player_nation:
             return
@@ -3979,7 +3968,9 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
         if getattr(self, "online_room", None) is not None:
             self._log("联机房间中玩家阵营固定，不能切换")
             return
-        self._set_player_nation("US" if self.player_nation == "CN" else "CN")
+        order = ("CN", "US", "RU")
+        nxt = order[(order.index(self.player_nation) + 1) % len(order)]
+        self._set_player_nation(nxt)
 
     def _menu_action(self, text: str):
         self._log(f"菜单指令：{text}（未连接仿真）")

@@ -872,6 +872,46 @@ UNITS.extend([
 ])
 
 # ---------------------------------------------------------------------------
+# 基地分遣单位：为 10 个首轮未固定单位的基地补代表性模板
+# ---------------------------------------------------------------------------
+from copy import deepcopy
+
+_UNITS_BY_ID = {unit["id"]: unit for unit in UNITS}
+
+
+def clone_unit(src_id, new_id, new_name, notes):
+    source = _UNITS_BY_ID[src_id]
+    unit = deepcopy(source)
+    unit["id"] = new_id
+    unit["name"] = new_name
+    unit["notes"] = notes
+    return unit
+
+
+UNITS.extend([
+    clone_unit("ru_su35s", "ru_khabarovsk_su35s", "苏-35S（哈巴罗夫斯克分遣）",
+               "基地分遣单位；公开资料量级估计，具体团/分遣编制未确认"),
+    clone_unit("ru_yars", "ru_kozel_yars", "RS-24 亚尔斯（科泽利斯克）",
+               "战略火箭军基地分遣；公开资料量级估计"),
+    clone_unit("ru_su27sm3", "ru_krymsk_su27sm3", "苏-27SM3（克雷姆斯克分遣）",
+               "基地分遣单位；公开资料量级估计，具体团/分遣编制未确认"),
+    clone_unit("ru_tu22m3", "ru_olenya_tu22m3", "图-22M3（奥列尼亚分遣）",
+               "北极方向远程航空兵前进/分散单位；公开资料量级估计"),
+    clone_unit("ru_yasen_m", "ru_severodvinsk_yasen_m", "亚森-M级（北德文斯克/海试）",
+               "造船厂/海试节点占位；不是固定战斗部署"),
+    clone_unit("ru_su34", "ru_sokol_su34", "苏-34（索科尔分遣）",
+               "远东方向航空兵分遣；公开资料量级估计"),
+    clone_unit("ru_kilo", "ru_tartus_kilo", "基洛级（塔尔图斯分遣）",
+               "地中海方向驻泊/轮换占位；状态随地区形势变化"),
+    clone_unit("ru_tu95ms", "ru_temp_tu95ms", "图-95MS（捷姆普分遣）",
+               "北极前沿分散部署占位；常驻/轮换情况按公开报道不确定"),
+    clone_unit("ru_mi8amt", "ru_tiksi_mi8amt", "米-8AMTSh（季克西分遣）",
+               "北极运输/搜救分遣；公开资料量级估计"),
+    clone_unit("ru_tu95ms", "ru_ukrainka_tu95ms", "图-95MS（乌克兰卡分遣）",
+               "远东战略轰炸机基地分遣；公开资料量级估计"),
+])
+
+# ---------------------------------------------------------------------------
 # 基地
 # ---------------------------------------------------------------------------
 VKS = "Russian Aerospace Forces"
@@ -1109,6 +1149,124 @@ STATIONING = [
     station("ru_topol_m", "ru_base_tatishchevo", RVSN, 6),
     station("ru_avangard", "ru_base_dombarovsky", RVSN, 2),
     station("ru_sarmat", "ru_base_uzhur", RVSN, 2),
+    # 第二轮补充的基地分遣单位
+    station("ru_khabarovsk_su35s", "ru_base_khabarovsk", VKS, 12),
+    station("ru_kozel_yars", "ru_base_kozel", RVSN, 6),
+    station("ru_krymsk_su27sm3", "ru_base_krymsk", VKS, 12),
+    station("ru_olenya_tu22m3", "ru_base_olenya", VKS, 8),
+    station("ru_severodvinsk_yasen_m", "ru_base_severodvinsk", VMF, 1),
+    station("ru_sokol_su34", "ru_base_sokol", VKS, 12),
+    station("ru_tartus_kilo", "ru_base_tartus", VMF, 1),
+    station("ru_temp_tu95ms", "ru_base_temp", VKS, 4),
+    station("ru_tiksi_mi8amt", "ru_base_tiksi", VKS, 4),
+    station("ru_ukrainka_tu95ms", "ru_base_ukrainka", VKS, 8),
+]
+
+
+def oob(oid, formation, name_zh, echelon, service, base, subordinates,
+        templates, notes=""):
+    return {
+        "id": oid,
+        "formation": formation,
+        "name": name_zh,
+        "echelon": echelon,
+        "service": service,
+        "base": base,
+        "subordinate_units": list(subordinates),
+        "equipment_templates": list(templates),
+        "confidence": "estimate",
+        "source": SRC_STATION,
+        "notes": notes,
+    }
+
+
+# 团/旅/师级公开编制线索；作为 roster/OOB 元数据，不直接参与战斗模拟。
+OOB = [
+    oob("ru_oob_18_gmrd", "18th Guards Motor Rifle Division", "近卫第18摩托化步兵师",
+        "division", SV, "ru_base_gusev",
+        ["11th Tank Regiment", "275th Motor Rifle Regiment",
+         "280th Motor Rifle Regiment"],
+        ["ru_t90m", "ru_bmp3"]),
+    oob("ru_oob_9_gab", "9th Guards Artillery Brigade", "近卫第9炮兵旅",
+        "brigade", SV, "ru_base_luga",
+        ["9th Guards Artillery Brigade"], ["ru_2s19m2", "ru_2s35"]),
+    oob("ru_oob_26_rbr", "26th Rocket Brigade", "第26导弹旅",
+        "brigade", SV, "ru_base_luga",
+        ["26th Rocket Brigade"], ["ru_iskander_m"]),
+    oob("ru_oob_152_mbr", "152nd Missile Brigade", "第152导弹旅",
+        "brigade", SV, "ru_base_chernyakhovsk",
+        ["152nd Missile Brigade"], ["ru_iskander_k"]),
+    oob("ru_oob_25_gmrb", "25th Separate Guards Motor Rifle Brigade",
+        "近卫第25独立摩托化步兵旅", "brigade", SV, "ru_base_pskov",
+        ["25th Separate Guards Motor Rifle Brigade"],
+        ["ru_bmp2m", "ru_btr82a"]),
+    oob("ru_oob_76_gaad", "76th Guards Air Assault Division",
+        "近卫第76空降突击师", "division", VDV, "ru_base_pskov",
+        ["104th Guards Air Assault Regiment",
+         "234th Guards Air Assault Regiment",
+         "1140th Guards Artillery Regiment",
+         "124th Separate Tank Battalion",
+         "175th Separate Recon Battalion"],
+        ["ru_bmd4m", "ru_btr_mdm", "ru_2s9_nona"]),
+    oob("ru_oob_23_far", "23rd Fighter Aviation Regiment", "第23歼击航空团",
+        "regiment", VKS, "ru_base_dzyomgi",
+        ["23rd Fighter Aviation Regiment"], ["ru_su35s", "ru_su57"]),
+    oob("ru_oob_200_hbar", "200th Guards Heavy Bomber Aviation Regiment",
+        "近卫第200重型轰炸航空团", "regiment", VKS, "ru_base_belaya",
+        ["200th Guards Heavy Bomber Aviation Regiment"], ["ru_tu22m3"]),
+    oob("ru_oob_444_hbar", "444th Heavy Bomber Aviation Regiment",
+        "第444重型轰炸航空团", "regiment", VKS, "ru_base_belaya",
+        ["444th Heavy Bomber Aviation Regiment"], ["ru_tu22m3"]),
+    oob("ru_oob_121_hbar", "121st Guards Heavy Bomber Aviation Regiment",
+        "近卫第121重型轰炸航空团", "regiment", VKS, "ru_base_engels",
+        ["121st Guards Heavy Bomber Aviation Regiment"], ["ru_tu160"]),
+    oob("ru_oob_184_hbar", "184th Heavy Bomber Aviation Regiment",
+        "第184重型轰炸航空团", "regiment", VKS, "ru_base_engels",
+        ["184th Heavy Bomber Aviation Regiment"], ["ru_tu95ms"]),
+    oob("ru_oob_79_hbar", "79th Heavy Bomber Aviation Regiment",
+        "第79重型轰炸航空团", "regiment", VKS, "ru_base_ukrainka",
+        ["79th Heavy Bomber Aviation Regiment"], ["ru_tu95ms"]),
+    oob("ru_oob_182_hbar", "182nd Guards Heavy Bomber Aviation Regiment",
+        "近卫第182重型轰炸航空团", "regiment", VKS, "ru_base_ukrainka",
+        ["182nd Guards Heavy Bomber Aviation Regiment"], ["ru_tu95ms"]),
+    oob("ru_oob_279_sfar", "279th Shipborne Fighter Aviation Regiment",
+        "第279舰载歼击航空团", "regiment", VMF, "ru_base_severomorsk",
+        ["279th Shipborne Fighter Aviation Regiment"], ["ru_su33"]),
+    oob("ru_oob_100_sfar", "100th Independent Shipborne Fighter Aviation Regiment",
+        "第100独立舰载歼击航空团", "regiment", VMF, "ru_base_severomorsk",
+        ["100th Independent Shipborne Fighter Aviation Regiment"],
+        ["ru_mig29k"]),
+    oob("ru_oob_43_msd", "43rd Missile Ship Division", "第43导弹舰艇师",
+        "division", VMF, "ru_base_severomorsk",
+        ["43rd Missile Ship Division"],
+        ["ru_pyotr", "ru_marshal_ustinov", "ru_admiral_ushakov",
+         "ru_admiral_gorshkov"]),
+    oob("ru_oob_31_sdiv", "31st Submarine Division", "第31潜艇师",
+        "division", VMF, "ru_base_gadzhiyevo",
+        ["31st Submarine Division"], ["ru_borei_a", "ru_yasen_m"]),
+    oob("ru_oob_28_grd", "28th Guards Rocket Division", "近卫第28火箭师",
+        "division", RVSN, "ru_base_kozel",
+        ["28th Guards Rocket Division"], ["ru_yars"]),
+    oob("ru_oob_60_rd", "60th Rocket Division", "第60火箭师",
+        "division", RVSN, "ru_base_tatishchevo",
+        ["60th Rocket Division"], ["ru_topol_m"]),
+    oob("ru_oob_62_rd", "62nd Rocket Division", "第62火箭师",
+        "division", RVSN, "ru_base_uzhur",
+        ["62nd Rocket Division"], ["ru_sarmat"]),
+    oob("ru_oob_13_rd", "13th Red Banner Rocket Division", "第13红旗火箭师",
+        "division", RVSN, "ru_base_dombarovsky",
+        ["13th Red Banner Rocket Division"], ["ru_avangard"]),
+    oob("ru_oob_14_rd", "14th Rocket Division", "第14火箭师",
+        "division", RVSN, "ru_base_yoshkar_ola",
+        ["14th Rocket Division"], ["ru_yars"]),
+    oob("ru_oob_8_spad", "8th Special Purpose Aviation Division",
+        "第8特种航空师", "division", VKS, "ru_base_chkalovsky",
+        ["8th Special Purpose Aviation Division"],
+        ["ru_il76md90a", "ru_an124", "ru_a50u", "ru_il22pp"]),
+    oob("ru_oob_929_flight", "929th State Flight Test Centre",
+        "第929国家试飞中心", "regiment", VKS, "ru_base_akhtubinsk",
+        ["929th State Flight Test Centre"],
+        ["ru_su57", "ru_mig31k"]),
 ]
 
 
@@ -1126,11 +1284,13 @@ def main():
         json.dumps(BASES, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (OUT / "stationing_ru.json").write_text(
         json.dumps(STATIONING, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (OUT / "oob_ru.json").write_text(
+        json.dumps(OOB, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     manifest = {
         "id": "russia_basic_2026_12",
         "name": "俄罗斯基础数据包",
         "nation": "RU",
-        "status": "collected_not_integrated",
+        "status": "integrated_three_way",
         "compiled": "2026-12-29",
         "source_review": "2026-12-29",
         "source_file": "sources_ru.md",
@@ -1141,6 +1301,7 @@ def main():
             "units": len(UNITS),
             "bases": len(BASES),
             "stationing": len(STATIONING),
+            "oob": len(OOB),
         },
         "files": {
             "datalinks": "datalinks_ru.json",
@@ -1149,17 +1310,79 @@ def main():
             "units": "units_ru.json",
             "bases": "bases_ru.json",
             "stationing": "stationing_ru.json",
+            "oob": "oob_ru.json",
         },
         "notes": [
-            "数据包未接入主游戏；主加载器只读取 data/ 顶层文件。",
+            "数据包已由 sim/catalog.py 装配进主游戏，当前为 CN/US/RU 三国同场。",
             "数值为公开资料量级估计，不代表实时情报。",
-            "单位为装备/部队模板，不是逐团逐营的完整战斗序列。",
+            "单位为装备/部队模板；oob_ru.json 是团/旅/师级公开线索，不直接参与战斗模拟。",
         ],
     }
     (OUT / "manifest_ru.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_ru_docs()
     print(f"datalinks {len(DATALINKS)}, weapons {len(WEAPONS)}, sensors {len(SENSORS)}, "
-          f"units {len(UNITS)}, bases {len(BASES)}, stationing {len(STATIONING)}")
+          f"units {len(UNITS)}, bases {len(BASES)}, stationing {len(STATIONING)}, "
+          f"oob {len(OOB)}")
+
+
+BASE_CAT_ZH = {
+    "airbase": "机场", "naval_base": "海军基地", "ground_base": "陆军基地",
+    "missile_site": "导弹基地", "command_post": "指挥中枢",
+    "radar_site": "雷达站", "sam_site": "防空阵地", "depot": "仓库",
+}
+
+
+def write_ru_docs():
+    base_by_id = {b["id"]: b for b in BASES}
+    unit_by_id = {u["id"]: u for u in UNITS}
+    lines = [
+        "# 俄罗斯编制表",
+        "",
+        "本文件由 `tools/build_ru_data.py` 生成，数据为 2026-12-29 公开资料量级估计。",
+        "",
+        "## 团/旅/师级 OOB 线索",
+        "",
+        "| 编制 | 层级 | 基地 | 主要装备模板 | 下属单位 |",
+        "|---|---|---|---|---|",
+    ]
+    for row in OOB:
+        base = base_by_id.get(row["base"])
+        base_name = base["name"] if base else "—"
+        templates = "、".join(
+            unit_by_id.get(t, {}).get("name", t)
+            for t in row["equipment_templates"])
+        subs = "；".join(row["subordinate_units"])
+        lines.append(
+            f"| {row['name']}（{row['formation']}） | {row['echelon']} | "
+            f"{base_name} | {templates} | {subs} |")
+    lines += [
+        "",
+        "## 基地驻军模板",
+        "",
+        "| 基地 | 类别 | 驻军模板（数量） |",
+        "|---|---|---|",
+    ]
+    by_base = {}
+    for rec in STATIONING:
+        by_base.setdefault(rec["base"], []).append(rec)
+    for base in BASES:
+        recs = by_base.get(base["id"], [])
+        names = "、".join(
+            f"{unit_by_id.get(r['unit'], {}).get('name', r['unit'])}×{r['count']}"
+            for r in recs)
+        lines.append(
+            f"| {base['name']} | {BASE_CAT_ZH.get(base['category'], base['category'])} | "
+            f"{names or '—'} |")
+    lines += [
+        "",
+        "说明：单位模板是装备/分队级代表性条目；同一装备可有多个基地分遣模板。",
+        "OOB 线索用于后续 `roster.json` 接入，不直接改变战斗单位性能。",
+        "",
+        "来源与不确定性见 [sources_ru.md](../data/russia/sources_ru.md)。",
+    ]
+    (ROOT / "docs" / "俄罗斯编制.md").write_text(
+        "\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

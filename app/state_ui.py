@@ -22,10 +22,10 @@ from PySide6.QtWidgets import (QCheckBox, QComboBox, QDialog, QDialogButtonBox,
                                QListWidget, QListWidgetItem, QMessageBox,
                                QPushButton, QSpinBox, QVBoxLayout)
 
-from sim import geo
+from sim import geo, catalog
 from sim import base as basemod
 from sim.domains import weapon_domains
-from app.runtime_paths import DATA, SAVE_DIR, AUTO_SAVE_PATH
+from app.runtime_paths import SAVE_DIR, AUTO_SAVE_PATH
 from app.version import (APP_NAME, APP_SUBTITLE, ASSISTANT, AUTHOR, BILIBILI,
                          VERSION)
 
@@ -286,7 +286,7 @@ class StateUIMixin:
         self.unit_logs = {}
         self._clear_transients()
         pn = data.get("player_nation")
-        self.player_nation = pn if pn in ("CN", "US") else "CN"
+        self.player_nation = pn if pn in ("CN", "US", "RU") else "CN"
         if hasattr(self, "_sync_player_side_ui"):
             self._sync_player_side_ui()
         self.map_view.units = self.deployed_units
@@ -336,9 +336,7 @@ class StateUIMixin:
                 return
         self.save_path = None
         self.features = dict(self.DEFAULT_FEATURES)
-        self.bases[:] = []
-        for p in sorted(DATA.glob("bases_*.json")):
-            self.bases.extend(json.loads(p.read_text(encoding="utf-8")))
+        self.bases[:] = catalog.all_bases()
         self.deployed_units[:] = []
         self.missions.clear()
         self.groups.clear()
@@ -636,7 +634,10 @@ class StateUIMixin:
         side_combo = QComboBox()
         side_combo.addItem("CN（己方）", "CN")
         side_combo.addItem("US（己方）", "US")
+        side_combo.addItem("RU（己方）", "RU")
         form.addRow("己方阵营", side_combo)
+        enemy_side_combo = QComboBox()
+        form.addRow("敌方阵营", enemy_side_combo)
         own_combo = QComboBox()
         form.addRow("己方单位", own_combo)
         enemy_combo = QComboBox()
@@ -676,10 +677,23 @@ class StateUIMixin:
         buttons.rejected.connect(dlg.reject)
         form.addRow(buttons)
 
+        def refresh_enemy_sides():
+            side = side_combo.currentData()
+            current = enemy_side_combo.currentData()
+            enemy_side_combo.blockSignals(True)
+            enemy_side_combo.clear()
+            for code in ("CN", "US", "RU"):
+                if code != side:
+                    enemy_side_combo.addItem(f"{code}（敌方）", code)
+            idx = enemy_side_combo.findData(current)
+            if idx >= 0:
+                enemy_side_combo.setCurrentIndex(idx)
+            enemy_side_combo.blockSignals(False)
+
         def refresh_units():
             typ = typ_combo.currentData()
             side = side_combo.currentData()
-            other = "US" if side == "CN" else "CN"
+            other = enemy_side_combo.currentData()
             own_combo.blockSignals(True)
             enemy_combo.blockSignals(True)
             own_combo.clear()
@@ -695,8 +709,14 @@ class StateUIMixin:
             own_combo.blockSignals(False)
             enemy_combo.blockSignals(False)
 
+        def on_side_changed():
+            refresh_enemy_sides()
+            refresh_units()
+
         typ_combo.currentIndexChanged.connect(refresh_units)
-        side_combo.currentIndexChanged.connect(refresh_units)
+        side_combo.currentIndexChanged.connect(on_side_changed)
+        enemy_side_combo.currentIndexChanged.connect(refresh_units)
+        refresh_enemy_sides()
         refresh_units()
 
         if dlg.exec() != QDialog.Accepted:

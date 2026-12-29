@@ -8,6 +8,10 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from sim import catalog  # noqa: E402
 
 SENSOR_REQUIRED = ["id", "name", "kind", "reference_range_m", "scan_period_s",
                    "track_capacity", "confidence", "source"]
@@ -21,13 +25,6 @@ SHIP_CATEGORIES = {"carrier", "cruiser", "destroyer", "frigate", "corvette",
                    "submarine_support", "minesweeper", "training"}
 AIR_CATEGORIES = {"fighter", "bomber", "aew", "helicopter", "ew", "transport",
                   "tanker", "trainer", "uav"}
-
-
-def load_many(pattern):
-    rows = []
-    for p in sorted(DATA.glob(pattern)):
-        rows.extend(json.loads(p.read_text(encoding="utf-8")))
-    return rows
 
 
 def find_node(tree, segs):
@@ -51,11 +48,11 @@ def find_node(tree, segs):
 
 def main():
     errors = []
-    sensors = load_many("sensors*.json")
-    weapons = load_many("weapons*.json")
-    units = load_many("units_*.json")
-    bases = load_many("bases_*.json")
-    datalinks = json.loads((DATA / "datalinks.json").read_text(encoding="utf-8")) if (DATA / "datalinks.json").exists() else []
+    sensors = catalog.all_sensors()
+    weapons = catalog.all_weapons()
+    units = catalog.all_units()
+    bases = catalog.all_bases()
+    datalinks = catalog.all_datalinks()
 
     ids = {}
     for tab, rows in (("sensors", sensors), ("weapons", weapons), ("units", units), ("bases", bases)):
@@ -182,9 +179,8 @@ def main():
             errors.append(f"{bid}: state 非法 ({b.get('state')})")
 
     stationing_count = 0
-    stationing_path = DATA / "stationing.json"
-    if stationing_path.exists():
-        stationing = json.loads(stationing_path.read_text(encoding="utf-8"))
+    stationing = catalog.all_stationing()
+    if stationing:
         stationing_count = len(stationing)
         unit_ids = {u["id"] for u in units}
         base_ids = {b["id"] for b in bases}

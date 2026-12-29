@@ -847,7 +847,7 @@ def main():
                                 base_by_id[r["base"]]["name"], r["unit"]))
     out = DATA / "stationing.json"
     out.write_text(json.dumps(records, ensure_ascii=False, indent=1),
-                   encoding="utf-8")
+                   encoding="utf-8", newline="\n")
     print("stationing.json:", len(records))
     by_service = Counter(r["service"] for r in records)
     print("by service:", dict(by_service))
@@ -860,6 +860,8 @@ def main():
              "由 `tools/build_stationing.py` 生成；单位→基地；数量取自大纲条目"
              "（括注中的辆/艘/架数，无括注的记为 —）；"
              "新增全球基地分遣队的数量来自公开估算。", "",
+             "本表是 CN/US 579 单位表；俄罗斯 74 单位表见"
+             " [俄罗斯编制.md](俄罗斯编制.md)，游戏内通过 `sim/catalog.py` 合并为 653。", "",
              "## 汇总", "", "| 军种 | 单位数 |", "|---|---:|"]
     for svc in SERVICE_ORDER:
         if by_service.get(svc):
@@ -889,7 +891,8 @@ def main():
                 cnt = "—" if r["count"] is None else str(r["count"])
                 lines.append(f"| {u['name']} | {cat} | {cnt} |")
             lines.append("")
-    (DOCS / "编制表.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (DOCS / "编制表.md").write_text("\n".join(lines) + "\n", encoding="utf-8",
+                                     newline="\n")
     print("docs/编制表.md written")
 
     # CSV

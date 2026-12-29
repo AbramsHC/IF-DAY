@@ -33,10 +33,12 @@ def validate():
     units = load("units_ru.json")
     bases = load("bases_ru.json")
     stationing = load("stationing_ru.json")
+    oob = load("oob_ru.json")
 
     ids = {}
     for tab, rows in (("datalinks", datalinks), ("sensors", sensors),
-                      ("weapons", weapons), ("units", units), ("bases", bases)):
+                      ("weapons", weapons), ("units", units), ("bases", bases),
+                      ("oob", oob)):
         for row in rows:
             rid = row.get("id", "")
             if not rid:
@@ -181,12 +183,26 @@ def validate():
     if missing:
         errors.append(f"stationing: {len(missing)} 个单位未分配（如 {sorted(missing)[:3]}）")
 
+    for row in oob:
+        oid = row.get("id", "?")
+        for key in ("id", "formation", "name", "echelon", "service", "base",
+                    "subordinate_units", "equipment_templates", "confidence",
+                    "source"):
+            if key not in row:
+                errors.append(f"{oid}: OOB 缺字段 {key}")
+        if row.get("base") is not None and row.get("base") not in base_ids:
+            errors.append(f"{oid}: OOB 未知基地 {row.get('base')}")
+        for template in row.get("equipment_templates", []):
+            if template not in unit_ids:
+                errors.append(f"{oid}: OOB 未知单位模板 {template}")
+
     print(f"datalinks {len(datalinks):3d}")
     print(f"weapons   {len(weapons):3d}")
     print(f"sensors   {len(sensors):3d}")
     print(f"units     {len(units):3d}")
     print(f"bases     {len(bases):3d}")
     print(f"stationing {len(stationing):3d}")
+    print(f"oob       {len(oob):3d}")
     if errors:
         print("\n校验失败：")
         for error in errors[:80]:

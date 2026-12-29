@@ -1,34 +1,43 @@
 # 俄罗斯基础数据包（RU）
 
-**状态：数据收集/整理阶段，尚未接入游戏。**
+**状态：已接入游戏，当前为 CN/US/RU 三国同场（2026-12-29 源码）。**
 
 - 整理日期：2026-12-29
 - 数据范围：陆、空天、海军、战略火箭军、空降兵，以及主要基地
 - 数据文件：`data/russia/`
+- 接入方式：`sim/catalog.py` 把 `data/` 顶层数据与 `data/russia/` 合并
 - 来源清单：[sources_ru.md](sources_ru.md)
+- 团/旅/师级编制：[docs/俄罗斯编制.md](../../docs/俄罗斯编制.md)
 - 独立校验：`tools/validate_ru_data.py`
 - 数据清单：[manifest_ru.json](manifest_ru.json)
 
-## 为什么现在不会自动进入游戏
+## 接入方式
 
-主游戏只扫描 `data/` 顶层的 `units_*.json`、`bases_*.json`、`sensors*.json`、
-`weapons*.json` 和 `stationing.json`。本目录是子目录，因此现有 2.1.14 的
-单位/基地数量和默认想定不会被改变。`tests/test_russia_data.py` 也检查了
-这一点，以及 `ru_` ID 与现有 CN/US 数据没有冲突。
+主游戏和 `tools/validate.py` 都通过 `sim/catalog.py` 装配数据：顶层 CN/US
+数据保持原样，俄罗斯文件仍在 `data/russia/`，不改变原有管理方式。当前：
 
-## 本轮数量
+- 完整编制：653 个单位、212 个基地、653 条编制记录（包括 CN/US 与 RU）。
+- 初始部署：`data/scenarios/global.json` 包含 CN/US/RU 共 195 条部署。
+- 国家选择：`CN`、`US`、`RU`；玩家阵营可循环切换。
+- 不同国家默认互为敌方（三国同场混战），没有联盟机制。
+- 快速战斗可以选择 RU 为己方或敌方；联机模式仍是固定的 CN/US 两端，RU
+  作为 AI 第三方参与，由房主模拟后通过快照同步。
+- `ru_` 开头的 ID 与现有 CN/US 数据没有重复；`tests/test_russia_data.py` 有检查。
+
+## 数量
 
 | 项目 | 数量 |
 |---|---:|
 | 数据链 | 6 |
 | 武器 | 55 |
 | 传感器 | 26 |
-| 单位模板 | 64 |
+| 单位模板 | 74 |
 | 基地 | 44 |
-| 基地—单位编制记录 | 64 |
+| 基地—单位编制记录 | 74 |
+| 团/旅/师级 OOB 线索 | 24 |
 
-单位模板按军种归属（stationing service）分布：空天军 23、海军 17、陆军 16、
-战略火箭军 4、空降兵 3、联合指挥 1。
+单位模板按军种归属（stationing service）分布：空天军 30、海军 19、陆军 16、
+战略火箭军 5、空降兵 3、联合指挥 1。
 
 ### 单位类别
 
@@ -50,16 +59,26 @@
 
 44 个基地包括 22 个机场、10 个海军基地、6 个陆军基地、5 个战略导弹基地和
 1 个指挥中枢。覆盖俄罗斯欧洲部分、北极、远东、加里宁格勒、克里米亚、叙利亚、
-中亚、高加索和叙利亚沿岸。
+中亚和高加索。
 
-34 个基地已配置单位模板；以下 10 个在首轮中只作为设施/前沿/厂修节点保留，
-暂未指定固定单位模板：
+所有 44 个基地现在都有至少一个代表单位。此前空着的 10 个节点（哈巴罗夫斯克、
+索科尔/多林斯克、克雷姆斯克、奥列尼亚、乌克兰卡、科泽利斯克、北德文斯克、
+塔尔图斯、捷姆普、季克西）已补基地分遣模板；其中北极前沿、船厂/海试和叙利亚
+驻泊点仍明确标为不确定部署。
 
-- 哈巴罗夫斯克、索科尔/多林斯克、克雷姆斯克、奥列尼亚、乌克兰卡、科泽利斯克、
-  北德文斯克、塔尔图斯、捷姆普、季克西。
+### 团/旅/师级 OOB
 
-原因是这些节点的常驻单位在公开资料中不确定，或属于船厂/北极前沿/分散部署
-节点，适合在下一轮用“基地分遣单位”逐步补齐，而不是把不确定的编制写死。
+`oob_ru.json` 记录 24 条公开编制线索，覆盖：
+
+- 陆军：近卫第18摩步师、近卫第9炮兵旅、第26导弹旅、第152导弹旅、
+  近卫第25独立摩步旅。
+- 空降兵：近卫第76空降突击师。
+- 空天军：第23歼击航空团、第200/444/121/184/79/182轰炸航空团、
+  第279/100舰载歼击航空团、第8特种航空师、第929国家试飞中心。
+- 海军：第43导弹舰艇师、第31潜艇师。
+- 战略火箭军：第28/60/62/13/14火箭师。
+- 这些是 roster 线索，不直接改变战斗单位的武器/传感器；后续接入
+  `roster.json` 时再使用。
 
 ## 文件
 
@@ -68,9 +87,10 @@
 | `datalinks_ru.json` | 陆军、空天军、海军、直升机、卫星和战略指挥数据链 |
 | `weapons_ru.json` | 空空、地空、反舰、巡航/弹道、火炮、反坦克、炸弹、舰炮和鱼雷 |
 | `sensors_ru.json` | 机载/舰载/地面雷达、光电、电子战与声呐 |
-| `units_ru.json` | 64 个单位模板 |
+| `units_ru.json` | 74 个单位模板 |
 | `bases_ru.json` | 44 个基地 |
-| `stationing_ru.json` | 64 条基地—单位编制记录 |
+| `stationing_ru.json` | 74 条基地—单位编制记录 |
+| `oob_ru.json` | 24 条团/旅/师级公开编制线索 |
 | `manifest_ru.json` | 机器可读的清单与数量 |
 | `sources_ru.md` | 公开来源、方法、可靠性说明 |
 
@@ -83,32 +103,35 @@
 - 单位：`id/name/category/dimensions_m/performance/sensors/weapons/datalink/...`
 - 基地：`id/name/category/nation/lat/lon/datalink/sensors/weapons/capacity/confidence/source`
 - 编制：`unit/base/service/count/confidence/source/notes`
+- OOB：`formation/name/echelon/service/base/subordinate_units/equipment_templates`
 
-单位暂未填写 `roster_path`，因为 `roster.json` 还没有俄罗斯栏目。传感器/武器/
-单位的引用都已经由 `tools/validate_ru_data.py` 校验。
+单位暂未填写 `roster_path`，因为 `roster.json` 还没有俄罗斯栏目；OOB 文件已记录
+预备的团/旅/师级名称。传感器/武器/单位/OOB 引用由 `tools/validate_ru_data.py`
+和主 `tools/validate.py` 校验。
 
 ## 生成与校验
 
 ```powershell
 python tools\build_ru_data.py
 python tools\validate_ru_data.py
+python tools\validate.py
 python -m unittest tests.test_russia_data -v
 ```
 
-## 接入游戏前还需要做
+`build_ru_data.py` 重新生成 `data/russia/`；`build_global_forces.py` 会把 RU 编制
+追加到全球初始部署。
 
-1. 在 `data/datalinks.json` 合并 6 条 RU 数据链，或让加载器读取本地数据链文件。
-2. 把 `units_ru.json`、`bases_ru.json` 按顶层命名规则拆分/放置，并调整
-   `tools/build_stationing.py`、`tools/validate.py`。
-3. 在 `data/roster.json` 增加俄罗斯栏目，或让单位模板支持无 roster_path。
-4. 增加 `RU` 国家名、颜色、基地/任务对话国家选项、玩家阵营切换、联机阵营映射；
-   当前在线模式固定 CN/US 两方。
-5. 处理基地 `service` 与单位兼容性的映射，并补充每个基地的容量/驻军细化。
-6. 补基地分遣单位、真实团营级编制、装备数量和当前战备/损失口径。
+## 仍待完善
+
+1. 把 `oob_ru.json` 接入 `roster.json`，让编制表/单位树显示团营层级。
+2. CN/US/RU 的基地 `service` 与单位兼容性仍以松耦合方式使用；混合驻军
+   （例如普斯科夫空天军/空降兵）可以进一步细分。
+3. 联机目前固定房主 CN、客机 US；RU 作为 AI 第三方参与，尚不能在联机中选 RU。
+4. 真实战备、损失、产能和当前部署变化仍未建模；所有数值仍是公开量级估计。
 
 ## 重要限制
 
-- 这是公开资料量级估计，不是实时情报，也不是完整的逐团逐营战斗序列。
+- 这是公开资料量级估计，不是实时情报，也不是完整的逐团逐营实时战斗序列。
 - 装备数量、可用率、损失、改装和部署状态会随乌克兰战争及军改变化；本包不把
   这些动态值写成确定事实。
 - 基地坐标为公开资料/公开地图近似值；部分基地（叙利亚、克里米亚、北极前沿）

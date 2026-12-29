@@ -7,7 +7,7 @@ import json
 import pathlib
 import unittest
 
-from sim import geo
+from sim import geo, catalog
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -21,13 +21,9 @@ class GlobalScopeTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.map = load("maps/global.json")
-        cls.bases = []
-        for path in sorted(DATA.glob("bases_*.json")):
-            cls.bases.extend(json.loads(path.read_text(encoding="utf-8")))
-        cls.units = []
-        for path in sorted(DATA.glob("units_*.json")):
-            cls.units.extend(json.loads(path.read_text(encoding="utf-8")))
-        cls.stationing = load("stationing.json")
+        cls.bases = catalog.all_bases()
+        cls.units = catalog.all_units()
+        cls.stationing = catalog.all_stationing()
         cls.extra = load("stationing_global.json")
         cls.scenario = load("scenarios/global.json")
 
@@ -55,11 +51,11 @@ class GlobalScopeTest(unittest.TestCase):
                     "base_command_west", "base_af_kashgar", "base_af_lhasa",
                     "base_djibouti"):
             self.assertIn(bid, ids)
-        self.assertEqual(len(self.bases), 168)
+        self.assertEqual(len(self.bases), 212)
 
     def test_global_forces_stationed(self):
-        self.assertEqual(len(self.units), 579)
-        self.assertEqual(len(self.stationing), 579)
+        self.assertEqual(len(self.units), 653)
+        self.assertEqual(len(self.stationing), 653)
         self.assertEqual(len(self.extra), 72)
         unit_ids = {u["id"] for u in self.units}
         base_ids = {b["id"] for b in self.bases}
@@ -76,7 +72,7 @@ class GlobalScopeTest(unittest.TestCase):
     def test_global_scenario_uses_global_map(self):
         self.assertEqual(self.scenario["map"], "global")
         self.assertEqual(self.scenario["id"], "global")
-        self.assertGreater(len(self.scenario["deployments"]), 100)
+        self.assertEqual(len(self.scenario["deployments"]), 195)
         for dep in self.scenario["deployments"]:
             self.assertIn(dep["base"], {b["id"] for b in self.bases})
 
