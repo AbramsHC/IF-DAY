@@ -152,6 +152,26 @@ def build() -> dict:
         ),
         "hierarchy": ["city", "region", "facility_or_key_area"],
         "unit_kinds": ["facility", "key_area"],
+        "unit_states": ["normal", "destroyed", "enemy_occupied"],
+        "state_labels": {
+            "normal": "正常",
+            "destroyed": "损毁",
+            "enemy_occupied": "敌方占领",
+        },
+        "state_effects": {
+            "normal": {
+                "owner_output": 1.0,
+                "occupier_output": 0.0,
+            },
+            "destroyed": {
+                "owner_output": 0.0,
+                "occupier_output": 0.0,
+            },
+            "enemy_occupied": {
+                "owner_output": 0.0,
+                "occupier_output": 1.0,
+            },
+        },
         "facility_layer_status": "candidate_selection",
         "key_area_layer_status": "candidate_selection",
         "regions": regions,

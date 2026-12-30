@@ -27,6 +27,30 @@
     "facility",
     "key_area"
   ],
+  "unit_states": [
+    "normal",
+    "destroyed",
+    "enemy_occupied"
+  ],
+  "state_labels": {
+    "normal": "正常",
+    "destroyed": "损毁",
+    "enemy_occupied": "敌方占领"
+  },
+  "state_effects": {
+    "normal": {
+      "owner_output": 1.0,
+      "occupier_output": 0.0
+    },
+    "destroyed": {
+      "owner_output": 0.0,
+      "occupier_output": 0.0
+    },
+    "enemy_occupied": {
+      "owner_output": 0.0,
+      "occupier_output": 1.0
+    }
+  },
   "facility_layer_status": "candidate_selection",
   "key_area_layer_status": "candidate_selection",
   "regions": [
@@ -74,7 +98,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_futian_government",
@@ -100,7 +128,11 @@
           "economic_impact_constants": null,
           "impact_share_status": "pending",
           "status": "candidate",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_futian_huanggang_port",
@@ -123,7 +155,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_futian_bus_station",
@@ -146,7 +182,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "facility_status": "candidate_list",
@@ -172,7 +212,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "key_area_status": "candidate_list",
@@ -228,7 +272,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_luohu_port",
@@ -251,7 +299,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "facility_status": "candidate_list",
@@ -277,7 +329,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_luohu_shuibei",
@@ -302,7 +358,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "key_area_status": "candidate_list",
@@ -359,7 +419,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_yantian_shatoujiao_port",
@@ -384,7 +448,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "facility_status": "candidate_list",
@@ -410,7 +478,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_yantian_xiaomeisha",
@@ -434,7 +506,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "key_area_status": "candidate_list",
@@ -490,7 +566,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_nanshan_bay_sports_center",
@@ -513,7 +593,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "facility_status": "candidate_list",
@@ -539,7 +623,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_nanshan_qianhaiwan_logistics",
@@ -562,7 +650,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "key_area_status": "candidate_list",
@@ -618,7 +710,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_baoan_convention_center",
@@ -641,7 +737,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "facility_status": "candidate_list",
@@ -665,7 +765,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "key_area_status": "candidate_list",
@@ -723,7 +827,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "facility_status": "candidate_list",
@@ -749,7 +857,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_longgang_baolong",
@@ -772,7 +884,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_longgang_low_carbon",
@@ -797,7 +913,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "key_area_status": "candidate_list",
@@ -855,7 +975,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "facility_status": "candidate_list",
@@ -881,7 +1005,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_longhua_dalang_fashion",
@@ -906,7 +1034,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "key_area_status": "candidate_list",
@@ -962,7 +1094,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_pingshan_tech_university",
@@ -985,7 +1121,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "facility_status": "candidate_list",
@@ -1015,7 +1155,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_pingshan_julongshan",
@@ -1038,7 +1182,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "key_area_status": "candidate_list",
@@ -1095,7 +1243,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_guangming_station",
@@ -1118,7 +1270,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "facility_status": "candidate_list",
@@ -1146,7 +1302,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_guangming_high_tech",
@@ -1171,7 +1331,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "key_area_status": "candidate_list",
@@ -1227,7 +1391,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_dapeng_lng",
@@ -1251,7 +1419,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_dapeng_fortress",
@@ -1274,7 +1446,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "facility_status": "candidate_list",
@@ -1302,7 +1478,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "key_area_status": "candidate_list",
@@ -1359,7 +1539,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         },
         {
           "id": "facility_cn_shenzhen_shenshan_houmen_station",
@@ -1384,7 +1568,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "facility"
+          "kind": "facility",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "facility_status": "candidate_list",
@@ -1412,7 +1600,11 @@
           "silhouette": null,
           "silhouette_status": "pending",
           "silhouette_source": "official_plan",
-          "kind": "key_area"
+          "kind": "key_area",
+          "state": "normal",
+          "owner_nation": "CN",
+          "occupier": null,
+          "state_history": []
         }
       ],
       "key_area_status": "candidate_list",

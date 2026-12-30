@@ -49,6 +49,23 @@ class ShenzhenCityDataTest(unittest.TestCase):
                       {f["name"] for f in facilities})
         self.assertTrue(all(f["kind"] == "facility" for f in facilities))
         self.assertTrue(all(a["kind"] == "key_area" for a in key_areas))
+        self.assertEqual(self.data["unit_states"],
+                         ["normal", "destroyed", "enemy_occupied"])
+        self.assertEqual(self.data["state_labels"], {
+            "normal": "正常",
+            "destroyed": "损毁",
+            "enemy_occupied": "敌方占领",
+        })
+        for unit in facilities + key_areas:
+            self.assertEqual(unit["state"], "normal")
+            self.assertEqual(unit["owner_nation"], "CN")
+            self.assertIsNone(unit["occupier"])
+            self.assertEqual(unit["state_history"], [])
+        effects = self.data["state_effects"]
+        self.assertEqual(effects["normal"]["owner_output"], 1.0)
+        self.assertEqual(effects["destroyed"]["owner_output"], 0.0)
+        self.assertEqual(effects["enemy_occupied"]["owner_output"], 0.0)
+        self.assertEqual(effects["enemy_occupied"]["occupier_output"], 1.0)
 
     def test_totals_match_regions(self):
         self.assertEqual(sum(r["gdp_cny"] for r in self.regions),

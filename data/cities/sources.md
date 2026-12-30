@@ -84,3 +84,4 @@
 - `economic_impact_constants` 为人口/GDP/三次产业份额的派生值，标 `derived`；
 - 统计口径为“深圳市（统计年鉴全市口径）”，不是统一的“城市建成区”；
 - 层级为城市 → 城市下属区域 → 设施/重点区域；已从官方图则选出 42 个候选（23 个设施、19 个重点区域），经济影响常数和俯视剪影仍待填写；已加入深圳市人民政府（市民中心）。
+- 单位主状态为三态：`normal`（正常）/ `destroyed`（损毁）/ `enemy_occupied`（敌方占领）；当前全部为 `normal`，`owner_nation=CN`、`occupier=null`。
