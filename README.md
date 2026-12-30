@@ -111,3 +111,6 @@ python -m unittest discover -s tests -v
 
 经济系统设计讨论稿：[docs/经济系统大纲.md](docs/经济系统大纲.md) ·
 [城市经济模型.md](docs/城市经济模型.md)。
+
+深圳城市区域首版（官方统计 2024）：[docs/深圳城市数据.md](docs/深圳城市数据.md) ·
+[data/cities/cities_cn_shenzhen.json](data/cities/cities_cn_shenzhen.json)。

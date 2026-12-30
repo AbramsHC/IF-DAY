@@ -1,0 +1,420 @@
+{
+  "id": "city_cn_shenzhen",
+  "category": "city",
+  "nation": "CN",
+  "name": "深圳市",
+  "name_en": "Shenzhen",
+  "gb_code": "440300",
+  "statistical_unit": "city",
+  "reference_year": 2024,
+  "currency": "CNY",
+  "population": 17989500,
+  "land_area_km2": 2458.85,
+  "area_definition": "国土调查面积（2024 年，包含深汕特别合作区）",
+  "gdp_cny": 3680186980000,
+  "sector_gva_cny": {
+    "primary": 2637130000,
+    "secondary": 1390927740000,
+    "tertiary": 2286622110000
+  },
+  "constant_definition": "economic_impact_constants 为当前区域占深圳市对应总量的份额（0-1）；gdp/population 为城市总量份额，primary/secondary/tertiary 为城市三次产业增加值份额。",
+  "regions": [
+    {
+      "id": "region_cn_shenzhen_futian",
+      "name": "福田区",
+      "gb_code": "440304",
+      "region_type": "district",
+      "map_visible": true,
+      "population": 1536300,
+      "land_area_km2": 78.66,
+      "gdp_cny": 594882400000,
+      "sector_gva_cny": {
+        "primary": 325470000,
+        "secondary": 60738010000,
+        "tertiary": 533818920000
+      },
+      "economic_impact_constants": {
+        "gdp_share": 0.161645,
+        "population_share": 0.0854,
+        "primary_share": 0.123418,
+        "secondary_share": 0.043667,
+        "tertiary_share": 0.233453
+      },
+      "data_quality": {
+        "population": "official",
+        "land_area_km2": "official",
+        "gdp": "official",
+        "sector_gva": "official",
+        "economic_impact_constants": "derived"
+      }
+    },
+    {
+      "id": "region_cn_shenzhen_luohu",
+      "name": "罗湖区",
+      "gb_code": "440303",
+      "region_type": "district",
+      "map_visible": true,
+      "population": 1045000,
+      "land_area_km2": 78.8,
+      "gdp_cny": 247855210000,
+      "sector_gva_cny": {
+        "primary": 32260000,
+        "secondary": 17962070000,
+        "tertiary": 229860880000
+      },
+      "economic_impact_constants": {
+        "gdp_share": 0.067349,
+        "population_share": 0.058089,
+        "primary_share": 0.012233,
+        "secondary_share": 0.012914,
+        "tertiary_share": 0.100524
+      },
+      "data_quality": {
+        "population": "official",
+        "land_area_km2": "official",
+        "gdp": "official",
+        "sector_gva": "official",
+        "economic_impact_constants": "derived"
+      }
+    },
+    {
+      "id": "region_cn_shenzhen_yantian",
+      "name": "盐田区",
+      "gb_code": "440308",
+      "region_type": "district",
+      "map_visible": true,
+      "population": 216900,
+      "land_area_km2": 74.75,
+      "gdp_cny": 64354540000,
+      "sector_gva_cny": {
+        "primary": 36650000,
+        "secondary": 10263510000,
+        "tertiary": 54054380000
+      },
+      "economic_impact_constants": {
+        "gdp_share": 0.017487,
+        "population_share": 0.012057,
+        "primary_share": 0.013898,
+        "secondary_share": 0.007379,
+        "tertiary_share": 0.023639
+      },
+      "data_quality": {
+        "population": "official",
+        "land_area_km2": "official",
+        "gdp": "official",
+        "sector_gva": "official",
+        "economic_impact_constants": "derived"
+      }
+    },
+    {
+      "id": "region_cn_shenzhen_nanshan",
+      "name": "南山区",
+      "gb_code": "440305",
+      "region_type": "district",
+      "map_visible": true,
+      "population": 1844400,
+      "land_area_km2": 185.3,
+      "gdp_cny": 950097460000,
+      "sector_gva_cny": {
+        "primary": 185120000,
+        "secondary": 228922460000,
+        "tertiary": 720989880000
+      },
+      "economic_impact_constants": {
+        "gdp_share": 0.258166,
+        "population_share": 0.102526,
+        "primary_share": 0.070198,
+        "secondary_share": 0.164583,
+        "tertiary_share": 0.315308
+      },
+      "data_quality": {
+        "population": "official",
+        "land_area_km2": "official",
+        "gdp": "official",
+        "sector_gva": "official",
+        "economic_impact_constants": "derived"
+      }
+    },
+    {
+      "id": "region_cn_shenzhen_baoan",
+      "name": "宝安区",
+      "gb_code": "440306",
+      "region_type": "district",
+      "map_visible": true,
+      "population": 4603300,
+      "land_area_km2": 391.05,
+      "gdp_cny": 530043310000,
+      "sector_gva_cny": {
+        "primary": 133390000,
+        "secondary": 273819700000,
+        "tertiary": 256090210000
+      },
+      "economic_impact_constants": {
+        "gdp_share": 0.144026,
+        "population_share": 0.255888,
+        "primary_share": 0.050582,
+        "secondary_share": 0.196861,
+        "tertiary_share": 0.111995
+      },
+      "data_quality": {
+        "population": "official",
+        "land_area_km2": "official",
+        "gdp": "official",
+        "sector_gva": "official",
+        "economic_impact_constants": "derived"
+      }
+    },
+    {
+      "id": "region_cn_shenzhen_longgang",
+      "name": "龙岗区",
+      "gb_code": "440307",
+      "region_type": "district",
+      "map_visible": true,
+      "population": 4133900,
+      "land_area_km2": 388.18,
+      "gdp_cny": 590126670000,
+      "sector_gva_cny": {
+        "primary": 125020000,
+        "secondary": 378927450000,
+        "tertiary": 211074200000
+      },
+      "economic_impact_constants": {
+        "gdp_share": 0.160352,
+        "population_share": 0.229795,
+        "primary_share": 0.047408,
+        "secondary_share": 0.272428,
+        "tertiary_share": 0.092308
+      },
+      "data_quality": {
+        "population": "official",
+        "land_area_km2": "official",
+        "gdp": "official",
+        "sector_gva": "official",
+        "economic_impact_constants": "derived"
+      }
+    },
+    {
+      "id": "region_cn_shenzhen_longhua",
+      "name": "龙华区",
+      "gb_code": "440309",
+      "region_type": "district",
+      "map_visible": true,
+      "population": 2544600,
+      "land_area_km2": 175.65,
+      "gdp_cny": 315444550000,
+      "sector_gva_cny": {
+        "primary": 54770000,
+        "secondary": 153163080000,
+        "tertiary": 162226700000
+      },
+      "economic_impact_constants": {
+        "gdp_share": 0.085714,
+        "population_share": 0.141449,
+        "primary_share": 0.020769,
+        "secondary_share": 0.110116,
+        "tertiary_share": 0.070946
+      },
+      "data_quality": {
+        "population": "official",
+        "land_area_km2": "official",
+        "gdp": "official",
+        "sector_gva": "official",
+        "economic_impact_constants": "derived"
+      }
+    },
+    {
+      "id": "region_cn_shenzhen_pingshan",
+      "name": "坪山区",
+      "gb_code": "440310",
+      "region_type": "district",
+      "map_visible": true,
+      "population": 623900,
+      "land_area_km2": 166.31,
+      "gdp_cny": 144376010000,
+      "sector_gva_cny": {
+        "primary": 147530000,
+        "secondary": 103278810000,
+        "tertiary": 40949670000
+      },
+      "economic_impact_constants": {
+        "gdp_share": 0.039231,
+        "population_share": 0.034681,
+        "primary_share": 0.055943,
+        "secondary_share": 0.074252,
+        "tertiary_share": 0.017908
+      },
+      "data_quality": {
+        "population": "official",
+        "land_area_km2": "official",
+        "gdp": "official",
+        "sector_gva": "official",
+        "economic_impact_constants": "derived"
+      }
+    },
+    {
+      "id": "region_cn_shenzhen_guangming",
+      "name": "光明区",
+      "gb_code": "440311",
+      "region_type": "district",
+      "map_visible": true,
+      "population": 1174100,
+      "land_area_km2": 155.38,
+      "gdp_cny": 172130230000,
+      "sector_gva_cny": {
+        "primary": 207920000,
+        "secondary": 115072440000,
+        "tertiary": 56849880000
+      },
+      "economic_impact_constants": {
+        "gdp_share": 0.046772,
+        "population_share": 0.065266,
+        "primary_share": 0.078843,
+        "secondary_share": 0.082731,
+        "tertiary_share": 0.024862
+      },
+      "data_quality": {
+        "population": "official",
+        "land_area_km2": "official",
+        "gdp": "official",
+        "sector_gva": "official",
+        "economic_impact_constants": "derived"
+      }
+    },
+    {
+      "id": "region_cn_shenzhen_dapeng",
+      "name": "大鹏新区",
+      "gb_code": null,
+      "region_type": "functional_new_district",
+      "map_visible": true,
+      "population": 171000,
+      "land_area_km2": 295.76,
+      "gdp_cny": 46661240000,
+      "sector_gva_cny": {
+        "primary": 72620000,
+        "secondary": 30123270000,
+        "tertiary": 16465350000
+      },
+      "economic_impact_constants": {
+        "gdp_share": 0.012679,
+        "population_share": 0.009506,
+        "primary_share": 0.027538,
+        "secondary_share": 0.021657,
+        "tertiary_share": 0.007201
+      },
+      "data_quality": {
+        "population": "official",
+        "land_area_km2": "official",
+        "gdp": "official",
+        "sector_gva": "official",
+        "economic_impact_constants": "derived"
+      }
+    },
+    {
+      "id": "region_cn_shenzhen_shenshan",
+      "name": "深汕特别合作区",
+      "gb_code": null,
+      "region_type": "special_cooperation_zone",
+      "map_visible": false,
+      "population": 96100,
+      "land_area_km2": 469.01,
+      "gdp_cny": 24215360000,
+      "sector_gva_cny": {
+        "primary": 1316380000,
+        "secondary": 18656940000,
+        "tertiary": 4242040000
+      },
+      "economic_impact_constants": {
+        "gdp_share": 0.00658,
+        "population_share": 0.005342,
+        "primary_share": 0.499171,
+        "secondary_share": 0.013413,
+        "tertiary_share": 0.001855
+      },
+      "data_quality": {
+        "population": "official",
+        "land_area_km2": "official",
+        "gdp": "official",
+        "sector_gva": "official",
+        "economic_impact_constants": "derived"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "shenzhen_yearbook_2025",
+      "title": "深圳统计年鉴 2025",
+      "publisher": "深圳市统计局",
+      "url": "https://tjj.sz.gov.cn/szstjjwzgkml/szstjjwzgkml/sjfb/tjnj/content/post_12647194.html",
+      "pdf": "https://tjj.sz.gov.cn/attachment/1/1753/1753070/12647194.pdf",
+      "reference_year": 2024,
+      "tables": [
+        "1-2",
+        "2-11",
+        "2-13",
+        "3-4"
+      ],
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "mca_divisions",
+      "title": "中华人民共和国行政区划代码（民政部）",
+      "url": "https://dmfw.mca.gov.cn/",
+      "note": "9 个正式行政区及代码；大鹏新区、深汕特别合作区不单列县级行政区代码。",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "gbt2260_2007",
+      "title": "GB/T 2260-2007 中华人民共和国行政区划代码（用户提供）",
+      "note": "只收录 2007 年深圳 6 个旧区；现用代码以民政部/统计部门为准。"
+    }
+  ],
+  "geology_reference": {
+    "plan": "深圳市矿产资源规划（2017 年 12 月）附图 1-5",
+    "publisher": "深圳市规划和国土资源委员会监制；深圳市岩土综合勘察设计有限公司编制",
+    "scale": "1:100000",
+    "note": "区域/矿产资源/地质环境参考；本期未把地质图换算成 GDP 常数。",
+    "maps": [
+      {
+        "file": "5838562.jpg",
+        "no": "附图 1",
+        "title": "深圳市矿产资源分布图"
+      },
+      {
+        "file": "5838558.jpg",
+        "no": "附图 2",
+        "title": "深圳市矿产资源开发利用现状图"
+      },
+      {
+        "file": "5838554.jpg",
+        "no": "附图 3",
+        "title": "深圳市矿产资源调查评价和勘查规划图"
+      },
+      {
+        "file": "5838551.jpg",
+        "no": "附图 4",
+        "title": "深圳市矿产资源开发利用与保护规划图"
+      },
+      {
+        "file": "5838548.jpg",
+        "no": "附图 5",
+        "title": "深圳市地质环境保护与恢复治理规划图"
+      }
+    ]
+  },
+  "data_quality": {
+    "population": "official",
+    "land_area_km2": "official",
+    "gdp": "official",
+    "sector_gva": "official",
+    "impact_constants": "derived"
+  },
+  "notes": [
+    "按最新口径，城市下属区域本身就是单位；未再拆分功能区域或设施单位。",
+    "深圳官方全市 GDP、常住人口和国土调查面积（2024）包含深汕特别合作区；深汕在 2017 年地质规划附图中未单列。",
+    "大鹏新区为功能新区，深汕特别合作区为飞地统计单元；二者无独立县级行政区划代码，gb_code 为空。",
+    "2024 年分区域个别三次产业合计与 GDP 相差 1 万元，来自统计年鉴四舍五入；原始表值已保留。",
+    "深圳统计年鉴 2025 的分区数据按当年价格计算，部分为初步核算数。"
+  ],
+  "version": "0.1",
+  "status": "draft"
+}
