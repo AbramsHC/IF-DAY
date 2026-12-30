@@ -24,18 +24,31 @@ class ShenzhenCityDataTest(unittest.TestCase):
         self.assertIn("大鹏新区", names)
         self.assertIn("深汕特别合作区", names)
         self.assertEqual([r["gb_code"] for r in self.regions].count(None), 2)
-        self.assertEqual(self.data["hierarchy"], ["city", "region", "facility"])
+        self.assertEqual(self.data["hierarchy"],
+                         ["city", "region", "facility_or_key_area"])
+        self.assertEqual(self.data["unit_kinds"], ["facility", "key_area"])
         self.assertEqual(self.data["facility_layer_status"],
                          "candidate_selection")
+        self.assertEqual(self.data["key_area_layer_status"],
+                         "candidate_selection")
         facilities = [f for r in self.regions for f in r["facilities"]]
-        self.assertEqual(len(facilities), 41)
+        key_areas = [a for r in self.regions for a in r["key_areas"]]
+        self.assertEqual(len(facilities), 23)
+        self.assertEqual(len(key_areas), 19)
+        self.assertEqual(len(facilities) + len(key_areas), 42)
         for region in self.regions:
             self.assertTrue(region["facilities"], region["name"])
+            self.assertTrue(region["key_areas"], region["name"])
             self.assertEqual(region["facility_status"], "candidate_list")
-        for facility in facilities:
-            self.assertIn("source_plan_url", facility)
-            self.assertTrue(facility["source_plan_url"].startswith("https://"))
-            self.assertIsNone(facility["economic_impact_constants"])
+            self.assertEqual(region["key_area_status"], "candidate_list")
+        for unit in facilities + key_areas:
+            self.assertIn("source_plan_url", unit)
+            self.assertTrue(unit["source_plan_url"].startswith("https://"))
+            self.assertIsNone(unit["economic_impact_constants"])
+        self.assertIn("深圳市人民政府（市民中心）",
+                      {f["name"] for f in facilities})
+        self.assertTrue(all(f["kind"] == "facility" for f in facilities))
+        self.assertTrue(all(a["kind"] == "key_area" for a in key_areas))
 
     def test_totals_match_regions(self):
         self.assertEqual(sum(r["gdp_cny"] for r in self.regions),

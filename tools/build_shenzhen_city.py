@@ -62,8 +62,11 @@ def build() -> dict:
     facility_path = OUT / "cities_cn_shenzhen_facilities.json"
     candidate_facilities = json.loads(facility_path.read_text(encoding="utf-8"))
     facilities_by_region = {}
+    key_areas_by_region = {}
     for facility in candidate_facilities:
-        facilities_by_region.setdefault(facility["region_id"], []).append(facility)
+        target = (key_areas_by_region if facility.get("kind") == "key_area"
+                  else facilities_by_region)
+        target.setdefault(facility["region_id"], []).append(facility)
 
     gdp_wan = sum(r[5] for r in REGIONS)
     sector_wan = {
@@ -109,6 +112,11 @@ def build() -> dict:
             "facility_status": (
                 "candidate_list" if facilities_by_region.get(
                     f"region_cn_shenzhen_{prefix}") else "pending"),
+            "key_areas": key_areas_by_region.get(
+                f"region_cn_shenzhen_{prefix}", []),
+            "key_area_status": (
+                "candidate_list" if key_areas_by_region.get(
+                    f"region_cn_shenzhen_{prefix}") else "pending"),
             "data_quality": {
                 "population": "official",
                 "land_area_km2": "official" if area is not None else "unavailable",
@@ -142,8 +150,10 @@ def build() -> dict:
             "gdp/population 为城市总量份额，primary/secondary/tertiary 为城市三次产业增加值份额。"
             "设施单位的常数应分配到设施层，且同一区域同一领域合计不超过区域汇总份额。"
         ),
-        "hierarchy": ["city", "region", "facility"],
+        "hierarchy": ["city", "region", "facility_or_key_area"],
+        "unit_kinds": ["facility", "key_area"],
         "facility_layer_status": "candidate_selection",
+        "key_area_layer_status": "candidate_selection",
         "regions": regions,
         "sources": [
             {
@@ -184,7 +194,7 @@ def build() -> dict:
             "impact_constants": "derived",
         },
         "notes": [
-            "层级为 城市 → 城市下属区域 → 区域内设施单位；当前设施为官方规划图则候选名单，经济常数待分配。",
+            "层级为 城市 → 城市下属区域 → 区域内设施/重点区域；当前为官方规划图则候选名单，经济常数待分配。",
             "深圳官方全市 GDP、常住人口和国土调查面积（2024）包含深汕特别合作区；深汕在 2017 年地质规划附图中未单列。",
             "大鹏新区为功能新区，深汕特别合作区为飞地统计单元；二者无独立县级行政区划代码，gb_code 为空。",
             "2024 年分区域个别三次产业合计与 GDP 相差 1 万元，来自统计年鉴四舍五入；原始表值已保留。",

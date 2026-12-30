@@ -21,9 +21,14 @@
   "hierarchy": [
     "city",
     "region",
-    "facility"
+    "facility_or_key_area"
+  ],
+  "unit_kinds": [
+    "facility",
+    "key_area"
   ],
   "facility_layer_status": "candidate_selection",
+  "key_area_layer_status": "candidate_selection",
   "regions": [
     {
       "id": "region_cn_shenzhen_futian",
@@ -68,7 +73,34 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "facility"
+        },
+        {
+          "id": "facility_cn_shenzhen_futian_government",
+          "name": "深圳市人民政府（市民中心）",
+          "name_short": "市政府",
+          "region_id": "region_cn_shenzhen_futian",
+          "facility_type": "government_center",
+          "domain": "public",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市福田01-01&02号片区[中心区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/ftq/content/post_5835701.html",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392934/5835701.jpg"
+          ],
+          "source_plan_pdfs": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392935/5835701.pdf"
+          ],
+          "source_note": "深圳市人民政府驻地（市民中心）。",
+          "display": "top_down_silhouette",
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "kind": "facility"
         },
         {
           "id": "facility_cn_shenzhen_futian_huanggang_port",
@@ -90,29 +122,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
-        },
-        {
-          "id": "facility_cn_shenzhen_futian_bonded_zone",
-          "name": "福田保税区",
-          "region_id": "region_cn_shenzhen_futian",
-          "facility_type": "bonded_zone",
-          "domain": "industry",
-          "sector_parent": "secondary",
-          "source_plan": "深圳市福田03-T2号片区[福田保税区]法定图则",
-          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/ftq/content/post_5835709.html",
-          "source_note": "保税/物流/产业功能区。",
-          "display": "top_down_silhouette",
-          "economic_impact_constants": null,
-          "impact_share_status": "pending",
-          "status": "candidate",
-          "source_plan_images": [
-            "http://pnr.sz.gov.cn/attachment/1/1136/1136921/5835709.jpeg"
-          ],
-          "source_plan_pdfs": [],
-          "silhouette": null,
-          "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "facility"
         },
         {
           "id": "facility_cn_shenzhen_futian_bus_station",
@@ -134,10 +145,37 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "facility"
         }
       ],
       "facility_status": "candidate_list",
+      "key_areas": [
+        {
+          "id": "facility_cn_shenzhen_futian_bonded_zone",
+          "name": "福田保税区",
+          "region_id": "region_cn_shenzhen_futian",
+          "facility_type": "bonded_zone",
+          "domain": "industry",
+          "sector_parent": "secondary",
+          "source_plan": "深圳市福田03-T2号片区[福田保税区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/ftq/content/post_5835709.html",
+          "source_note": "保税/物流/产业功能区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/1/1136/1136921/5835709.jpeg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
+        }
+      ],
+      "key_area_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -189,7 +227,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "facility"
         },
         {
           "id": "facility_cn_shenzhen_luohu_port",
@@ -211,8 +250,12 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
-        },
+          "silhouette_source": "official_plan",
+          "kind": "facility"
+        }
+      ],
+      "facility_status": "candidate_list",
+      "key_areas": [
         {
           "id": "facility_cn_shenzhen_luohu_dongmen",
           "name": "东门商业区",
@@ -233,7 +276,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         },
         {
           "id": "facility_cn_shenzhen_luohu_shuibei",
@@ -257,10 +301,11 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         }
       ],
-      "facility_status": "candidate_list",
+      "key_area_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -313,7 +358,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "facility"
         },
         {
           "id": "facility_cn_shenzhen_yantian_shatoujiao_port",
@@ -337,8 +383,12 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
-        },
+          "silhouette_source": "official_plan",
+          "kind": "facility"
+        }
+      ],
+      "facility_status": "candidate_list",
+      "key_areas": [
         {
           "id": "facility_cn_shenzhen_yantian_dameisha",
           "name": "大梅沙旅游区",
@@ -359,7 +409,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         },
         {
           "id": "facility_cn_shenzhen_yantian_xiaomeisha",
@@ -382,10 +433,11 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         }
       ],
-      "facility_status": "candidate_list",
+      "key_area_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -437,7 +489,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "facility"
         },
         {
           "id": "facility_cn_shenzhen_nanshan_bay_sports_center",
@@ -459,8 +512,12 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
-        },
+          "silhouette_source": "official_plan",
+          "kind": "facility"
+        }
+      ],
+      "facility_status": "candidate_list",
+      "key_areas": [
         {
           "id": "facility_cn_shenzhen_nanshan_university_town",
           "name": "大学城",
@@ -481,7 +538,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         },
         {
           "id": "facility_cn_shenzhen_nanshan_qianhaiwan_logistics",
@@ -503,10 +561,11 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         }
       ],
-      "facility_status": "candidate_list",
+      "key_area_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -558,7 +617,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "facility"
         },
         {
           "id": "facility_cn_shenzhen_baoan_convention_center",
@@ -580,8 +640,12 @@
           ],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
-        },
+          "silhouette_source": "official_plan",
+          "kind": "facility"
+        }
+      ],
+      "facility_status": "candidate_list",
+      "key_areas": [
         {
           "id": "facility_cn_shenzhen_baoan_center",
           "name": "宝安中心区",
@@ -600,10 +664,11 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         }
       ],
-      "facility_status": "candidate_list",
+      "key_area_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -657,8 +722,12 @@
           ],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
-        },
+          "silhouette_source": "official_plan",
+          "kind": "facility"
+        }
+      ],
+      "facility_status": "candidate_list",
+      "key_areas": [
         {
           "id": "facility_cn_shenzhen_longgang_pinghu_logistics",
           "name": "平湖物流基地",
@@ -679,7 +748,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         },
         {
           "id": "facility_cn_shenzhen_longgang_baolong",
@@ -701,7 +771,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         },
         {
           "id": "facility_cn_shenzhen_longgang_low_carbon",
@@ -725,10 +796,11 @@
           ],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         }
       ],
-      "facility_status": "candidate_list",
+      "key_area_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -782,8 +854,12 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
-        },
+          "silhouette_source": "official_plan",
+          "kind": "facility"
+        }
+      ],
+      "facility_status": "candidate_list",
+      "key_areas": [
         {
           "id": "facility_cn_shenzhen_longhua_tech_park",
           "name": "龙华科技园",
@@ -804,7 +880,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         },
         {
           "id": "facility_cn_shenzhen_longhua_dalang_fashion",
@@ -828,10 +905,11 @@
           ],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         }
       ],
-      "facility_status": "candidate_list",
+      "key_area_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -883,7 +961,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "facility"
         },
         {
           "id": "facility_cn_shenzhen_pingshan_tech_university",
@@ -905,8 +984,12 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
-        },
+          "silhouette_source": "official_plan",
+          "kind": "facility"
+        }
+      ],
+      "facility_status": "candidate_list",
+      "key_areas": [
         {
           "id": "facility_cn_shenzhen_pingshan_bonded_zone",
           "name": "坪山综合保税区",
@@ -931,7 +1014,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         },
         {
           "id": "facility_cn_shenzhen_pingshan_julongshan",
@@ -953,10 +1037,11 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         }
       ],
-      "facility_status": "candidate_list",
+      "key_area_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -989,6 +1074,56 @@
       "economic_impact_constants_role": "region_aggregate",
       "facilities": [
         {
+          "id": "facility_cn_shenzhen_guangming_sysu",
+          "name": "中山大学深圳校区",
+          "region_id": "region_cn_shenzhen_guangming",
+          "facility_type": "university",
+          "domain": "public_research",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市[光明中心地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/gmq/content/post_8636764.html",
+          "source_note": "高校校区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [],
+          "source_plan_pdfs": [
+            "http://pnr.sz.gov.cn/attachment/0/759/759442/8636764.pdf",
+            "http://pnr.sz.gov.cn/attachment/0/759/759443/8636764.pdf"
+          ],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan",
+          "kind": "facility"
+        },
+        {
+          "id": "facility_cn_shenzhen_guangming_station",
+          "name": "光明城站",
+          "region_id": "region_cn_shenzhen_guangming",
+          "facility_type": "rail_station",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市光明302-06&07&08&T2号片区[凤凰碧眼片区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/gmq/content/post_5842357.html",
+          "source_note": "铁路/城际站点。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/1/1139/1139171/5842357.jpeg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan",
+          "kind": "facility"
+        }
+      ],
+      "facility_status": "candidate_list",
+      "key_areas": [
+        {
           "id": "facility_cn_shenzhen_guangming_science_city",
           "name": "光明科学城",
           "region_id": "region_cn_shenzhen_guangming",
@@ -1010,30 +1145,8 @@
           ],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
-        },
-        {
-          "id": "facility_cn_shenzhen_guangming_sysu",
-          "name": "中山大学深圳校区",
-          "region_id": "region_cn_shenzhen_guangming",
-          "facility_type": "university",
-          "domain": "public_research",
-          "sector_parent": "tertiary",
-          "source_plan": "深圳市[光明中心地区]法定图则",
-          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/gmq/content/post_8636764.html",
-          "source_note": "高校校区。",
-          "display": "top_down_silhouette",
-          "economic_impact_constants": null,
-          "impact_share_status": "pending",
-          "status": "candidate",
-          "source_plan_images": [],
-          "source_plan_pdfs": [
-            "http://pnr.sz.gov.cn/attachment/0/759/759442/8636764.pdf",
-            "http://pnr.sz.gov.cn/attachment/0/759/759443/8636764.pdf"
-          ],
-          "silhouette": null,
-          "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         },
         {
           "id": "facility_cn_shenzhen_guangming_high_tech",
@@ -1057,32 +1170,11 @@
           ],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
-        },
-        {
-          "id": "facility_cn_shenzhen_guangming_station",
-          "name": "光明城站",
-          "region_id": "region_cn_shenzhen_guangming",
-          "facility_type": "rail_station",
-          "domain": "transport",
-          "sector_parent": "tertiary",
-          "source_plan": "深圳市光明302-06&07&08&T2号片区[凤凰碧眼片区]法定图则",
-          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/gmq/content/post_5842357.html",
-          "source_note": "铁路/城际站点。",
-          "display": "top_down_silhouette",
-          "economic_impact_constants": null,
-          "impact_share_status": "pending",
-          "status": "candidate",
-          "source_plan_images": [
-            "http://pnr.sz.gov.cn/attachment/1/1139/1139171/5842357.jpeg"
-          ],
-          "source_plan_pdfs": [],
-          "silhouette": null,
-          "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         }
       ],
-      "facility_status": "candidate_list",
+      "key_area_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -1134,7 +1226,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "facility"
         },
         {
           "id": "facility_cn_shenzhen_dapeng_lng",
@@ -1157,7 +1250,8 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "facility"
         },
         {
           "id": "facility_cn_shenzhen_dapeng_fortress",
@@ -1179,8 +1273,12 @@
           "source_plan_pdfs": [],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
-        },
+          "silhouette_source": "official_plan",
+          "kind": "facility"
+        }
+      ],
+      "facility_status": "candidate_list",
+      "key_areas": [
         {
           "id": "facility_cn_shenzhen_dapeng_baguang_bio",
           "name": "坝光国际生物谷",
@@ -1203,10 +1301,11 @@
           ],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         }
       ],
-      "facility_status": "candidate_list",
+      "key_area_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -1259,7 +1358,8 @@
           ],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "facility"
         },
         {
           "id": "facility_cn_shenzhen_shenshan_houmen_station",
@@ -1283,8 +1383,12 @@
           ],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
-        },
+          "silhouette_source": "official_plan",
+          "kind": "facility"
+        }
+      ],
+      "facility_status": "candidate_list",
+      "key_areas": [
         {
           "id": "facility_cn_shenzhen_shenshan_epu_industrial",
           "name": "鹅埠产业片区",
@@ -1307,10 +1411,11 @@
           ],
           "silhouette": null,
           "silhouette_status": "pending",
-          "silhouette_source": "official_plan"
+          "silhouette_source": "official_plan",
+          "kind": "key_area"
         }
       ],
-      "facility_status": "candidate_list",
+      "key_area_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -1390,7 +1495,7 @@
     "impact_constants": "derived"
   },
   "notes": [
-    "层级为 城市 → 城市下属区域 → 区域内设施单位；当前设施为官方规划图则候选名单，经济常数待分配。",
+    "层级为 城市 → 城市下属区域 → 区域内设施/重点区域；当前为官方规划图则候选名单，经济常数待分配。",
     "深圳官方全市 GDP、常住人口和国土调查面积（2024）包含深汕特别合作区；深汕在 2017 年地质规划附图中未单列。",
     "大鹏新区为功能新区，深汕特别合作区为飞地统计单元；二者无独立县级行政区划代码，gb_code 为空。",
     "2024 年分区域个别三次产业合计与 GDP 相差 1 万元，来自统计年鉴四舍五入；原始表值已保留。",
