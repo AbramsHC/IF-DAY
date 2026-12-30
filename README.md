@@ -108,3 +108,5 @@ python -m unittest discover -s tests -v
 
 俄罗斯数据接入（CN/US/RU 三国同场）：[docs/俄罗斯数据收集.md](docs/俄罗斯数据收集.md) ·
 [docs/俄罗斯编制.md](docs/俄罗斯编制.md) · [data/russia/README.md](data/russia/README.md)。
+
+经济系统设计讨论稿：[docs/经济系统大纲.md](docs/经济系统大纲.md)。
