@@ -114,3 +114,6 @@ python -m unittest discover -s tests -v
 
 深圳城市区域首版（官方统计 2024）：[docs/深圳城市数据.md](docs/深圳城市数据.md) ·
 [data/cities/cities_cn_shenzhen.json](data/cities/cities_cn_shenzhen.json)。
+
+深圳关键设施候选（41 个）：[docs/深圳关键设施.md](docs/深圳关键设施.md) ·
+[data/cities/cities_cn_shenzhen_facilities.json](data/cities/cities_cn_shenzhen_facilities.json)。

@@ -23,7 +23,7 @@
     "region",
     "facility"
   ],
-  "facility_layer_status": "pending_data_collection",
+  "facility_layer_status": "candidate_selection",
   "regions": [
     {
       "id": "region_cn_shenzhen_futian",
@@ -47,8 +47,97 @@
         "tertiary_share": 0.233453
       },
       "economic_impact_constants_role": "region_aggregate",
-      "facilities": [],
-      "facility_status": "pending",
+      "facilities": [
+        {
+          "id": "facility_cn_shenzhen_futian_sports_center",
+          "name": "深圳体育中心",
+          "region_id": "region_cn_shenzhen_futian",
+          "facility_type": "sports_center",
+          "domain": "public",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市福田FT02-01号片区[黄木岗北体育中心地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/ftq/content/post_5835824.html",
+          "source_note": "设施位于所引图则片区；图则边界不是设施本体边界。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392274/5835824.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_futian_huanggang_port",
+          "name": "皇岗口岸",
+          "region_id": "region_cn_shenzhen_futian",
+          "facility_type": "border_crossing",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市福田FT03-T3号[皇岗口岸地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/ftq/content/post_5835808.html",
+          "source_note": "口岸/交通枢纽。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392278/5835808.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_futian_bonded_zone",
+          "name": "福田保税区",
+          "region_id": "region_cn_shenzhen_futian",
+          "facility_type": "bonded_zone",
+          "domain": "industry",
+          "sector_parent": "secondary",
+          "source_plan": "深圳市福田03-T2号片区[福田保税区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/ftq/content/post_5835709.html",
+          "source_note": "保税/物流/产业功能区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/1/1136/1136921/5835709.jpeg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_futian_bus_station",
+          "name": "福田汽车站",
+          "region_id": "region_cn_shenzhen_futian",
+          "facility_type": "bus_station",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市福田FT04-01号片区[福田汽车站片区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/ftq/content/post_5835843.html",
+          "source_note": "公路客运枢纽。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392267/5835843.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        }
+      ],
+      "facility_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -79,8 +168,99 @@
         "tertiary_share": 0.100524
       },
       "economic_impact_constants_role": "region_aggregate",
-      "facilities": [],
-      "facility_status": "pending",
+      "facilities": [
+        {
+          "id": "facility_cn_shenzhen_luohu_shenzhen_station",
+          "name": "深圳站",
+          "region_id": "region_cn_shenzhen_luohu",
+          "facility_type": "rail_station",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市罗湖01-01&02号片区[罗湖商业中心区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/lhq8/content/post_5836766.html",
+          "source_note": "铁路客运站。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392304/5836766.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_luohu_port",
+          "name": "罗湖口岸",
+          "region_id": "region_cn_shenzhen_luohu",
+          "facility_type": "border_crossing",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市罗湖01-01&02号片区[罗湖商业中心区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/lhq8/content/post_5836766.html",
+          "source_note": "深港陆路口岸。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392304/5836766.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_luohu_dongmen",
+          "name": "东门商业区",
+          "region_id": "region_cn_shenzhen_luohu",
+          "facility_type": "commercial_district",
+          "domain": "commercial",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市罗湖LH01-04号片区[东门地区]法定图则（局部修改）",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/lhq8/content/post_7848197.html",
+          "source_note": "商业中心区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/687/687602/7848197.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_luohu_shuibei",
+          "name": "水贝珠宝产业区",
+          "region_id": "region_cn_shenzhen_luohu",
+          "facility_type": "industrial_park",
+          "domain": "industry",
+          "sector_parent": "secondary",
+          "source_plan": "深圳市罗湖LH03-02号片区[水贝地区]法定图则（局部修改）",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/lhq8/content/post_7848178.html",
+          "source_note": "珠宝加工与商贸产业集聚区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/687/687597/7848178.png",
+            "http://pnr.sz.gov.cn/attachment/0/687/687598/7848178.png",
+            "http://pnr.sz.gov.cn/attachment/0/687/687599/7848178.png"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        }
+      ],
+      "facility_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -111,8 +291,101 @@
         "tertiary_share": 0.023639
       },
       "economic_impact_constants_role": "region_aggregate",
-      "facilities": [],
-      "facility_status": "pending",
+      "facilities": [
+        {
+          "id": "facility_cn_shenzhen_yantian_port",
+          "name": "盐田港",
+          "region_id": "region_cn_shenzhen_yantian",
+          "facility_type": "port",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市盐田02-03&04号片区[盐田港地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/ytq/content/post_5839699.html",
+          "source_note": "集装箱主港区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/686/686790/5839699.jpg",
+            "http://pnr.sz.gov.cn/attachment/0/686/686792/5839699.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_yantian_shatoujiao_port",
+          "name": "沙头角口岸",
+          "region_id": "region_cn_shenzhen_yantian",
+          "facility_type": "border_crossing",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市盐田01-01号片区[沙头角地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/ytq/content/post_5839708.html",
+          "source_note": "深港陆路口岸。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392314/5839708.jpg",
+            "http://pnr.sz.gov.cn/attachment/0/392/392315/5839708.jpg",
+            "http://pnr.sz.gov.cn/attachment/0/392/392316/5839708.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_yantian_dameisha",
+          "name": "大梅沙旅游区",
+          "region_id": "region_cn_shenzhen_yantian",
+          "facility_type": "tourism_area",
+          "domain": "public",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市盐田YT03-01号片区[大梅沙片区]法定图则（局部修改）",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/ytq/content/post_7839137.html",
+          "source_note": "滨海旅游与公共服务区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/686/686815/7839137.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_yantian_xiaomeisha",
+          "name": "小梅沙",
+          "region_id": "region_cn_shenzhen_yantian",
+          "facility_type": "tourism_area",
+          "domain": "public",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市盐田YT03-02/01号片区[小梅沙地区]法定图则（局部修改）",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/ytq/content/post_7839118.html",
+          "source_note": "滨海旅游区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/686/686812/7839118.jpg",
+            "http://pnr.sz.gov.cn/attachment/0/686/686813/7839118.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        }
+      ],
+      "facility_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -143,8 +416,97 @@
         "tertiary_share": 0.315308
       },
       "economic_impact_constants_role": "region_aggregate",
-      "facilities": [],
-      "facility_status": "pending",
+      "facilities": [
+        {
+          "id": "facility_cn_shenzhen_nanshan_shekou_port",
+          "name": "蛇口港",
+          "region_id": "region_cn_shenzhen_nanshan",
+          "facility_type": "port",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市南山02-01＆02号片区[蛇口地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/nsq/content/post_7839962.html",
+          "source_note": "港口/客运码头。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/686/686919/7839962.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_nanshan_bay_sports_center",
+          "name": "深圳湾体育中心",
+          "region_id": "region_cn_shenzhen_nanshan",
+          "facility_type": "sports_center",
+          "domain": "public",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市南山NS01-02号片区[后海地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/nsq/content/post_7840118.html",
+          "source_note": "大型体育场馆。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/686/686943/7840118.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_nanshan_university_town",
+          "name": "大学城",
+          "region_id": "region_cn_shenzhen_nanshan",
+          "facility_type": "university",
+          "domain": "public_research",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市南山NS11-01&02&03&04&05&06号片区[大学城地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/nsq/content/post_5838377.html",
+          "source_note": "高校与科研集聚区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/1/1137/1137861/5838377.jpeg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_nanshan_qianhaiwan_logistics",
+          "name": "前海湾物流园区",
+          "region_id": "region_cn_shenzhen_nanshan",
+          "facility_type": "logistics_park",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市南山NS05-01&02&03号片区[前海湾物流园区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/nsq/content/post_5838414.html",
+          "source_note": "港口后方物流园区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392310/5838414.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        }
+      ],
+      "facility_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -175,8 +537,73 @@
         "tertiary_share": 0.111995
       },
       "economic_impact_constants_role": "region_aggregate",
-      "facilities": [],
-      "facility_status": "pending",
+      "facilities": [
+        {
+          "id": "facility_cn_shenzhen_baoan_airport",
+          "name": "宝安国际机场",
+          "region_id": "region_cn_shenzhen_baoan",
+          "facility_type": "airport",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市宝安103-06号片区[机场东地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/baq/content/post_7839475.html",
+          "source_note": "航空枢纽。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/686/686865/7839475.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_baoan_convention_center",
+          "name": "深圳国际会展中心",
+          "region_id": "region_cn_shenzhen_baoan",
+          "facility_type": "convention_center",
+          "domain": "commercial",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳国际会展城控制性详细规划",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/baq/content/post_9995484.html",
+          "source_note": "大型会展设施。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [],
+          "source_plan_pdfs": [
+            "http://pnr.sz.gov.cn/attachment/1/1255/1255205/9995484.pdf"
+          ],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_baoan_center",
+          "name": "宝安中心区",
+          "region_id": "region_cn_shenzhen_baoan",
+          "facility_type": "urban_center",
+          "domain": "commercial",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市宝安101-01&02&03号片区[宝安中心区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/baq/content/post_5840921.html",
+          "source_note": "综合服务中心与商务区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        }
+      ],
+      "facility_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -207,8 +634,101 @@
         "tertiary_share": 0.092308
       },
       "economic_impact_constants_role": "region_aggregate",
-      "facilities": [],
-      "facility_status": "pending",
+      "facilities": [
+        {
+          "id": "facility_cn_shenzhen_longgang_universiade",
+          "name": "深圳大运中心",
+          "region_id": "region_cn_shenzhen_longgang",
+          "facility_type": "sports_center",
+          "domain": "public",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市[大运枢纽站及其周边地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/lgq/content/post_8805957.html",
+          "source_note": "大型体育场馆与枢纽地区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/783/783413/8805957.jpg"
+          ],
+          "source_plan_pdfs": [
+            "http://pnr.sz.gov.cn/attachment/0/783/783414/8805957.pdf"
+          ],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_longgang_pinghu_logistics",
+          "name": "平湖物流基地",
+          "region_id": "region_cn_shenzhen_longgang",
+          "facility_type": "logistics_park",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市龙岗103-03号片区[平湖中心地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/lgq/content/post_5841289.html",
+          "source_note": "铁路/公路物流基地。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392373/5841289.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_longgang_baolong",
+          "name": "宝龙科技城",
+          "region_id": "region_cn_shenzhen_longgang",
+          "facility_type": "industrial_park",
+          "domain": "industry",
+          "sector_parent": "secondary",
+          "source_plan": "深圳市龙岗204－03号片区[宝龙东地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/lgq/content/post_5841393.html",
+          "source_note": "高新技术产业园区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392359/5841393.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_longgang_low_carbon",
+          "name": "深圳国际低碳城",
+          "region_id": "region_cn_shenzhen_longgang",
+          "facility_type": "industrial_park",
+          "domain": "industry",
+          "sector_parent": "secondary",
+          "source_plan": "深圳市坪地国际低碳城拓展区控制性详细规划",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/lgq/content/post_5841980.html",
+          "source_note": "低碳产业与示范园区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/393/393017/5841980.jpg"
+          ],
+          "source_plan_pdfs": [
+            "http://pnr.sz.gov.cn/attachment/0/393/393016/5841980.pdf"
+          ],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        }
+      ],
+      "facility_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -239,8 +759,79 @@
         "tertiary_share": 0.070946
       },
       "economic_impact_constants_role": "region_aggregate",
-      "facilities": [],
-      "facility_status": "pending",
+      "facilities": [
+        {
+          "id": "facility_cn_shenzhen_longhua_north_station",
+          "name": "深圳北站",
+          "region_id": "region_cn_shenzhen_longhua",
+          "facility_type": "rail_station",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市宝安402-01&22&24号片区[龙华新城核心地区]",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/lhq/content/post_5841831.html",
+          "source_note": "高铁枢纽。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392381/5841831.jpg",
+            "http://pnr.sz.gov.cn/attachment/0/392/392382/5841831.jpg",
+            "http://pnr.sz.gov.cn/attachment/0/392/392383/5841831.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_longhua_tech_park",
+          "name": "龙华科技园",
+          "region_id": "region_cn_shenzhen_longhua",
+          "facility_type": "industrial_park",
+          "domain": "industry",
+          "sector_parent": "secondary",
+          "source_plan": "深圳市宝安BA402-14&15&16号片区[清湖地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/lhq/content/post_5841888.html",
+          "source_note": "电子信息与先进制造园区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392392/5841888.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_longhua_dalang_fashion",
+          "name": "大浪时尚小镇",
+          "region_id": "region_cn_shenzhen_longhua",
+          "facility_type": "industrial_park",
+          "domain": "industry",
+          "sector_parent": "secondary",
+          "source_plan": "深圳市宝安402-04&05&06&07号片区[大浪中心地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/lhq/content/post_5841786.html",
+          "source_note": "时尚服装产业集聚区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392565/5841786.jpg"
+          ],
+          "source_plan_pdfs": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392566/5841786.pdf"
+          ],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        }
+      ],
+      "facility_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -271,8 +862,101 @@
         "tertiary_share": 0.017908
       },
       "economic_impact_constants_role": "region_aggregate",
-      "facilities": [],
-      "facility_status": "pending",
+      "facilities": [
+        {
+          "id": "facility_cn_shenzhen_pingshan_station",
+          "name": "坪山站",
+          "region_id": "region_cn_shenzhen_pingshan",
+          "facility_type": "rail_station",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市[坪山中心区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/psq/content/post_5842002.html",
+          "source_note": "铁路/城际枢纽。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/1/1139/1139142/5842002.jpeg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_pingshan_tech_university",
+          "name": "深圳技术大学",
+          "region_id": "region_cn_shenzhen_pingshan",
+          "facility_type": "university",
+          "domain": "public_research",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市龙岗LG303-02&T3号片区[燕子岭及石井地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/psq/content/post_5842046.html",
+          "source_note": "应用技术大学。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392397/5842046.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_pingshan_bonded_zone",
+          "name": "坪山综合保税区",
+          "region_id": "region_cn_shenzhen_pingshan",
+          "facility_type": "bonded_zone",
+          "domain": "industry",
+          "sector_parent": "secondary",
+          "source_plan": "深圳市LG303-01号片区[出口加工区地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/psq/content/post_5841995.html",
+          "source_note": "出口加工/保税产业区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/1/1139/1139137/5841995.jpeg",
+            "http://pnr.sz.gov.cn/attachment/1/1139/1139138/5841995.jpeg",
+            "http://pnr.sz.gov.cn/attachment/1/1139/1139139/5841995.jpeg",
+            "http://pnr.sz.gov.cn/attachment/1/1139/1139140/5841995.jpeg",
+            "http://pnr.sz.gov.cn/attachment/1/1139/1139141/5841995.jpeg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_pingshan_julongshan",
+          "name": "聚龙山新兴产业园区",
+          "region_id": "region_cn_shenzhen_pingshan",
+          "facility_type": "industrial_park",
+          "domain": "industry",
+          "sector_parent": "secondary",
+          "source_plan": "深圳市龙岗LG302-01号片区[聚龙山地区]法定图则（局部修改）",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/psq/content/post_5842039.html",
+          "source_note": "新兴产业园区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392400/5842039.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        }
+      ],
+      "facility_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -303,8 +987,102 @@
         "tertiary_share": 0.024862
       },
       "economic_impact_constants_role": "region_aggregate",
-      "facilities": [],
-      "facility_status": "pending",
+      "facilities": [
+        {
+          "id": "facility_cn_shenzhen_guangming_science_city",
+          "name": "光明科学城",
+          "region_id": "region_cn_shenzhen_guangming",
+          "facility_type": "science_city",
+          "domain": "public_research",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市[光明大科学装置集群＆楼村北片区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/gmq/content/post_10653563.html",
+          "source_note": "大科学装置与科研集聚区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/1/1307/1307281/10653563.jpg"
+          ],
+          "source_plan_pdfs": [
+            "http://pnr.sz.gov.cn/attachment/1/1307/1307280/10653563.pdf"
+          ],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_guangming_sysu",
+          "name": "中山大学深圳校区",
+          "region_id": "region_cn_shenzhen_guangming",
+          "facility_type": "university",
+          "domain": "public_research",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市[光明中心地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/gmq/content/post_8636764.html",
+          "source_note": "高校校区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [],
+          "source_plan_pdfs": [
+            "http://pnr.sz.gov.cn/attachment/0/759/759442/8636764.pdf",
+            "http://pnr.sz.gov.cn/attachment/0/759/759443/8636764.pdf"
+          ],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_guangming_high_tech",
+          "name": "光明高新技术产业园区",
+          "region_id": "region_cn_shenzhen_guangming",
+          "facility_type": "industrial_park",
+          "domain": "industry",
+          "sector_parent": "secondary",
+          "source_plan": "深圳市BA301-15号片区[光明高新技术产业园区]法定图则局部修编",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/gmq/content/post_5842338.html",
+          "source_note": "高新技术产业园区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392563/5842338.jpg"
+          ],
+          "source_plan_pdfs": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392564/5842338.pdf"
+          ],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_guangming_station",
+          "name": "光明城站",
+          "region_id": "region_cn_shenzhen_guangming",
+          "facility_type": "rail_station",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市光明302-06&07&08&T2号片区[凤凰碧眼片区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/gmq/content/post_5842357.html",
+          "source_note": "铁路/城际站点。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/1/1139/1139171/5842357.jpeg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        }
+      ],
+      "facility_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -335,8 +1113,100 @@
         "tertiary_share": 0.007201
       },
       "economic_impact_constants_role": "region_aggregate",
-      "facilities": [],
-      "facility_status": "pending",
+      "facilities": [
+        {
+          "id": "facility_cn_shenzhen_dapeng_daya_bay_npp",
+          "name": "大亚湾核电基地",
+          "region_id": "region_cn_shenzhen_dapeng",
+          "facility_type": "power_plant",
+          "domain": "energy",
+          "sector_parent": "secondary",
+          "source_plan": "深圳市龙岗LG402-03号片区[大鹏鹏城地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/dpxq/content/post_5842501.html",
+          "source_note": "核电基地。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/1/1139/1139261/5842501.jpeg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_dapeng_lng",
+          "name": "大鹏LNG接收站",
+          "region_id": "region_cn_shenzhen_dapeng",
+          "facility_type": "lng_terminal",
+          "domain": "energy",
+          "sector_parent": "secondary",
+          "source_plan": "深圳市龙岗LG402-01号片区[下沙迭福地区]法定图则（局部修改）",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/dpxq/content/post_5842494.html",
+          "source_note": "液化天然气接收站。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/1/1139/1139259/5842494.jpeg",
+            "http://pnr.sz.gov.cn/attachment/0/392/392417/5842494.jpg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_dapeng_fortress",
+          "name": "大鹏所城",
+          "region_id": "region_cn_shenzhen_dapeng",
+          "facility_type": "historic_site",
+          "domain": "public",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市龙岗LG402-03号片区[大鹏鹏城地区]法定图则",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/dpxq/content/post_5842501.html",
+          "source_note": "历史文化与旅游区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/1/1139/1139261/5842501.jpeg"
+          ],
+          "source_plan_pdfs": [],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_dapeng_baguang_bio",
+          "name": "坝光国际生物谷",
+          "region_id": "region_cn_shenzhen_dapeng",
+          "facility_type": "research_park",
+          "domain": "public_research",
+          "sector_parent": "tertiary",
+          "source_plan": "深圳市DP401-05号片区[坝光地区]法定图则No.DP401-05/01",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/dpxq/content/post_5842433.html",
+          "source_note": "生物医药与科研园区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392416/5842433.jpg"
+          ],
+          "source_plan_pdfs": [
+            "http://pnr.sz.gov.cn/attachment/0/392/392415/5842433.pdf"
+          ],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        }
+      ],
+      "facility_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -367,8 +1237,80 @@
         "tertiary_share": 0.001855
       },
       "economic_impact_constants_role": "region_aggregate",
-      "facilities": [],
-      "facility_status": "pending",
+      "facilities": [
+        {
+          "id": "facility_cn_shenzhen_shenshan_xiaomo_port",
+          "name": "小漠港",
+          "region_id": "region_cn_shenzhen_shenshan",
+          "facility_type": "port",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深汕特别合作区南部组团小漠港区、小漠镇区控制性详细规划",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/sshzq/content/post_12518430.html",
+          "source_note": "深汕合作区港口。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [],
+          "source_plan_pdfs": [
+            "http://pnr.sz.gov.cn/attachment/1/1647/1647511/12518430.pdf",
+            "http://pnr.sz.gov.cn/attachment/1/1647/1647510/12518430.pdf"
+          ],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_shenshan_houmen_station",
+          "name": "鲘门高铁站",
+          "region_id": "region_cn_shenzhen_shenshan",
+          "facility_type": "rail_station",
+          "domain": "transport",
+          "sector_parent": "tertiary",
+          "source_plan": "深汕特别合作区鲘门高铁站北片区控制性详细规划",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/sshzq/content/post_8576006.html",
+          "source_note": "高铁站及周边地区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/0/755/755140/8576006.jpg"
+          ],
+          "source_plan_pdfs": [
+            "http://pnr.sz.gov.cn/attachment/0/755/755139/8576006.pdf"
+          ],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        },
+        {
+          "id": "facility_cn_shenzhen_shenshan_epu_industrial",
+          "name": "鹅埠产业片区",
+          "region_id": "region_cn_shenzhen_shenshan",
+          "facility_type": "industrial_park",
+          "domain": "industry",
+          "sector_parent": "secondary",
+          "source_plan": "深汕特别合作区鹅埠南门河以北片区控制性详细规划",
+          "source_plan_url": "https://pnr.sz.gov.cn/ywzy/fdtz/cggbcx/sshzq/content/post_10491551.html",
+          "source_note": "产业片区。",
+          "display": "top_down_silhouette",
+          "economic_impact_constants": null,
+          "impact_share_status": "pending",
+          "status": "candidate",
+          "source_plan_images": [
+            "http://pnr.sz.gov.cn/attachment/1/1250/1250959/10491551.jpg"
+          ],
+          "source_plan_pdfs": [
+            "http://pnr.sz.gov.cn/attachment/1/1250/1250963/10491551.pdf"
+          ],
+          "silhouette": null,
+          "silhouette_status": "pending",
+          "silhouette_source": "official_plan"
+        }
+      ],
+      "facility_status": "candidate_list",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -448,7 +1390,7 @@
     "impact_constants": "derived"
   },
   "notes": [
-    "层级为 城市 → 城市下属区域 → 区域内设施单位；当前仅完成区域总账，facilities 待补。",
+    "层级为 城市 → 城市下属区域 → 区域内设施单位；当前设施为官方规划图则候选名单，经济常数待分配。",
     "深圳官方全市 GDP、常住人口和国土调查面积（2024）包含深汕特别合作区；深汕在 2017 年地质规划附图中未单列。",
     "大鹏新区为功能新区，深汕特别合作区为飞地统计单元；二者无独立县级行政区划代码，gb_code 为空。",
     "2024 年分区域个别三次产业合计与 GDP 相差 1 万元，来自统计年鉴四舍五入；原始表值已保留。",

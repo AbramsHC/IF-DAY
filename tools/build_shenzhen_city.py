@@ -59,6 +59,12 @@ GEOLOGY_MAPS = [
 
 
 def build() -> dict:
+    facility_path = OUT / "cities_cn_shenzhen_facilities.json"
+    candidate_facilities = json.loads(facility_path.read_text(encoding="utf-8"))
+    facilities_by_region = {}
+    for facility in candidate_facilities:
+        facilities_by_region.setdefault(facility["region_id"], []).append(facility)
+
     gdp_wan = sum(r[5] for r in REGIONS)
     sector_wan = {
         "primary": sum(r[6] for r in REGIONS),
@@ -98,8 +104,11 @@ def build() -> dict:
                 "tertiary_share": round(tertiary / sector_wan["tertiary"], 6),
             },
             "economic_impact_constants_role": "region_aggregate",
-            "facilities": [],
-            "facility_status": "pending",
+            "facilities": facilities_by_region.get(
+                f"region_cn_shenzhen_{prefix}", []),
+            "facility_status": (
+                "candidate_list" if facilities_by_region.get(
+                    f"region_cn_shenzhen_{prefix}") else "pending"),
             "data_quality": {
                 "population": "official",
                 "land_area_km2": "official" if area is not None else "unavailable",
@@ -134,7 +143,7 @@ def build() -> dict:
             "设施单位的常数应分配到设施层，且同一区域同一领域合计不超过区域汇总份额。"
         ),
         "hierarchy": ["city", "region", "facility"],
-        "facility_layer_status": "pending_data_collection",
+        "facility_layer_status": "candidate_selection",
         "regions": regions,
         "sources": [
             {
@@ -175,7 +184,7 @@ def build() -> dict:
             "impact_constants": "derived",
         },
         "notes": [
-            "层级为 城市 → 城市下属区域 → 区域内设施单位；当前仅完成区域总账，facilities 待补。",
+            "层级为 城市 → 城市下属区域 → 区域内设施单位；当前设施为官方规划图则候选名单，经济常数待分配。",
             "深圳官方全市 GDP、常住人口和国土调查面积（2024）包含深汕特别合作区；深汕在 2017 年地质规划附图中未单列。",
             "大鹏新区为功能新区，深汕特别合作区为飞地统计单元；二者无独立县级行政区划代码，gb_code 为空。",
             "2024 年分区域个别三次产业合计与 GDP 相差 1 万元，来自统计年鉴四舍五入；原始表值已保留。",

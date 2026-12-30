@@ -26,10 +26,16 @@ class ShenzhenCityDataTest(unittest.TestCase):
         self.assertEqual([r["gb_code"] for r in self.regions].count(None), 2)
         self.assertEqual(self.data["hierarchy"], ["city", "region", "facility"])
         self.assertEqual(self.data["facility_layer_status"],
-                         "pending_data_collection")
+                         "candidate_selection")
+        facilities = [f for r in self.regions for f in r["facilities"]]
+        self.assertEqual(len(facilities), 41)
         for region in self.regions:
-            self.assertIsInstance(region["facilities"], list)
-            self.assertEqual(region["facility_status"], "pending")
+            self.assertTrue(region["facilities"], region["name"])
+            self.assertEqual(region["facility_status"], "candidate_list")
+        for facility in facilities:
+            self.assertIn("source_plan_url", facility)
+            self.assertTrue(facility["source_plan_url"].startswith("https://"))
+            self.assertIsNone(facility["economic_impact_constants"])
 
     def test_totals_match_regions(self):
         self.assertEqual(sum(r["gdp_cny"] for r in self.regions),
