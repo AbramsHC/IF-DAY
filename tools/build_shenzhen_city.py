@@ -97,6 +97,9 @@ def build() -> dict:
                 "secondary_share": round(secondary / sector_wan["secondary"], 6),
                 "tertiary_share": round(tertiary / sector_wan["tertiary"], 6),
             },
+            "economic_impact_constants_role": "region_aggregate",
+            "facilities": [],
+            "facility_status": "pending",
             "data_quality": {
                 "population": "official",
                 "land_area_km2": "official" if area is not None else "unavailable",
@@ -126,9 +129,12 @@ def build() -> dict:
             "tertiary": sector_wan["tertiary"] * 10000,
         },
         "constant_definition": (
-            "economic_impact_constants 为当前区域占深圳市对应总量的份额（0-1）；"
+            "regions[].economic_impact_constants 是区域占深圳市对应总量的汇总份额（0-1）；"
             "gdp/population 为城市总量份额，primary/secondary/tertiary 为城市三次产业增加值份额。"
+            "设施单位的常数应分配到设施层，且同一区域同一领域合计不超过区域汇总份额。"
         ),
+        "hierarchy": ["city", "region", "facility"],
+        "facility_layer_status": "pending_data_collection",
         "regions": regions,
         "sources": [
             {
@@ -169,7 +175,7 @@ def build() -> dict:
             "impact_constants": "derived",
         },
         "notes": [
-            "按最新口径，城市下属区域本身就是单位；未再拆分功能区域或设施单位。",
+            "层级为 城市 → 城市下属区域 → 区域内设施单位；当前仅完成区域总账，facilities 待补。",
             "深圳官方全市 GDP、常住人口和国土调查面积（2024）包含深汕特别合作区；深汕在 2017 年地质规划附图中未单列。",
             "大鹏新区为功能新区，深汕特别合作区为飞地统计单元；二者无独立县级行政区划代码，gb_code 为空。",
             "2024 年分区域个别三次产业合计与 GDP 相差 1 万元，来自统计年鉴四舍五入；原始表值已保留。",

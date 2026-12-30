@@ -17,7 +17,13 @@
     "secondary": 1390927740000,
     "tertiary": 2286622110000
   },
-  "constant_definition": "economic_impact_constants 为当前区域占深圳市对应总量的份额（0-1）；gdp/population 为城市总量份额，primary/secondary/tertiary 为城市三次产业增加值份额。",
+  "constant_definition": "regions[].economic_impact_constants 是区域占深圳市对应总量的汇总份额（0-1）；gdp/population 为城市总量份额，primary/secondary/tertiary 为城市三次产业增加值份额。设施单位的常数应分配到设施层，且同一区域同一领域合计不超过区域汇总份额。",
+  "hierarchy": [
+    "city",
+    "region",
+    "facility"
+  ],
+  "facility_layer_status": "pending_data_collection",
   "regions": [
     {
       "id": "region_cn_shenzhen_futian",
@@ -40,6 +46,9 @@
         "secondary_share": 0.043667,
         "tertiary_share": 0.233453
       },
+      "economic_impact_constants_role": "region_aggregate",
+      "facilities": [],
+      "facility_status": "pending",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -69,6 +78,9 @@
         "secondary_share": 0.012914,
         "tertiary_share": 0.100524
       },
+      "economic_impact_constants_role": "region_aggregate",
+      "facilities": [],
+      "facility_status": "pending",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -98,6 +110,9 @@
         "secondary_share": 0.007379,
         "tertiary_share": 0.023639
       },
+      "economic_impact_constants_role": "region_aggregate",
+      "facilities": [],
+      "facility_status": "pending",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -127,6 +142,9 @@
         "secondary_share": 0.164583,
         "tertiary_share": 0.315308
       },
+      "economic_impact_constants_role": "region_aggregate",
+      "facilities": [],
+      "facility_status": "pending",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -156,6 +174,9 @@
         "secondary_share": 0.196861,
         "tertiary_share": 0.111995
       },
+      "economic_impact_constants_role": "region_aggregate",
+      "facilities": [],
+      "facility_status": "pending",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -185,6 +206,9 @@
         "secondary_share": 0.272428,
         "tertiary_share": 0.092308
       },
+      "economic_impact_constants_role": "region_aggregate",
+      "facilities": [],
+      "facility_status": "pending",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -214,6 +238,9 @@
         "secondary_share": 0.110116,
         "tertiary_share": 0.070946
       },
+      "economic_impact_constants_role": "region_aggregate",
+      "facilities": [],
+      "facility_status": "pending",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -243,6 +270,9 @@
         "secondary_share": 0.074252,
         "tertiary_share": 0.017908
       },
+      "economic_impact_constants_role": "region_aggregate",
+      "facilities": [],
+      "facility_status": "pending",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -272,6 +302,9 @@
         "secondary_share": 0.082731,
         "tertiary_share": 0.024862
       },
+      "economic_impact_constants_role": "region_aggregate",
+      "facilities": [],
+      "facility_status": "pending",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -301,6 +334,9 @@
         "secondary_share": 0.021657,
         "tertiary_share": 0.007201
       },
+      "economic_impact_constants_role": "region_aggregate",
+      "facilities": [],
+      "facility_status": "pending",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -330,6 +366,9 @@
         "secondary_share": 0.013413,
         "tertiary_share": 0.001855
       },
+      "economic_impact_constants_role": "region_aggregate",
+      "facilities": [],
+      "facility_status": "pending",
       "data_quality": {
         "population": "official",
         "land_area_km2": "official",
@@ -409,7 +448,7 @@
     "impact_constants": "derived"
   },
   "notes": [
-    "按最新口径，城市下属区域本身就是单位；未再拆分功能区域或设施单位。",
+    "层级为 城市 → 城市下属区域 → 区域内设施单位；当前仅完成区域总账，facilities 待补。",
     "深圳官方全市 GDP、常住人口和国土调查面积（2024）包含深汕特别合作区；深汕在 2017 年地质规划附图中未单列。",
     "大鹏新区为功能新区，深汕特别合作区为飞地统计单元；二者无独立县级行政区划代码，gb_code 为空。",
     "2024 年分区域个别三次产业合计与 GDP 相差 1 万元，来自统计年鉴四舍五入；原始表值已保留。",
