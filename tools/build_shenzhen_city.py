@@ -18,9 +18,15 @@
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from sim import protection
+
 OUT = ROOT / "data" / "cities"
 
 # 单位：GDP/产业增加值 = 万元；population = 万人；area = 平方公里。
@@ -88,6 +94,7 @@ def build() -> dict:
         regions.append({
             "id": f"region_cn_shenzhen_{prefix}",
             "name": name,
+            "category": "region",
             "gb_code": gb_code,
             "region_type": region_type,
             "map_visible": name != "深汕特别合作区",
@@ -126,7 +133,7 @@ def build() -> dict:
             },
         })
 
-    return {
+    city = {
         "id": "city_cn_shenzhen",
         "category": "city",
         "nation": "CN",
@@ -223,6 +230,13 @@ def build() -> dict:
         "version": "0.1",
         "status": "draft",
     }
+    # 城市/区域/设施/重点区域都是地面设施防护对象。
+    protection.ensure_protection(city)
+    for region in city["regions"]:
+        protection.ensure_protection(region)
+        for unit in region["facilities"] + region["key_areas"]:
+            protection.ensure_protection(unit)
+    return city
 
 
 def main() -> None:

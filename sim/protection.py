@@ -19,11 +19,22 @@ from __future__ import annotations
 
 from sim.domains import GROUND_CATS
 
-# 当前地面单位类别；未来若有更细的设计类型，可扩展此表。
+# 当前地面设施/单位类别；未来若有更细的设计类型，可扩展此表。
 DESIGN_DEFAULTS = {
     "ground_vehicle": 0.0,
     "sam": 0.0,
     "coastal_battery": 0.0,
+    "airbase": 0.0,
+    "naval_base": 0.0,
+    "ground_base": 0.0,
+    "missile_site": 0.0,
+    "sam_site": 0.0,
+    "radar_site": 0.0,
+    "command_post": 0.0,
+    "depot": 0.0,
+    "city": 0.0,
+    "region": 0.0,
+    "facility": 0.0,
 }
 EXTERNAL_DEFAULT = 0.0
 SHOCKWAVE_GROUND = 0.0
@@ -41,6 +52,16 @@ _TAG_ALIASES = {
     "underground": PROTECTION_TYPE_UNDERGROUND,
     "地下": PROTECTION_TYPE_UNDERGROUND,
 }
+
+# 军事基地类别；这些是地面设施的主要防护对象。
+BASE_CATEGORIES = frozenset({
+    "airbase", "naval_base", "ground_base", "sam_site",
+    "radar_site", "command_post", "depot", "missile_site",
+})
+CITY_OBJECT_CATEGORIES = frozenset({"city", "region"})
+FACILITY_KINDS = frozenset({"facility", "key_area"})
+# 井基导弹阵地/战略指挥所初始按地下设施处理；可在运行中转移标签。
+UNDERGROUND_BASE_CATEGORIES = frozenset({"missile_site", "command_post"})
 
 # 井基/发射井导弹、井基发射阵地、战略指挥所：初始按地下单位处理。
 UNDERGROUND_UNIT_IDS = frozenset({
@@ -72,10 +93,24 @@ def is_ground_unit(unit: dict) -> bool:
     return (unit.get("category") in GROUND_CATS)
 
 
+def is_ground_facility(unit: dict) -> bool:
+    """地面设施：军事基地、城市/区域、设施、重点区域（含基地下属目标）。"""
+    category = unit.get("category")
+    return (category in BASE_CATEGORIES
+            or category in CITY_OBJECT_CATEGORIES
+            or category == "facility"
+            or unit.get("kind") in FACILITY_KINDS)
+
+
+def is_protectable(unit: dict) -> bool:
+    return is_ground_unit(unit) or is_ground_facility(unit)
+
+
 def design_type_key(unit: dict) -> str:
-    """本体设计防护使用的单位/设计类型键。"""
+    """本体设计防护使用的设计类型键。"""
     return str(unit.get("design_type") or unit.get("unit_type")
-               or unit.get("category") or "")
+               or unit.get("facility_type") or unit.get("category")
+               or unit.get("kind") or "")
 
 
 def design_default(unit: dict) -> float:
@@ -89,9 +124,11 @@ def _resolve_protection_type(unit: dict) -> str:
     if unit.get("underground") is not None:
         return (PROTECTION_TYPE_UNDERGROUND if unit.get("underground")
                 else PROTECTION_TYPE_GROUND)
-    return (PROTECTION_TYPE_UNDERGROUND
-            if unit.get("id") in UNDERGROUND_UNIT_IDS
-            else PROTECTION_TYPE_GROUND)
+    if unit.get("id") in UNDERGROUND_UNIT_IDS:
+        return PROTECTION_TYPE_UNDERGROUND
+    if unit.get("category") in UNDERGROUND_BASE_CATEGORIES:
+        return PROTECTION_TYPE_UNDERGROUND
+    return PROTECTION_TYPE_GROUND
 
 
 def protection_type_label(unit: dict) -> str:
@@ -112,7 +149,7 @@ def ensure_protection(unit: dict) -> dict:
 
     保留已有的设计/附加防护值；防护类型标签、冲击波防护始终按当前标签校正。
     """
-    if not is_ground_unit(unit):
+    if not is_protectable(unit):
         return unit
     current = unit.get("protection")
     if isinstance(current, (list, tuple)) and len(current) >= 3:
@@ -140,8 +177,8 @@ def ensure_all(units) -> list:
 
 
 def get_protection(unit: dict):
-    """返回已有三元素防护；非地面单位返回 None。"""
-    if not is_ground_unit(unit):
+    """返回已有三元素防护；非地面保护对象返回 None。"""
+    if not is_protectable(unit):
         return None
     ensure_protection(unit)
     return unit["protection"]
@@ -157,7 +194,7 @@ def set_protection_type(unit: dict, protection_type):
     ensure_protection(unit)
     unit["protection_type"] = tag
     unit["underground"] = tag == PROTECTION_TYPE_UNDERGROUND
-    if is_ground_unit(unit):
+    if is_protectable(unit):
         unit["protection"][2] = shockwave_protection(unit)
     return tag
 
@@ -165,7 +202,7 @@ def set_protection_type(unit: dict, protection_type):
 def set_external_protection(unit: dict, percent) -> float:
     """后期手动加固入口：修改外部附加防护，限制在 0–100。"""
     ensure_protection(unit)
-    if not is_ground_unit(unit):
+    if not is_protectable(unit):
         return 0.0
     unit["protection"][1] = _clamp(percent)
     return unit["protection"][1]

@@ -57,6 +57,7 @@
     {
       "id": "region_cn_shenzhen_futian",
       "name": "福田区",
+      "category": "region",
       "gb_code": "440304",
       "region_type": "district",
       "map_visible": true,
@@ -102,7 +103,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_futian_government",
@@ -132,7 +140,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_futian_huanggang_port",
@@ -159,7 +174,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_futian_bus_station",
@@ -186,7 +208,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "facility_status": "candidate_list",
@@ -216,7 +245,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "key_area_status": "candidate_list",
@@ -226,11 +262,19 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      }
+      },
+      "protection_type": "ground",
+      "underground": false,
+      "protection": [
+        0.0,
+        0.0,
+        0.0
+      ]
     },
     {
       "id": "region_cn_shenzhen_luohu",
       "name": "罗湖区",
+      "category": "region",
       "gb_code": "440303",
       "region_type": "district",
       "map_visible": true,
@@ -276,7 +320,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_luohu_port",
@@ -303,7 +354,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "facility_status": "candidate_list",
@@ -333,7 +391,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_luohu_shuibei",
@@ -362,7 +427,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "key_area_status": "candidate_list",
@@ -372,11 +444,19 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      }
+      },
+      "protection_type": "ground",
+      "underground": false,
+      "protection": [
+        0.0,
+        0.0,
+        0.0
+      ]
     },
     {
       "id": "region_cn_shenzhen_yantian",
       "name": "盐田区",
+      "category": "region",
       "gb_code": "440308",
       "region_type": "district",
       "map_visible": true,
@@ -423,7 +503,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_yantian_shatoujiao_port",
@@ -452,7 +539,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "facility_status": "candidate_list",
@@ -482,7 +576,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_yantian_xiaomeisha",
@@ -510,7 +611,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "key_area_status": "candidate_list",
@@ -520,11 +628,19 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      }
+      },
+      "protection_type": "ground",
+      "underground": false,
+      "protection": [
+        0.0,
+        0.0,
+        0.0
+      ]
     },
     {
       "id": "region_cn_shenzhen_nanshan",
       "name": "南山区",
+      "category": "region",
       "gb_code": "440305",
       "region_type": "district",
       "map_visible": true,
@@ -570,7 +686,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_nanshan_bay_sports_center",
@@ -597,7 +720,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "facility_status": "candidate_list",
@@ -627,7 +757,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_nanshan_qianhaiwan_logistics",
@@ -654,7 +791,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "key_area_status": "candidate_list",
@@ -664,11 +808,19 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      }
+      },
+      "protection_type": "ground",
+      "underground": false,
+      "protection": [
+        0.0,
+        0.0,
+        0.0
+      ]
     },
     {
       "id": "region_cn_shenzhen_baoan",
       "name": "宝安区",
+      "category": "region",
       "gb_code": "440306",
       "region_type": "district",
       "map_visible": true,
@@ -714,7 +866,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_baoan_convention_center",
@@ -741,7 +900,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "facility_status": "candidate_list",
@@ -769,7 +935,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "key_area_status": "candidate_list",
@@ -779,11 +952,19 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      }
+      },
+      "protection_type": "ground",
+      "underground": false,
+      "protection": [
+        0.0,
+        0.0,
+        0.0
+      ]
     },
     {
       "id": "region_cn_shenzhen_longgang",
       "name": "龙岗区",
+      "category": "region",
       "gb_code": "440307",
       "region_type": "district",
       "map_visible": true,
@@ -831,7 +1012,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "facility_status": "candidate_list",
@@ -861,7 +1049,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_longgang_baolong",
@@ -888,7 +1083,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_longgang_low_carbon",
@@ -917,7 +1119,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "key_area_status": "candidate_list",
@@ -927,11 +1136,19 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      }
+      },
+      "protection_type": "ground",
+      "underground": false,
+      "protection": [
+        0.0,
+        0.0,
+        0.0
+      ]
     },
     {
       "id": "region_cn_shenzhen_longhua",
       "name": "龙华区",
+      "category": "region",
       "gb_code": "440309",
       "region_type": "district",
       "map_visible": true,
@@ -979,7 +1196,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "facility_status": "candidate_list",
@@ -1009,7 +1233,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_longhua_dalang_fashion",
@@ -1038,7 +1269,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "key_area_status": "candidate_list",
@@ -1048,11 +1286,19 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      }
+      },
+      "protection_type": "ground",
+      "underground": false,
+      "protection": [
+        0.0,
+        0.0,
+        0.0
+      ]
     },
     {
       "id": "region_cn_shenzhen_pingshan",
       "name": "坪山区",
+      "category": "region",
       "gb_code": "440310",
       "region_type": "district",
       "map_visible": true,
@@ -1098,7 +1344,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_pingshan_tech_university",
@@ -1125,7 +1378,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "facility_status": "candidate_list",
@@ -1159,7 +1419,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_pingshan_julongshan",
@@ -1186,7 +1453,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "key_area_status": "candidate_list",
@@ -1196,11 +1470,19 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      }
+      },
+      "protection_type": "ground",
+      "underground": false,
+      "protection": [
+        0.0,
+        0.0,
+        0.0
+      ]
     },
     {
       "id": "region_cn_shenzhen_guangming",
       "name": "光明区",
+      "category": "region",
       "gb_code": "440311",
       "region_type": "district",
       "map_visible": true,
@@ -1247,7 +1529,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_guangming_station",
@@ -1274,7 +1563,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "facility_status": "candidate_list",
@@ -1306,7 +1602,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_guangming_high_tech",
@@ -1335,7 +1638,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "key_area_status": "candidate_list",
@@ -1345,11 +1655,19 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      }
+      },
+      "protection_type": "ground",
+      "underground": false,
+      "protection": [
+        0.0,
+        0.0,
+        0.0
+      ]
     },
     {
       "id": "region_cn_shenzhen_dapeng",
       "name": "大鹏新区",
+      "category": "region",
       "gb_code": null,
       "region_type": "functional_new_district",
       "map_visible": true,
@@ -1395,7 +1713,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_dapeng_lng",
@@ -1423,7 +1748,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_dapeng_fortress",
@@ -1450,7 +1782,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "facility_status": "candidate_list",
@@ -1482,7 +1821,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "key_area_status": "candidate_list",
@@ -1492,11 +1838,19 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      }
+      },
+      "protection_type": "ground",
+      "underground": false,
+      "protection": [
+        0.0,
+        0.0,
+        0.0
+      ]
     },
     {
       "id": "region_cn_shenzhen_shenshan",
       "name": "深汕特别合作区",
+      "category": "region",
       "gb_code": null,
       "region_type": "special_cooperation_zone",
       "map_visible": false,
@@ -1543,7 +1897,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         },
         {
           "id": "facility_cn_shenzhen_shenshan_houmen_station",
@@ -1572,7 +1933,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "facility_status": "candidate_list",
@@ -1604,7 +1972,14 @@
           "state": "normal",
           "owner_nation": "CN",
           "occupier": null,
-          "state_history": []
+          "state_history": [],
+          "protection_type": "ground",
+          "underground": false,
+          "protection": [
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "key_area_status": "candidate_list",
@@ -1614,7 +1989,14 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      }
+      },
+      "protection_type": "ground",
+      "underground": false,
+      "protection": [
+        0.0,
+        0.0,
+        0.0
+      ]
     }
   ],
   "sources": [
@@ -1694,5 +2076,12 @@
     "深圳统计年鉴 2025 的分区数据按当年价格计算，部分为初步核算数。"
   ],
   "version": "0.1",
-  "status": "draft"
+  "status": "draft",
+  "protection_type": "ground",
+  "underground": false,
+  "protection": [
+    0.0,
+    0.0,
+    0.0
+  ]
 }

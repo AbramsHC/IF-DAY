@@ -41,7 +41,9 @@ def all_units():
 
 
 def all_bases():
-    return _many(DATA, "bases_*.json") + _many(RUSSIA, "bases_*.json")
+    rows = _many(DATA, "bases_*.json") + _many(RUSSIA, "bases_*.json")
+    # 基地是地面设施的主要防护对象。
+    return protection.ensure_all(rows)
 
 
 def all_datalinks():

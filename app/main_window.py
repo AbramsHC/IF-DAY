@@ -375,6 +375,8 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
                 "sensor_index": spec.get("sensor_index"),
                 "base_name": base_name,
             })
+        for target in out:
+            protection.ensure_protection(target)
         return out
 
     def _ensure_base_targets(self, base=None):
@@ -2449,12 +2451,21 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
 
     @staticmethod
     def _format_base_detail(b: dict) -> str:
+        p = protection.get_protection(b)
+        prot_txt = ""
+        if p:
+            prot_txt = (
+                f"<span style='color:#7d8894'>防护类型</span>  "
+                f"{protection.protection_type_label(b)}<br>"
+                f"<span style='color:#7d8894'>防护</span>  "
+                f"设计 {p[0]:g}% · 附加 {p[1]:g}% · 冲击波 {p[2]:g}%<br>")
         return (
             f"<div style='line-height:150%'>"
             f"<b style='font-size:13px'>{b.get('name')}</b>  "
             f"<span style='color:#7d8894'>({b.get('nation')})</span><br>"
             f"<span style='color:#7d8894'>类别</span>  {b.get('category')} "
             f"（{CAT_LABEL.get(b.get('category'), '')}）<br>"
+            f"{prot_txt}"
             f"<span style='color:#7d8894'>军种</span>  {b.get('service') or '—'}<br>"
             f"<span style='color:#7d8894'>位置</span>  {b.get('lat')}N  {b.get('lon')}E<br>"
             f"<span style='color:#7d8894'>数据链</span>  {b.get('datalink') or '无'}<br>"

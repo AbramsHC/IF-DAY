@@ -1,15 +1,22 @@
 # -*- coding: utf-8 -*-
-"""地面单位三元素防护属性校验。"""
+"""地面单位/地面设施三元素防护属性校验。"""
+import json
 import unittest
+from pathlib import Path
 
 from sim import catalog, protection
 from sim.domains import GROUND_CATS
+
+ROOT = Path(__file__).resolve().parent.parent
+CITY = ROOT / "data" / "cities" / "cities_cn_shenzhen.json"
 
 
 class UnitProtectionTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.units = catalog.all_units()
+        cls.bases = catalog.all_bases()
+        cls.city = json.loads(CITY.read_text(encoding="utf-8"))
         cls.ground = [u for u in cls.units
                       if u.get("category") in GROUND_CATS]
 
@@ -77,6 +84,45 @@ class UnitProtectionTest(unittest.TestCase):
         self.assertEqual(protection.set_protection_type(u, "地上"), "ground")
         with self.assertRaises(ValueError):
             protection.set_protection_type(u, "space")
+
+    def test_military_bases_are_ground_facilities(self):
+        self.assertEqual(len(self.bases), 212)
+        for base in self.bases:
+            self.assertTrue(protection.is_ground_facility(base), base["id"])
+            self.assertIsInstance(base.get("protection"), list, base["id"])
+            self.assertEqual(len(base["protection"]), 3, base["id"])
+            self.assertEqual(base["protection"][0], 0.0, base["id"])
+            self.assertEqual(base["protection"][1], 0.0, base["id"])
+            self.assertIn(base["protection"][2], (0.0, 100.0), base["id"])
+            self.assertIn(base.get("protection_type"), ("ground", "underground"))
+        underground = [b for b in self.bases
+                       if b.get("protection_type") == "underground"]
+        self.assertEqual(len(underground), 18)
+        self.assertEqual(
+            {b["category"] for b in underground},
+            {"missile_site", "command_post"})
+
+    def test_city_region_facilities_and_key_areas_are_protected(self):
+        self.assertEqual(self.city["category"], "city")
+        self.assertEqual(self.city["protection"], [0.0, 0.0, 0.0])
+        self.assertEqual(self.city["protection_type"], "ground")
+        self.assertEqual(len(self.city["regions"]), 11)
+        units = []
+        for region in self.city["regions"]:
+            self.assertEqual(region.get("category"), "region")
+            self.assertTrue(protection.is_ground_facility(region), region["id"])
+            self.assertEqual(region["protection"], [0.0, 0.0, 0.0])
+            self.assertEqual(region["protection_type"], "ground")
+            for unit in region["facilities"] + region["key_areas"]:
+                units.append(unit)
+                self.assertTrue(protection.is_ground_facility(unit), unit["id"])
+                self.assertEqual(unit["protection"], [0.0, 0.0, 0.0])
+                self.assertEqual(unit["protection_type"], "ground")
+        self.assertEqual(len(units), 42)
+        self.assertEqual(
+            sum(1 for u in units if u.get("kind") == "facility"), 23)
+        self.assertEqual(
+            sum(1 for u in units if u.get("kind") == "key_area"), 19)
 
     def test_design_default_table_is_type_based(self):
         for category in GROUND_CATS:
