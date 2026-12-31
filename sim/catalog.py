@@ -8,6 +8,8 @@
 import json
 from pathlib import Path
 
+from sim import protection
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 RUSSIA = DATA / "russia"
@@ -33,7 +35,9 @@ def all_weapons():
 
 
 def all_units():
-    return _many(DATA, "units_*.json") + _many(RUSSIA, "units_*.json")
+    rows = _many(DATA, "units_*.json") + _many(RUSSIA, "units_*.json")
+    # 防护属性在读取时按地面/地下规则补齐；不写入原始生成文件。
+    return protection.ensure_all(rows)
 
 
 def all_bases():

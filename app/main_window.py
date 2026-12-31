@@ -23,7 +23,7 @@ from PySide6.QtWidgets import (QMainWindow, QDockWidget, QListWidget,
 from app.tile_map import TileMapView
 from app.overview_map import OverviewMap
 from sim import geo, behavior, detect, engagement, scripting
-from sim import infra, coastline, aircombat, catalog
+from sim import infra, coastline, aircombat, catalog, protection
 from sim.domains import target_domain, weapon_domains, domains_label
 from sim import base as basemod
 from app.base_ui import BaseUIMixin, UNIT_CAT_LABEL
@@ -1613,6 +1613,13 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
         else:
             self.map_view.set_route([], False)
 
+    def _protection_text(self, u: dict) -> str:
+        p = protection.get_protection(u)
+        if not p:
+            return ""
+        return (f"<span style='color:#7d8894'>防护</span>  "
+                f"设计 {p[0]:g}% · 附加 {p[1]:g}% · 冲击波 {p[2]:g}%<br>")
+
     def _format_unit_detail(self, u: dict) -> str:
         perf = u.get("performance", {})
         perf_text = ", ".join(f"{k}={v}" for k, v in perf.items()) or "—"
@@ -1644,6 +1651,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
             f"<b style='font-size:13px'>{u.get('name')}</b>  "
             f"<span style='color:#7d8894'>({u.get('nation', '?')})</span><br>"
             f"<span style='color:#7d8894'>类别</span>  {u.get('category')}<br>"
+            f"{self._protection_text(u)}"
             f"<span style='color:#7d8894'>位置</span>  {u.get('lat')}N  {u.get('lon')}E<br>"
             f"<span style='color:#7d8894'>母基地</span>  {hb_txt}<br>"
             f"{oob_txt}"
@@ -1733,6 +1741,7 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
             f"<span style='color:#7d8894'>损伤</span>  {dmg * 100:.1f}%<br>"
             f"<span style='color:#7d8894'>系统</span>  "
             f"<span style='color:#4caf50'>{bar}</span> {sysv * 100:.0f}%<br>"
+            f"{self._protection_text(u)}"
             f"<span style='color:#7d8894'>燃油</span>  {fuel_txt}<br>"
             f"<span style='color:#7d8894'>ROE</span>  {u.get('roe', '—')}<br>"
             f"{ad_txt}"
