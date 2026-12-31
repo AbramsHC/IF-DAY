@@ -16,29 +16,29 @@
 """
 from __future__ import annotations
 
-# 当前城市设施/重点区域类型；单位类型默认设计防护先全部为 0。
-# 用户标记类型表后，只需改这里，不必逐单位改数据。
+# 城市设施/重点区域类型默认设计防护（百分比，已按用户填表）。
+# 后续改类型默认只需改这里，不必逐单位改数据。
 DESIGN_DEFAULTS = {
     "industrial_park": 0.0,
-    "rail_station": 0.0,
-    "border_crossing": 0.0,
-    "port": 0.0,
+    "rail_station": 40.0,
+    "border_crossing": 80.0,
+    "port": 80.0,
     "sports_center": 0.0,
-    "university": 0.0,
-    "bonded_zone": 0.0,
-    "logistics_park": 0.0,
+    "university": 20.0,
+    "bonded_zone": 90.0,
+    "logistics_park": 50.0,
     "tourism_area": 0.0,
-    "airport": 0.0,
-    "bus_station": 0.0,
-    "commercial_district": 0.0,
-    "convention_center": 0.0,
-    "government_center": 0.0,
+    "airport": 80.0,
+    "bus_station": 40.0,
+    "commercial_district": 40.0,
+    "convention_center": 20.0,
+    "government_center": 60.0,
     "historic_site": 0.0,
-    "lng_terminal": 0.0,
-    "power_plant": 0.0,
-    "research_park": 0.0,
-    "science_city": 0.0,
-    "urban_center": 0.0,
+    "lng_terminal": 80.0,
+    "power_plant": 100.0,
+    "research_park": 50.0,
+    "science_city": 50.0,
+    "urban_center": 50.0,
 }
 FACILITY_KINDS = frozenset({"facility", "key_area"})
 
