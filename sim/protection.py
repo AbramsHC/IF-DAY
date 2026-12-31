@@ -4,18 +4,22 @@
 
 字段格式：protection = [本体设计防护, 外部附加防护, 冲击波防护]，单位为百分比。
 
-- 本体设计防护：按单位类型从 DESIGN_DEFAULTS 取默认值；
+- 本体设计防护：按单位/设计类型从 DESIGN_DEFAULTS 取默认值；
 - 外部附加防护：初始 0，后续由手动加固/改装流程修改；
-- 冲击波防护：地面 0，地下单位 100。
+- 冲击波防护：地上 0，地下 100。
 
-当前按用户给定的初始口径，设计防护默认表先全部为 0；后续可直接在
-DESIGN_DEFAULTS 中填类型默认值，不必逐单位改数据。
+防护类型标签 protection_type 只有两个值：
+- ground      地上
+- underground 地下
+
+装备/设备从地上转到地下或反向转移时调用 set_protection_type()，
+冲击波防护会随标签同步变化；本体设计防护和外部附加防护保持不变。
 """
 from __future__ import annotations
 
 from sim.domains import GROUND_CATS
 
-# 当前地面单位类别；未来若有更细的 unit_type/protection_type，可扩展此表。
+# 当前地面单位类别；未来若有更细的设计类型，可扩展此表。
 DESIGN_DEFAULTS = {
     "ground_vehicle": 0.0,
     "sam": 0.0,
@@ -25,7 +29,20 @@ EXTERNAL_DEFAULT = 0.0
 SHOCKWAVE_GROUND = 0.0
 SHOCKWAVE_UNDERGROUND = 100.0
 
-# 井基/发射井导弹、井基发射阵地、战略指挥所：按地下单位处理。
+PROTECTION_TYPE_GROUND = "ground"
+PROTECTION_TYPE_UNDERGROUND = "underground"
+PROTECTION_TYPE_LABELS = {
+    PROTECTION_TYPE_GROUND: "地上",
+    PROTECTION_TYPE_UNDERGROUND: "地下",
+}
+_TAG_ALIASES = {
+    "ground": PROTECTION_TYPE_GROUND,
+    "地上": PROTECTION_TYPE_GROUND,
+    "underground": PROTECTION_TYPE_UNDERGROUND,
+    "地下": PROTECTION_TYPE_UNDERGROUND,
+}
+
+# 井基/发射井导弹、井基发射阵地、战略指挥所：初始按地下单位处理。
 UNDERGROUND_UNIT_IDS = frozenset({
     "rf_silo",
     "rf_command_post",
@@ -55,28 +72,46 @@ def is_ground_unit(unit: dict) -> bool:
     return (unit.get("category") in GROUND_CATS)
 
 
-def protection_type(unit: dict) -> str:
-    return str(unit.get("protection_type") or unit.get("unit_type")
+def design_type_key(unit: dict) -> str:
+    """本体设计防护使用的单位/设计类型键。"""
+    return str(unit.get("design_type") or unit.get("unit_type")
                or unit.get("category") or "")
 
 
 def design_default(unit: dict) -> float:
-    return _clamp(DESIGN_DEFAULTS.get(protection_type(unit), 0.0))
+    return _clamp(DESIGN_DEFAULTS.get(design_type_key(unit), 0.0))
+
+
+def _resolve_protection_type(unit: dict) -> str:
+    raw = unit.get("protection_type")
+    if raw in _TAG_ALIASES:
+        return _TAG_ALIASES[raw]
+    if unit.get("underground") is not None:
+        return (PROTECTION_TYPE_UNDERGROUND if unit.get("underground")
+                else PROTECTION_TYPE_GROUND)
+    return (PROTECTION_TYPE_UNDERGROUND
+            if unit.get("id") in UNDERGROUND_UNIT_IDS
+            else PROTECTION_TYPE_GROUND)
+
+
+def protection_type_label(unit: dict) -> str:
+    return PROTECTION_TYPE_LABELS[_resolve_protection_type(unit)]
 
 
 def is_underground(unit: dict) -> bool:
-    """显式 underground 标记优先；否则按内置地下单位 ID 判断。"""
-    if unit.get("underground") is not None:
-        return bool(unit.get("underground"))
-    return unit.get("id") in UNDERGROUND_UNIT_IDS
+    return _resolve_protection_type(unit) == PROTECTION_TYPE_UNDERGROUND
 
 
 def shockwave_protection(unit: dict) -> float:
-    return SHOCKWAVE_UNDERGROUND if is_underground(unit) else SHOCKWAVE_GROUND
+    return (SHOCKWAVE_UNDERGROUND if is_underground(unit)
+            else SHOCKWAVE_GROUND)
 
 
 def ensure_protection(unit: dict) -> dict:
-    """给地面单位补齐/校正防护字段；保留已有的设计/附加防护值。"""
+    """给地面单位补齐/校正防护字段。
+
+    保留已有的设计/附加防护值；防护类型标签、冲击波防护始终按当前标签校正。
+    """
     if not is_ground_unit(unit):
         return unit
     current = unit.get("protection")
@@ -86,13 +121,15 @@ def ensure_protection(unit: dict) -> dict:
     else:
         design = design_default(unit)
         external = EXTERNAL_DEFAULT
+    tag = _resolve_protection_type(unit)
+    unit["protection_type"] = tag
+    # 保留布尔镜像，兼容旧的存档/检查代码；canonical 是 protection_type。
+    unit["underground"] = tag == PROTECTION_TYPE_UNDERGROUND
     unit["protection"] = [
         design,
         external,
-        shockwave_protection(unit),
+        SHOCKWAVE_UNDERGROUND if unit["underground"] else SHOCKWAVE_GROUND,
     ]
-    # 显式记录，便于 UI/存档检查“为什么冲击波是 100”。
-    unit["underground"] = is_underground(unit)
     return unit
 
 
@@ -110,6 +147,21 @@ def get_protection(unit: dict):
     return unit["protection"]
 
 
+def set_protection_type(unit: dict, protection_type):
+    """转移地上/地下标签：ground↔underground，同步冲击波防护。"""
+    key = str(protection_type or "").strip().lower()
+    if key not in _TAG_ALIASES:
+        raise ValueError(
+            "protection_type 必须是 ground/underground（或 地上/地下）")
+    tag = _TAG_ALIASES[key]
+    ensure_protection(unit)
+    unit["protection_type"] = tag
+    unit["underground"] = tag == PROTECTION_TYPE_UNDERGROUND
+    if is_ground_unit(unit):
+        unit["protection"][2] = shockwave_protection(unit)
+    return tag
+
+
 def set_external_protection(unit: dict, percent) -> float:
     """后期手动加固入口：修改外部附加防护，限制在 0–100。"""
     ensure_protection(unit)
@@ -120,9 +172,8 @@ def set_external_protection(unit: dict, percent) -> float:
 
 
 def set_underground(unit: dict, underground: bool) -> bool:
-    """改变地下/地面归属时同步冲击波防护。"""
-    unit["underground"] = bool(underground)
-    if is_ground_unit(unit):
-        ensure_protection(unit)
-        unit["protection"][2] = shockwave_protection(unit)
-    return bool(underground)
+    """兼容旧接口：切到地下/地上。"""
+    tag = set_protection_type(
+        unit, PROTECTION_TYPE_UNDERGROUND if underground
+        else PROTECTION_TYPE_GROUND)
+    return tag == PROTECTION_TYPE_UNDERGROUND

@@ -22,11 +22,14 @@
 地面单位（`ground_vehicle` / `sam` / `coastal_battery`）在读取时附加：
 
 ```json
-"protection": [0, 0, 0]
+"protection": [0, 0, 0],
+"protection_type": "ground"
 ```
 
 格式为 `[本体设计防护%, 外部附加防护%, 冲击波防护%]`。设计防护按单位类型默认，
 外部附加防护默认 0、后续手动加固；冲击波防护地面 0、地下 100。
+`protection_type` 是 `ground`（地上）/ `underground`（地下）标签，装备或设备转移时用
+`set_protection_type()` 切换。
 详见 [地面单位防护.md](地面单位防护.md)。当前只加属性，尚未接入伤害公式。
 
 ## 各类参数（按 roster 里的「主战装备」分类）

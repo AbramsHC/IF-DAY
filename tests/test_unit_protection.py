@@ -25,6 +25,9 @@ class UnitProtectionTest(unittest.TestCase):
             self.assertEqual(p[0], 0.0, u["id"])
             self.assertEqual(p[1], 0.0, u["id"])
             self.assertIn(p[2], (0.0, 100.0), u["id"])
+            self.assertIn(u.get("protection_type"), ("ground", "underground"))
+            self.assertEqual(protection.protection_type_label(u),
+                             "地下" if p[2] == 100.0 else "地上")
             self.assertEqual(u.get("underground"), p[2] == 100.0)
 
     def test_non_ground_units_have_no_ground_protection(self):
@@ -55,9 +58,25 @@ class UnitProtectionTest(unittest.TestCase):
     def test_underground_toggle_updates_shockwave(self):
         u = next(x for x in self.ground if x["id"] == "a_99a")
         protection.set_underground(u, True)
+        self.assertEqual(u["protection_type"], "underground")
+        self.assertEqual(protection.protection_type_label(u), "地下")
         self.assertEqual(u["protection"][2], 100.0)
         protection.set_underground(u, False)
+        self.assertEqual(u["protection_type"], "ground")
+        self.assertEqual(protection.protection_type_label(u), "地上")
         self.assertEqual(u["protection"][2], 0.0)
+
+    def test_set_protection_type_moves_ground_and_underground(self):
+        u = next(x for x in self.ground if x["id"] == "a_99a")
+        protection.set_external_protection(u, 20)
+        self.assertEqual(protection.set_protection_type(u, "地下"), "underground")
+        self.assertEqual(u["protection_type"], "underground")
+        self.assertEqual(u["protection"], [0.0, 20.0, 100.0])
+        self.assertEqual(protection.set_protection_type(u, "ground"), "ground")
+        self.assertEqual(u["protection"], [0.0, 20.0, 0.0])
+        self.assertEqual(protection.set_protection_type(u, "地上"), "ground")
+        with self.assertRaises(ValueError):
+            protection.set_protection_type(u, "space")
 
     def test_design_default_table_is_type_based(self):
         for category in GROUND_CATS:

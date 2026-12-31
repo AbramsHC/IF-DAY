@@ -1617,7 +1617,9 @@ class MainWindow(QMainWindow, BaseUIMixin, MissionUIMixin, OpsUIMixin,
         p = protection.get_protection(u)
         if not p:
             return ""
-        return (f"<span style='color:#7d8894'>防护</span>  "
+        return (f"<span style='color:#7d8894'>防护类型</span>  "
+                f"{protection.protection_type_label(u)}<br>"
+                f"<span style='color:#7d8894'>防护</span>  "
                 f"设计 {p[0]:g}% · 附加 {p[1]:g}% · 冲击波 {p[2]:g}%<br>")
 
     def _format_unit_detail(self, u: dict) -> str:
