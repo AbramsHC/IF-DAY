@@ -262,14 +262,7 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      },
-      "protection_type": "ground",
-      "underground": false,
-      "protection": [
-        0.0,
-        0.0,
-        0.0
-      ]
+      }
     },
     {
       "id": "region_cn_shenzhen_luohu",
@@ -444,14 +437,7 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      },
-      "protection_type": "ground",
-      "underground": false,
-      "protection": [
-        0.0,
-        0.0,
-        0.0
-      ]
+      }
     },
     {
       "id": "region_cn_shenzhen_yantian",
@@ -628,14 +614,7 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      },
-      "protection_type": "ground",
-      "underground": false,
-      "protection": [
-        0.0,
-        0.0,
-        0.0
-      ]
+      }
     },
     {
       "id": "region_cn_shenzhen_nanshan",
@@ -808,14 +787,7 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      },
-      "protection_type": "ground",
-      "underground": false,
-      "protection": [
-        0.0,
-        0.0,
-        0.0
-      ]
+      }
     },
     {
       "id": "region_cn_shenzhen_baoan",
@@ -952,14 +924,7 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      },
-      "protection_type": "ground",
-      "underground": false,
-      "protection": [
-        0.0,
-        0.0,
-        0.0
-      ]
+      }
     },
     {
       "id": "region_cn_shenzhen_longgang",
@@ -1136,14 +1101,7 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      },
-      "protection_type": "ground",
-      "underground": false,
-      "protection": [
-        0.0,
-        0.0,
-        0.0
-      ]
+      }
     },
     {
       "id": "region_cn_shenzhen_longhua",
@@ -1286,14 +1244,7 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      },
-      "protection_type": "ground",
-      "underground": false,
-      "protection": [
-        0.0,
-        0.0,
-        0.0
-      ]
+      }
     },
     {
       "id": "region_cn_shenzhen_pingshan",
@@ -1470,14 +1421,7 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      },
-      "protection_type": "ground",
-      "underground": false,
-      "protection": [
-        0.0,
-        0.0,
-        0.0
-      ]
+      }
     },
     {
       "id": "region_cn_shenzhen_guangming",
@@ -1655,14 +1599,7 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      },
-      "protection_type": "ground",
-      "underground": false,
-      "protection": [
-        0.0,
-        0.0,
-        0.0
-      ]
+      }
     },
     {
       "id": "region_cn_shenzhen_dapeng",
@@ -1838,14 +1775,7 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      },
-      "protection_type": "ground",
-      "underground": false,
-      "protection": [
-        0.0,
-        0.0,
-        0.0
-      ]
+      }
     },
     {
       "id": "region_cn_shenzhen_shenshan",
@@ -1989,14 +1919,7 @@
         "gdp": "official",
         "sector_gva": "official",
         "economic_impact_constants": "derived"
-      },
-      "protection_type": "ground",
-      "underground": false,
-      "protection": [
-        0.0,
-        0.0,
-        0.0
-      ]
+      }
     }
   ],
   "sources": [
@@ -2076,12 +1999,5 @@
     "深圳统计年鉴 2025 的分区数据按当年价格计算，部分为初步核算数。"
   ],
   "version": "0.1",
-  "status": "draft",
-  "protection_type": "ground",
-  "underground": false,
-  "protection": [
-    0.0,
-    0.0,
-    0.0
-  ]
+  "status": "draft"
 }

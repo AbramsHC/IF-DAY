@@ -1,41 +1,47 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""地面单位防护属性。
+"""城市内设施/重点区域的防护属性。
 
 字段格式：protection = [本体设计防护, 外部附加防护, 冲击波防护]，单位为百分比。
 
-- 本体设计防护：按单位/设计类型从 DESIGN_DEFAULTS 取默认值；
+- 本体设计防护：按城市设施类型（facility_type）从 DESIGN_DEFAULTS 取默认值；
 - 外部附加防护：初始 0，后续由手动加固/改装流程修改；
 - 冲击波防护：地上 0，地下 100。
 
-防护类型标签 protection_type 只有两个值：
-- ground      地上
-- underground 地下
+防护类型标签 protection_type 只有两个值：ground（地上）/ underground（地下）。
+设施/设备转移时调用 set_protection_type()，冲击波防护随之同步；设计/附加防护不变。
 
-装备/设备从地上转到地下或反向转移时调用 set_protection_type()，
-冲击波防护会随标签同步变化；本体设计防护和外部附加防护保持不变。
+当前仅城市内设施和重点区域（kind = facility / key_area）适用；
+军事基地、基地下属设施、城市/区域容器、地面战斗单位不套用本属性。
 """
 from __future__ import annotations
 
-from sim.domains import GROUND_CATS
-
-# 当前地面设施/单位类别；未来若有更细的设计类型，可扩展此表。
+# 当前城市设施/重点区域类型；单位类型默认设计防护先全部为 0。
+# 用户标记类型表后，只需改这里，不必逐单位改数据。
 DESIGN_DEFAULTS = {
-    "ground_vehicle": 0.0,
-    "sam": 0.0,
-    "coastal_battery": 0.0,
-    "airbase": 0.0,
-    "naval_base": 0.0,
-    "ground_base": 0.0,
-    "missile_site": 0.0,
-    "sam_site": 0.0,
-    "radar_site": 0.0,
-    "command_post": 0.0,
-    "depot": 0.0,
-    "city": 0.0,
-    "region": 0.0,
-    "facility": 0.0,
+    "industrial_park": 0.0,
+    "rail_station": 0.0,
+    "border_crossing": 0.0,
+    "port": 0.0,
+    "sports_center": 0.0,
+    "university": 0.0,
+    "bonded_zone": 0.0,
+    "logistics_park": 0.0,
+    "tourism_area": 0.0,
+    "airport": 0.0,
+    "bus_station": 0.0,
+    "commercial_district": 0.0,
+    "convention_center": 0.0,
+    "government_center": 0.0,
+    "historic_site": 0.0,
+    "lng_terminal": 0.0,
+    "power_plant": 0.0,
+    "research_park": 0.0,
+    "science_city": 0.0,
+    "urban_center": 0.0,
 }
+FACILITY_KINDS = frozenset({"facility", "key_area"})
+
 EXTERNAL_DEFAULT = 0.0
 SHOCKWAVE_GROUND = 0.0
 SHOCKWAVE_UNDERGROUND = 100.0
@@ -53,33 +59,6 @@ _TAG_ALIASES = {
     "地下": PROTECTION_TYPE_UNDERGROUND,
 }
 
-# 军事基地类别；这些是地面设施的主要防护对象。
-BASE_CATEGORIES = frozenset({
-    "airbase", "naval_base", "ground_base", "sam_site",
-    "radar_site", "command_post", "depot", "missile_site",
-})
-CITY_OBJECT_CATEGORIES = frozenset({"city", "region"})
-FACILITY_KINDS = frozenset({"facility", "key_area"})
-# 井基导弹阵地/战略指挥所初始按地下设施处理；可在运行中转移标签。
-UNDERGROUND_BASE_CATEGORIES = frozenset({"missile_site", "command_post"})
-
-# 井基/发射井导弹、井基发射阵地、战略指挥所：初始按地下单位处理。
-UNDERGROUND_UNIT_IDS = frozenset({
-    "rf_silo",
-    "rf_command_post",
-    "ru_command_post",
-    "rf_df4",
-    "rf_df5",
-    "rf_df5a",
-    "rf_df5b",
-    "rf_df5c",
-    "rf_df31a",
-    "us_malmstrom_minuteman3",
-    "us_fe_warren_minuteman3",
-    "minuteman3",
-    "ru_sarmat",
-})
-
 
 def _clamp(value) -> float:
     try:
@@ -89,28 +68,19 @@ def _clamp(value) -> float:
     return max(0.0, min(100.0, value))
 
 
-def is_ground_unit(unit: dict) -> bool:
-    return (unit.get("category") in GROUND_CATS)
-
-
-def is_ground_facility(unit: dict) -> bool:
-    """地面设施：军事基地、城市/区域、设施、重点区域（含基地下属目标）。"""
-    category = unit.get("category")
-    return (category in BASE_CATEGORIES
-            or category in CITY_OBJECT_CATEGORIES
-            or category == "facility"
-            or unit.get("kind") in FACILITY_KINDS)
-
-
 def is_protectable(unit: dict) -> bool:
-    return is_ground_unit(unit) or is_ground_facility(unit)
+    """仅城市内设施/重点区域。"""
+    return unit.get("kind") in FACILITY_KINDS
+
+
+# 兼容旧函数名：现在只代表“城市内设施/重点区域”。
+def is_city_facility(unit: dict) -> bool:
+    return is_protectable(unit)
 
 
 def design_type_key(unit: dict) -> str:
-    """本体设计防护使用的设计类型键。"""
-    return str(unit.get("design_type") or unit.get("unit_type")
-               or unit.get("facility_type") or unit.get("category")
-               or unit.get("kind") or "")
+    return str(unit.get("design_type") or unit.get("facility_type")
+               or unit.get("unit_type") or unit.get("kind") or "")
 
 
 def design_default(unit: dict) -> float:
@@ -124,10 +94,6 @@ def _resolve_protection_type(unit: dict) -> str:
     if unit.get("underground") is not None:
         return (PROTECTION_TYPE_UNDERGROUND if unit.get("underground")
                 else PROTECTION_TYPE_GROUND)
-    if unit.get("id") in UNDERGROUND_UNIT_IDS:
-        return PROTECTION_TYPE_UNDERGROUND
-    if unit.get("category") in UNDERGROUND_BASE_CATEGORIES:
-        return PROTECTION_TYPE_UNDERGROUND
     return PROTECTION_TYPE_GROUND
 
 
@@ -145,9 +111,9 @@ def shockwave_protection(unit: dict) -> float:
 
 
 def ensure_protection(unit: dict) -> dict:
-    """给地面单位补齐/校正防护字段。
+    """给城市内设施/重点区域补齐/校正防护字段。
 
-    保留已有的设计/附加防护值；防护类型标签、冲击波防护始终按当前标签校正。
+    保留已有设计/附加防护值；标签、冲击波防护始终按当前标签校正。
     """
     if not is_protectable(unit):
         return unit
@@ -160,7 +126,7 @@ def ensure_protection(unit: dict) -> dict:
         external = EXTERNAL_DEFAULT
     tag = _resolve_protection_type(unit)
     unit["protection_type"] = tag
-    # 保留布尔镜像，兼容旧的存档/检查代码；canonical 是 protection_type。
+    # 兼容镜像；canonical 是 protection_type。
     unit["underground"] = tag == PROTECTION_TYPE_UNDERGROUND
     unit["protection"] = [
         design,
@@ -177,7 +143,7 @@ def ensure_all(units) -> list:
 
 
 def get_protection(unit: dict):
-    """返回已有三元素防护；非地面保护对象返回 None。"""
+    """返回城市内设施的三元素防护；其他对象返回 None。"""
     if not is_protectable(unit):
         return None
     ensure_protection(unit)

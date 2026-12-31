@@ -230,10 +230,8 @@ def build() -> dict:
         "version": "0.1",
         "status": "draft",
     }
-    # 城市/区域/设施/重点区域都是地面设施防护对象。
-    protection.ensure_protection(city)
+    # 防护只给城市内设施/重点区域；城市、区域容器不附加。
     for region in city["regions"]:
-        protection.ensure_protection(region)
         for unit in region["facilities"] + region["key_areas"]:
             protection.ensure_protection(unit)
     return city

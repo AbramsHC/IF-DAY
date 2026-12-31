@@ -118,5 +118,6 @@ python -m unittest discover -s tests -v
 深圳关键设施与重点区域（42 个候选，含市政府）：[docs/深圳关键设施.md](docs/深圳关键设施.md) ·
 [data/cities/cities_cn_shenzhen_facilities.json](data/cities/cities_cn_shenzhen_facilities.json)。
 
-地面设施防护属性：[docs/地面设施防护.md](docs/地面设施防护.md) ·
+城市设施防护属性：[docs/城市设施防护.md](docs/城市设施防护.md) ·
+[城市设施防护类型表](docs/城市设施防护类型表.md) ·
 [sim/protection.py](sim/protection.py)。
